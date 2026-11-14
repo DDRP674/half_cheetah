@@ -1,0 +1,22 @@
+{
+  "algorithm": "SAC",
+  "batch_size": 256,
+  "buffer_size": 1000000,
+  "ent_coef": "auto",
+  "environment": "HalfCheetah-v5",
+  "eval_deterministic": true,
+  "eval_episodes": 30,
+  "eval_frequency_steps": 50000,
+  "gamma": 0.99,
+  "gradient_steps": 1,
+  "learning_rate": 0.0003,
+  "learning_starts": 100,
+  "observation_normalization": false,
+  "policy": "MlpPolicy",
+  "policy_net_arch": [256, 256],
+  "reset_noise_scale": 0.1,
+  "robust_eval_reset_noise_scale": 0.2,
+  "tau": 0.005,
+  "total_environment_steps_per_seed": 500000,
+  "train_freq": 1
+}
