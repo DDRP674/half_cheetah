@@ -37,6 +37,11 @@ def _make_run(root: Path, seed: int, offset: float) -> Path:
                 "mean_torso_upright_cost": 0.03,
                 "mean_upside_down_fraction": 0.0,
                 "mean_torso_height": 0.65,
+                "mean_coordination_score": 0.2,
+                "mean_coordination_frequency_score": 0.4,
+                "mean_coordination_phase_score": 0.5,
+                "mean_coordination_speed_gate": 0.6,
+                "mean_coordination_motion_gate": 0.7,
                 "wall_time_seconds": 5.0,
             },
             {
@@ -52,6 +57,11 @@ def _make_run(root: Path, seed: int, offset: float) -> Path:
                 "mean_torso_upright_cost": 0.01,
                 "mean_upside_down_fraction": 0.0,
                 "mean_torso_height": 0.67,
+                "mean_coordination_score": 0.3,
+                "mean_coordination_frequency_score": 0.5,
+                "mean_coordination_phase_score": 0.6,
+                "mean_coordination_speed_gate": 0.7,
+                "mean_coordination_motion_gate": 0.8,
                 "wall_time_seconds": 10.0,
             },
             {
@@ -67,6 +77,11 @@ def _make_run(root: Path, seed: int, offset: float) -> Path:
                 "mean_torso_upright_cost": 0.02,
                 "mean_upside_down_fraction": 0.0,
                 "mean_torso_height": 0.66,
+                "mean_coordination_score": 0.25,
+                "mean_coordination_frequency_score": 0.45,
+                "mean_coordination_phase_score": 0.55,
+                "mean_coordination_speed_gate": 0.65,
+                "mean_coordination_motion_gate": 0.75,
                 "wall_time_seconds": 11.0,
             },
         ]
@@ -138,6 +153,26 @@ def test_per_seed_summary_selects_final_conditions_and_computes_auc(tmp_path):
     assert list(table["final_mean_abs_torso_pitch"]) == [0.1, 0.1]
     assert list(table["final_mean_torso_upright_cost"]) == [0.01, 0.01]
     assert list(table["final_mean_torso_height"]) == [0.67, 0.67]
+    assert list(table["final_mean_coordination_score"]) == [0.3, 0.3]
+    assert list(table["final_mean_coordination_frequency_score"]) == [0.5, 0.5]
+    assert list(table["final_mean_coordination_phase_score"]) == [0.6, 0.6]
+    assert list(table["final_mean_coordination_speed_gate"]) == [0.7, 0.7]
+    assert list(table["final_mean_coordination_motion_gate"]) == [0.8, 0.8]
+
+
+def test_per_seed_summary_accepts_old_checkpoint_csv_without_coordination(tmp_path):
+    run = _make_run(tmp_path, 0, 0.0)
+    checkpoint_path = run / "evaluations" / "checkpoints.csv"
+    checkpoints = pd.read_csv(checkpoint_path)
+    checkpoints = checkpoints.drop(
+        columns=[column for column in checkpoints if "coordination" in column]
+    )
+    checkpoints.to_csv(checkpoint_path, index=False)
+
+    table = build_per_seed_summary([run])
+
+    assert np.isnan(table.loc[0, "final_mean_coordination_score"])
+    assert np.isnan(table.loc[0, "final_mean_coordination_phase_score"])
 
 
 def test_generate_report_writes_tables_and_figures(tmp_path):

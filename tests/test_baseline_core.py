@@ -8,12 +8,130 @@ import pytest
 
 from baseline.baseline_core import (
     ActionSmoothnessRewardWrapper,
+    PeriodicCoordinationTracker,
     capture_manifest,
     create_run_paths,
     evaluate_policy_episodes,
     evaluation_seeds,
     make_env,
 )
+
+
+def _coordination_result(joint_velocities, *, window_size=64):
+    tracker = PeriodicCoordinationTracker(
+        window_size=window_size,
+        segment_size=32,
+        dt=0.05,
+    )
+    result = None
+    for values in joint_velocities:
+        result = tracker.update(values, x_velocity=8.0)
+    return tracker, result
+
+
+def test_periodic_coordination_tracker_rewards_shared_frequency_and_stable_phase():
+    time = np.arange(64) * 0.05
+    back = np.column_stack(
+        [np.sin(2 * np.pi * 2.5 * time + phase) for phase in (0.0, 0.3, 0.6)]
+    )
+    front = np.column_stack(
+        [
+            np.sin(2 * np.pi * 2.5 * time + phase + np.pi)
+            for phase in (0.0, 0.3, 0.6)
+        ]
+    )
+
+    _, result = _coordination_result(np.column_stack((back, front)))
+
+    assert result["coordination_frequency_score"] > 0.7
+    assert result["coordination_phase_score"] > 0.9
+    assert result["coordination_score"] > 0.5
+
+
+def test_periodic_coordination_tracker_rejects_mismatched_limb_frequencies():
+    time = np.arange(64) * 0.05
+    back = np.column_stack(
+        [np.sin(2 * np.pi * 2.5 * time + phase) for phase in (0.0, 0.3, 0.6)]
+    )
+    front = np.column_stack(
+        [np.sin(2 * np.pi * 3.75 * time + phase) for phase in (0.0, 0.3, 0.6)]
+    )
+
+    _, result = _coordination_result(np.column_stack((back, front)))
+
+    assert result["coordination_frequency_score"] < 0.2
+    assert result["coordination_score"] < 0.2
+
+
+def test_periodic_coordination_tracker_rejects_phase_drift():
+    time = np.arange(64) * 0.05
+    phase_drift = np.repeat([0.0, np.pi / 2, np.pi, 3 * np.pi / 2], 16)
+    back = np.column_stack(
+        [np.sin(2 * np.pi * 2.5 * time + phase) for phase in (0.0, 0.3, 0.6)]
+    )
+    front = np.column_stack(
+        [
+            np.sin(2 * np.pi * 2.5 * time + phase + phase_drift)
+            for phase in (0.0, 0.3, 0.6)
+        ]
+    )
+
+    _, result = _coordination_result(np.column_stack((back, front)))
+
+    assert result["coordination_phase_score"] < 0.5
+
+
+def test_periodic_coordination_tracker_zeroes_static_warmup_and_reset():
+    tracker = PeriodicCoordinationTracker(window_size=64, segment_size=32, dt=0.05)
+    warmup = tracker.update(np.zeros(6), x_velocity=8.0)
+    for _ in range(63):
+        static = tracker.update(np.zeros(6), x_velocity=8.0)
+
+    assert warmup["coordination_score"] == 0.0
+    assert static["coordination_score"] == 0.0
+    assert static["coordination_motion_gate"] == 0.0
+
+    tracker.reset()
+    after_reset = tracker.update(np.ones(6), x_velocity=8.0)
+    assert after_reset["coordination_score"] == 0.0
+
+
+def test_periodic_coordination_tracker_rejects_constant_offset_with_tiny_jitter():
+    rng = np.random.default_rng(7)
+    tracker = PeriodicCoordinationTracker()
+    result = None
+    for values in 1.0 + rng.normal(0.0, 1e-7, size=(64, 6)):
+        result = tracker.update(values, x_velocity=8.0)
+
+    assert result["coordination_motion_gate"] == 0.0
+    assert result["coordination_score"] == 0.0
+
+
+@pytest.mark.parametrize(
+    "kwargs",
+    [
+        {"window_size": 16, "segment_size": 32},
+        {"dt": 0.0},
+        {"min_frequency_hz": 5.0, "max_frequency_hz": 0.5},
+        {"speed_min": 8.0, "speed_full": 8.0},
+        {"motion_rms_full": 0.0},
+        {"motion_rms_min": -0.1},
+        {"motion_rms_min": 1.0, "motion_rms_full": 1.0},
+        {"speed_ema_alpha": 0.0},
+    ],
+)
+def test_periodic_coordination_tracker_rejects_invalid_configuration(kwargs):
+    with pytest.raises(ValueError):
+        PeriodicCoordinationTracker(**kwargs)
+
+
+def test_periodic_coordination_tracker_requires_six_finite_joint_velocities():
+    tracker = PeriodicCoordinationTracker()
+
+    with pytest.raises(ValueError, match="six"):
+        tracker.update(np.zeros(5), x_velocity=8.0)
+    with pytest.raises(ValueError, match="finite"):
+        tracker.update([0, 0, 0, 0, 0, np.nan], x_velocity=8.0)
 
 
 class ConstantModel:
@@ -70,6 +188,40 @@ class PitchedConstantRewardEnv(ConstantRewardEnv):
         self.data = SimpleNamespace(qpos=np.array([0.0, 0.0, pitch]))
 
 
+class CoordinatedConstantRewardEnv(ConstantRewardEnv):
+    def __init__(self):
+        self.step_index = 0
+        self.data = SimpleNamespace(qvel=np.zeros(9), qpos=np.zeros(3))
+
+    def reset(self, *, seed=None, options=None):
+        self.step_index = 0
+        self.data.qvel[:] = 0.0
+        return super().reset(seed=seed, options=options)
+
+    def step(self, action):
+        time = self.step_index * 0.05
+        phases = (0.0, 0.3, 0.6)
+        back = [np.sin(2 * np.pi * 2.5 * time + phase) for phase in phases]
+        front = [
+            np.sin(2 * np.pi * 2.5 * time + phase + np.pi) for phase in phases
+        ]
+        self.data.qvel[3:9] = np.asarray(back + front)
+        self.step_index += 1
+        return np.zeros(1, dtype=np.float32), 5.0, False, False, {
+            "source": "env",
+            "x_velocity": 8.0,
+        }
+
+
+class CoordinatedEpisodeEnv(CoordinatedConstantRewardEnv):
+    def step(self, action):
+        observation, reward, _, truncated, info = super().step(action)
+        return observation, reward, self.step_index >= 64, truncated, info
+
+    def close(self):
+        pass
+
+
 class PoseTwoStepEnv(TwoStepEnv):
     def __init__(self, pitch, torso_height):
         super().__init__()
@@ -119,6 +271,42 @@ def test_action_smoothness_wrapper_reset_does_not_link_episodes():
     assert info["action_smoothness_penalty"] == 0.0
 
 
+def test_coordination_wrapper_adds_bounded_bonus_after_history_warmup():
+    env = ActionSmoothnessRewardWrapper(
+        CoordinatedConstantRewardEnv(),
+        coefficient=0.0,
+        coordination_coefficient=0.1,
+    )
+    env.reset(seed=1)
+
+    for _ in range(64):
+        _, reward, _, _, info = env.step(np.zeros(2, dtype=np.float32))
+
+    assert 0.0 < info["coordination_score"] <= 1.0
+    assert info["coordination_bonus"] == pytest.approx(
+        0.1 * info["coordination_score"]
+    )
+    assert reward == pytest.approx(5.0 + info["coordination_bonus"])
+
+
+def test_coordination_wrapper_reset_clears_history():
+    env = ActionSmoothnessRewardWrapper(
+        CoordinatedConstantRewardEnv(),
+        coefficient=0.0,
+        coordination_coefficient=0.1,
+    )
+    env.reset(seed=1)
+    for _ in range(64):
+        env.step(np.zeros(2, dtype=np.float32))
+
+    env.reset(seed=2)
+    _, reward, _, _, info = env.step(np.zeros(2, dtype=np.float32))
+
+    assert info["coordination_score"] == 0.0
+    assert info["coordination_bonus"] == 0.0
+    assert reward == 5.0
+
+
 @pytest.mark.parametrize(
     "pitch,expected_cost,expected_reward",
     [
@@ -164,6 +352,26 @@ def test_evaluation_records_torso_pose_without_changing_task_return():
     assert steps[0]["torso_height"] == pytest.approx(0.4)
 
 
+def test_evaluation_records_periodic_coordination_components():
+    episodes, steps = evaluate_policy_episodes(
+        ConstantModel(),
+        CoordinatedEpisodeEnv,
+        n_episodes=1,
+        seed_start=123,
+        condition="default",
+        checkpoint_step=50_000,
+    )
+
+    assert steps[-1]["coordination_frequency_score"] > 0.7
+    assert steps[-1]["coordination_phase_score"] > 0.9
+    assert steps[-1]["coordination_score"] > 0.5
+    assert episodes[0]["mean_coordination_score"] > 0.0
+    assert episodes[0]["mean_coordination_frequency_score"] > 0.0
+    assert episodes[0]["mean_coordination_phase_score"] > 0.0
+    assert episodes[0]["mean_coordination_speed_gate"] == 1.0
+    assert episodes[0]["mean_coordination_motion_gate"] > 0.0
+
+
 @pytest.mark.parametrize("coefficient", [-0.1, np.nan, np.inf])
 def test_action_smoothness_wrapper_rejects_invalid_coefficient(coefficient):
     with pytest.raises(ValueError, match="coefficient"):
@@ -179,6 +387,19 @@ def test_make_env_zero_lambda_preserves_unwrapped_baseline_path():
     )
     try:
         assert not isinstance(env, ActionSmoothnessRewardWrapper)
+    finally:
+        env.close()
+
+
+def test_make_env_positive_coordination_lambda_installs_reward_wrapper():
+    env = make_env(
+        "HalfCheetah-v5",
+        seed=0,
+        reset_noise_scale=0.1,
+        coordination_lambda=0.1,
+    )
+    try:
+        assert isinstance(env, ActionSmoothnessRewardWrapper)
     finally:
         env.close()
 

@@ -152,6 +152,29 @@ class EvidenceCallback(BaseCallback):
                     "mean_torso_height": float(
                         np.nanmean([row["mean_torso_height"] for row in episodes])
                     ),
+                    "mean_coordination_score": float(
+                        np.nanmean([row["mean_coordination_score"] for row in episodes])
+                    ),
+                    "mean_coordination_frequency_score": float(
+                        np.nanmean(
+                            [row["mean_coordination_frequency_score"] for row in episodes]
+                        )
+                    ),
+                    "mean_coordination_phase_score": float(
+                        np.nanmean(
+                            [row["mean_coordination_phase_score"] for row in episodes]
+                        )
+                    ),
+                    "mean_coordination_speed_gate": float(
+                        np.nanmean(
+                            [row["mean_coordination_speed_gate"] for row in episodes]
+                        )
+                    ),
+                    "mean_coordination_motion_gate": float(
+                        np.nanmean(
+                            [row["mean_coordination_motion_gate"] for row in episodes]
+                        )
+                    ),
                     "wall_time_seconds": time.perf_counter() - self.started_at,
                     "checkpoint_path": str(checkpoint_path.with_suffix(".zip")),
                 }

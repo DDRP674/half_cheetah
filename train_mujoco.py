@@ -105,6 +105,15 @@ def build_parser() -> argparse.ArgumentParser:
             "the existing reward objective."
         ),
     )
+    parser.add_argument(
+        "--coordination-lambda",
+        type=float,
+        default=0.0,
+        help=(
+            "Training-only coefficient for the bounded periodic coordination "
+            "bonus; zero preserves the existing reward objective."
+        ),
+    )
     return parser
 
 
@@ -139,6 +148,8 @@ def validate_args(args: argparse.Namespace) -> None:
         raise ValueError("action_smoothness_lambda must be finite and non-negative")
     if not math.isfinite(args.torso_upright_lambda) or args.torso_upright_lambda < 0:
         raise ValueError("torso_upright_lambda must be finite and non-negative")
+    if not math.isfinite(args.coordination_lambda) or args.coordination_lambda < 0:
+        raise ValueError("coordination_lambda must be finite and non-negative")
 
 
 def resolved_config(args: argparse.Namespace) -> dict[str, Any]:
@@ -157,6 +168,7 @@ def resolved_config(args: argparse.Namespace) -> dict[str, Any]:
         "observation_normalization": False,
         "action_smoothness_lambda": args.action_smoothness_lambda,
         "torso_upright_lambda": args.torso_upright_lambda,
+        "coordination_lambda": args.coordination_lambda,
         "output_root": str(args.output_root),
         "experiment": args.experiment,
         "run_name": args.run_name,
@@ -226,6 +238,29 @@ def _append_evaluation_summary(
                 ),
                 "mean_torso_height": float(
                     np.nanmean([row["mean_torso_height"] for row in episodes])
+                ),
+                "mean_coordination_score": float(
+                    np.nanmean([row["mean_coordination_score"] for row in episodes])
+                ),
+                "mean_coordination_frequency_score": float(
+                    np.nanmean(
+                        [row["mean_coordination_frequency_score"] for row in episodes]
+                    )
+                ),
+                "mean_coordination_phase_score": float(
+                    np.nanmean(
+                        [row["mean_coordination_phase_score"] for row in episodes]
+                    )
+                ),
+                "mean_coordination_speed_gate": float(
+                    np.nanmean(
+                        [row["mean_coordination_speed_gate"] for row in episodes]
+                    )
+                ),
+                "mean_coordination_motion_gate": float(
+                    np.nanmean(
+                        [row["mean_coordination_motion_gate"] for row in episodes]
+                    )
                 ),
                 "wall_time_seconds": wall_time_seconds,
                 "checkpoint_path": str(checkpoint_path),
@@ -304,6 +339,7 @@ def run_training(args: argparse.Namespace) -> Path:
         monitor_path=paths.root / "train_monitor.csv",
         action_smoothness_lambda=args.action_smoothness_lambda,
         torso_upright_lambda=args.torso_upright_lambda,
+        coordination_lambda=args.coordination_lambda,
     )
     eval_factory = lambda: make_env(
         args.env_id,

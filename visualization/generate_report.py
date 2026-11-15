@@ -163,6 +163,21 @@ def build_per_seed_summary(run_dirs: Sequence[str | Path]) -> pd.DataFrame:
                 "final_mean_torso_height": _optional_float(
                     default, "mean_torso_height"
                 ),
+                "final_mean_coordination_score": _optional_float(
+                    default, "mean_coordination_score"
+                ),
+                "final_mean_coordination_frequency_score": _optional_float(
+                    default, "mean_coordination_frequency_score"
+                ),
+                "final_mean_coordination_phase_score": _optional_float(
+                    default, "mean_coordination_phase_score"
+                ),
+                "final_mean_coordination_speed_gate": _optional_float(
+                    default, "mean_coordination_speed_gate"
+                ),
+                "final_mean_coordination_motion_gate": _optional_float(
+                    default, "mean_coordination_motion_gate"
+                ),
                 "raw_training_auc": raw_auc,
                 "normalized_training_auc": norm_auc,
                 "wall_time_seconds": float(default["wall_time_seconds"]),
@@ -184,6 +199,11 @@ def build_cross_seed_summary(per_seed: pd.DataFrame) -> pd.DataFrame:
         "final_mean_torso_upright_cost",
         "final_mean_upside_down_fraction",
         "final_mean_torso_height",
+        "final_mean_coordination_score",
+        "final_mean_coordination_frequency_score",
+        "final_mean_coordination_phase_score",
+        "final_mean_coordination_speed_gate",
+        "final_mean_coordination_motion_gate",
         "raw_training_auc",
         "normalized_training_auc",
         "wall_time_seconds",

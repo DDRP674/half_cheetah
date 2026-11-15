@@ -11,6 +11,7 @@ param(
     [int]$EvalEpisodes = 30,
     [double]$ActionSmoothnessLambda = 0.0,
     [double]$TorsoUprightLambda = 0.0,
+    [double]$CoordinationLambda = 0.0,
     [switch]$SmokeTest,
     [switch]$DryRun
 )
@@ -36,6 +37,14 @@ if ([double]::IsNaN($TorsoUprightLambda) -or
     throw "TorsoUprightLambda must be finite and non-negative."
 }
 $TorsoUprightLambdaText = $TorsoUprightLambda.ToString(
+    "R", [System.Globalization.CultureInfo]::InvariantCulture
+)
+if ([double]::IsNaN($CoordinationLambda) -or
+    [double]::IsInfinity($CoordinationLambda) -or
+    $CoordinationLambda -lt 0) {
+    throw "CoordinationLambda must be finite and non-negative."
+}
+$CoordinationLambdaText = $CoordinationLambda.ToString(
     "R", [System.Globalization.CultureInfo]::InvariantCulture
 )
 
@@ -161,6 +170,11 @@ foreach ($seed in $SeedValues) {
             "--torso-upright-lambda", $TorsoUprightLambdaText
         )
     }
+    if ($CoordinationLambda -gt 0) {
+        $TrainArguments += @(
+            "--coordination-lambda", $CoordinationLambdaText
+        )
+    }
     if ($SmokeTest) {
         $TrainArguments += @(
             "--metric-freq", "2",
@@ -240,6 +254,7 @@ if (-not $DryRun) {
         eval_episodes = $EvalEpisodes
         action_smoothness_lambda = $ActionSmoothnessLambda
         torso_upright_lambda = $TorsoUprightLambda
+        coordination_lambda = $CoordinationLambda
         started_at_utc = $StartedAt.ToString("o")
         completed_at_utc = (Get-Date).ToUniversalTime().ToString("o")
         run_dirs = $RunDirs

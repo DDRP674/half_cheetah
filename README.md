@@ -295,3 +295,41 @@ results/torso_upright_ablation/
 The original baseline and smoothness-grid commands retain zero as the default
 torso-upright weight. A single custom run can use
 `run_baseline.cmd -TorsoUprightLambda 0.5`.
+
+## 10. Periodic-coordination ablation
+
+The optional coordination bonus analyzes a rolling 64-step history of the six
+actuated joint velocities. It rewards a shared narrow-band gait frequency and
+a stable front/back phase relationship, while speed and demeaned-motion gates
+prevent slow, constant, or static policies from collecting the bonus. The bonus is bounded in
+`[0, CoordinationLambda]`; the new launcher defaults to `0.1` per step.
+
+Run two formal configurations (smoothness `0` and `0.3`), each with seeds
+`0,1,2` and 500,000 steps:
+
+```powershell
+.\run_coordination_ablation.cmd -BatchId coordination-official-v1 -Device auto
+```
+
+Inspect all six training commands and two reports without training:
+
+```powershell
+.\run_coordination_ablation.cmd -BatchId coordination-official-v1 -DryRun
+```
+
+Run a non-reportable end-to-end smoke ablation with:
+
+```powershell
+.\run_coordination_ablation.cmd -SmokeTest -Device cpu
+```
+
+The default experiment directories are:
+
+```text
+results/coordination_lambda_0p1_smooth_0/
+results/coordination_lambda_0p1_smooth_0p3/
+results/coordination_ablation/
+```
+
+All older launchers retain `CoordinationLambda=0`. A single custom run can use
+`run_baseline.cmd -CoordinationLambda 0.1`.

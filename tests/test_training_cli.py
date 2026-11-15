@@ -24,6 +24,7 @@ def test_official_defaults_match_track_three_budget():
     assert config["policy"] == "MlpPolicy"
     assert config["action_smoothness_lambda"] == 0.0
     assert config["torso_upright_lambda"] == 0.0
+    assert config["coordination_lambda"] == 0.0
 
 
 def test_seed_and_smoke_overrides_are_reflected_in_resolved_config():
@@ -45,6 +46,8 @@ def test_seed_and_smoke_overrides_are_reflected_in_resolved_config():
             "0.1",
             "--torso-upright-lambda",
             "0.5",
+            "--coordination-lambda",
+            "0.1",
         ]
     )
     validate_args(args)
@@ -57,6 +60,7 @@ def test_seed_and_smoke_overrides_are_reflected_in_resolved_config():
     assert config["video_episodes"] == 0
     assert config["action_smoothness_lambda"] == 0.1
     assert config["torso_upright_lambda"] == 0.5
+    assert config["coordination_lambda"] == 0.1
 
 
 @pytest.mark.parametrize(
@@ -72,6 +76,9 @@ def test_seed_and_smoke_overrides_are_reflected_in_resolved_config():
         (["--torso-upright-lambda", "-0.1"], "torso_upright_lambda"),
         (["--torso-upright-lambda", "nan"], "torso_upright_lambda"),
         (["--torso-upright-lambda", "inf"], "torso_upright_lambda"),
+        (["--coordination-lambda", "-0.1"], "coordination_lambda"),
+        (["--coordination-lambda", "nan"], "coordination_lambda"),
+        (["--coordination-lambda", "inf"], "coordination_lambda"),
     ],
 )
 def test_invalid_budget_arguments_are_rejected(argv, message):
