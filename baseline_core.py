@@ -99,6 +99,26 @@ class ActionSmoothnessRewardWrapper(gym.Wrapper):
         return observation, training_reward, terminated, truncated, wrapped_info
 
 
+class GaussianObservationNoise(gym.ObservationWrapper):
+    """Add independent Gaussian noise in raw observation units, including reset."""
+
+    def __init__(self, env: gym.Env, std: float):
+        super().__init__(env)
+        self.std = float(std)
+        if not math.isfinite(self.std) or self.std < 0:
+            raise ValueError("observation noise std must be finite and non-negative")
+        self._noise_rng = np.random.default_rng()
+
+    def reset(self, *, seed=None, options=None):
+        if seed is not None:
+            self._noise_rng = np.random.default_rng(np.random.SeedSequence([int(seed), 719337]))
+        return super().reset(seed=seed, options=options)
+
+    def observation(self, observation):
+        obs = np.asarray(observation)
+        return (obs + self._noise_rng.normal(0.0, self.std, size=obs.shape)).astype(obs.dtype)
+
+
 def create_run_paths(
     output_root: str | Path,
     experiment: str,
@@ -148,6 +168,7 @@ def make_env(
     monitor_path: str | Path | None = None,
     action_smoothness_lambda: float = 0.0,
     torso_upright_lambda: float = 0.0,
+    observation_noise_std: float = 0.0,
 ) -> gym.Env:
     """Create the unmodified course environment with an explicit noise scale."""
     action_smoothness_lambda = float(action_smoothness_lambda)
@@ -163,6 +184,8 @@ def make_env(
         camera_name=camera_name,
     )
     env.action_space.seed(seed)
+    if observation_noise_std != 0:
+        env = GaussianObservationNoise(env, observation_noise_std)
     if action_smoothness_lambda > 0 or torso_upright_lambda > 0:
         env = ActionSmoothnessRewardWrapper(
             env,

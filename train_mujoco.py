@@ -58,6 +58,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--experiment", default="baseline")
     parser.add_argument("--run-name", default=None)
     parser.add_argument("--device", default="auto")
+    parser.add_argument("--observation-noise-std", type=float, default=0.0)
     parser.add_argument("--metric-freq", type=int, default=1_000)
     parser.add_argument("--video-episodes", type=int, default=1)
     parser.add_argument("--video-fps", type=int, default=20)
@@ -124,6 +125,8 @@ def validate_args(args: argparse.Namespace) -> None:
             raise ValueError(f"{name} must be positive")
     if args.learning_starts < 0:
         raise ValueError("learning_starts must be non-negative")
+    if not math.isfinite(args.observation_noise_std) or args.observation_noise_std < 0:
+        raise ValueError("observation_noise_std must be finite and non-negative")
     if args.video_episodes < 0:
         raise ValueError("video_episodes must be non-negative")
     if args.reset_noise_scale < 0:
@@ -155,6 +158,7 @@ def resolved_config(args: argparse.Namespace) -> dict[str, Any]:
         "robust_reset_noise_scale": args.robust_reset_noise_scale,
         "deterministic_eval": True,
         "observation_normalization": False,
+        "observation_noise_std": args.observation_noise_std,
         "action_smoothness_lambda": args.action_smoothness_lambda,
         "torso_upright_lambda": args.torso_upright_lambda,
         "output_root": str(args.output_root),
@@ -304,6 +308,7 @@ def run_training(args: argparse.Namespace) -> Path:
         monitor_path=paths.root / "train_monitor.csv",
         action_smoothness_lambda=args.action_smoothness_lambda,
         torso_upright_lambda=args.torso_upright_lambda,
+        observation_noise_std=args.observation_noise_std,
     )
     eval_factory = lambda: make_env(
         args.env_id,

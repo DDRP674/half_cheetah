@@ -1,0 +1,2 @@
+# Preserve raw experiment CSV bytes and avoid rewriting original line endings.
+artifacts/course_baseline/**/*.csv -text -diff

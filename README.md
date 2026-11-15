@@ -295,3 +295,7 @@ results/torso_upright_ablation/
 The original baseline and smoothness-grid commands retain zero as the default
 torso-upright weight. A single custom run can use
 `run_baseline.cmd -TorsoUprightLambda 0.5`.
+
+## Completed course baseline
+
+See [the baseline results and reproducibility notes](artifacts/course_baseline/README.md). The three recorded runs use the original reward and the fixed final-evaluation timing in this branch. Observation noise and action-smoothness options remain disabled for these baseline runs.

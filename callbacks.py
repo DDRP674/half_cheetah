@@ -162,7 +162,7 @@ class EvidenceCallback(BaseCallback):
     def _on_step(self) -> bool:
         if self.metric_freq > 0 and self.num_timesteps % self.metric_freq == 0:
             self._capture_training_metrics()
-        if self.num_timesteps % self.eval_freq == 0:
+        if self.num_timesteps % self.eval_freq == 0 and self.num_timesteps < self.model._total_timesteps:
             self._evaluate_and_checkpoint()
         return True
 
