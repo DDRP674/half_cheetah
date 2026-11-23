@@ -1,0 +1,39 @@
+{
+  "training_seed": 2,
+  "episode": 503025,
+  "noise": 0.0,
+  "panels": [
+    {
+      "label": "525k continuation control",
+      "model_sha256": "0e3293a12b5aa380a214f515aefc08df356fa859636f1e9a8b552926255098b0",
+      "return": 10223.285908920783,
+      "forward_reward": 10574.672380013484,
+      "control_cost": 351.38647109270096,
+      "inverted_fraction": 0.0
+    },
+    {
+      "label": "Pitch-rate cost",
+      "model_sha256": "7eeb946007dc1dddf5dd519d775e50c7e54aa0728073744bad81938e7396712c",
+      "return": 10251.11787983467,
+      "forward_reward": 10600.88119239797,
+      "control_cost": 349.76331256330013,
+      "inverted_fraction": 0.0
+    },
+    {
+      "label": "Extra inversion cost",
+      "model_sha256": "c8dc680b7f1a24cfe5a9140f7c74a74b1333e0a22250b78346092550d73d01af",
+      "return": 10528.40568061126,
+      "forward_reward": 10883.829395330973,
+      "control_cost": 355.42371471971273,
+      "inverted_fraction": 0.0
+    },
+    {
+      "label": "Both torso costs",
+      "model_sha256": "a75bdffe902194142732907e308d3eb767be8aa9558f1b75671d4deead47c0dd",
+      "return": 10244.740493576153,
+      "forward_reward": 10589.146626974567,
+      "control_cost": 344.40613339841366,
+      "inverted_fraction": 0.0
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HalfCheetah course demo with torque replay</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #101823; }
+video { position: absolute; inset: 0; width: 1920px; height: 1080px; object-fit: contain; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="torque-replay" data-start="0" data-duration="58.4"
+     data-width="1920" data-height="1080">
+  <video id="course" class="clip" src="assets/course.mp4" data-start="0" data-duration="50.4"
+         data-track-index="0" data-has-audio="true" playsinline></video>
+  <video id="pulse" class="clip" src="assets/torque.mp4" data-start="50.4" data-duration="8"
+         data-track-index="0" muted playsinline></video>
+</div>
+<script>
+window.__timelines = { "torque-replay": gsap.timeline({ paused: true }) };
+</script>
+</body>
+</html>

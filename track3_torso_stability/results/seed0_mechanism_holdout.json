@@ -1,0 +1,338 @@
+{
+  "protocol": {
+    "screen_summary_sha256": "56b0635b9a8923b94c505d9815f8d6f38e8da6e98f75bf4149be7c3a3d674d53",
+    "episode_range": [
+      519100,
+      60
+    ],
+    "groups": [
+      "sac_500k",
+      "clean_r00",
+      "clean_r10",
+      "clean_r50"
+    ],
+    "source_sha256": "9a2e2ae1f51f80120549ea34051a819bf155ab63e9eb92881c9c2ddf103848ab",
+    "reference": "/mnt/data/kaigeliang/half_cheetah_main_rerun_20261117",
+    "selected_by_fewest_long_inversions_then_common_pitch_p90": "clean_r50"
+  },
+  "groups": {
+    "sac_500k": {
+      "clean": {
+        "episodes": 60,
+        "mean_return": 9604.206781014967,
+        "mean_speed_m_s": 9.998884238610955,
+        "long_inversions": 0,
+        "mean_inverted_s": 0.0,
+        "absolute_pitch_p90_deg": 10.166336471683637,
+        "mean_action_change_l2": 2.071615162743126
+      },
+      "full": {
+        "episodes": 60,
+        "mean_return": 5176.202935272812,
+        "mean_speed_m_s": 5.512897232740079,
+        "long_inversions": 10,
+        "mean_inverted_s": 4.401666666666666,
+        "absolute_pitch_p90_deg": 45.94783144739219,
+        "mean_action_change_l2": 1.9417135076756284
+      }
+    },
+    "clean_r00": {
+      "clean": {
+        "episodes": 60,
+        "mean_return": 10400.475367707882,
+        "mean_speed_m_s": 10.761058871845776,
+        "long_inversions": 0,
+        "mean_inverted_s": 0.0,
+        "absolute_pitch_p90_deg": 9.236302028297025,
+        "mean_action_change_l2": 2.053068500371531
+      },
+      "full": {
+        "episodes": 60,
+        "mean_return": 4853.23947372595,
+        "mean_speed_m_s": 5.178153582302142,
+        "long_inversions": 16,
+        "mean_inverted_s": 5.665,
+        "absolute_pitch_p90_deg": 62.50838450104793,
+        "mean_action_change_l2": 1.8447745785058283
+      }
+    },
+    "clean_r10": {
+      "clean": {
+        "episodes": 60,
+        "mean_return": 10218.612211825706,
+        "mean_speed_m_s": 10.571883324187318,
+        "long_inversions": 0,
+        "mean_inverted_s": 0.0,
+        "absolute_pitch_p90_deg": 8.71593823240054,
+        "mean_action_change_l2": 2.0117694474071364
+      },
+      "full": {
+        "episodes": 60,
+        "mean_return": 4512.9587805836045,
+        "mean_speed_m_s": 4.839354227349384,
+        "long_inversions": 11,
+        "mean_inverted_s": 6.307500000000001,
+        "absolute_pitch_p90_deg": 50.662624764057036,
+        "mean_action_change_l2": 1.7688716081827993
+      }
+    },
+    "clean_r50": {
+      "clean": {
+        "episodes": 60,
+        "mean_return": 9810.224798125982,
+        "mean_speed_m_s": 10.146978687440313,
+        "long_inversions": 0,
+        "mean_inverted_s": 0.0,
+        "absolute_pitch_p90_deg": 7.298029448109988,
+        "mean_action_change_l2": 2.0425531793256746
+      },
+      "full": {
+        "episodes": 60,
+        "mean_return": 4846.812028855705,
+        "mean_speed_m_s": 5.161908326231564,
+        "long_inversions": 4,
+        "mean_inverted_s": 2.0633333333333335,
+        "absolute_pitch_p90_deg": 31.193790043363023,
+        "mean_action_change_l2": 1.939166340063413
+      }
+    }
+  },
+  "pairs": {
+    "clean_r10_vs_sac_500k": {
+      "clean_matched_speed": {
+        "paired_episodes": 60,
+        "matched_step_mass_per_group": 40456,
+        "reference": {
+          "mean_speed_m_s": 10.804318071531618,
+          "pitch_abs_p90_deg": 9.310938173585667,
+          "mean_action_change_l2": 2.0315455009738974,
+          "pitch_abs_change_deg_s": 83.22980487925004
+        },
+        "candidate": {
+          "mean_speed_m_s": 10.821547040293593,
+          "pitch_abs_p90_deg": 8.816348387897063,
+          "mean_action_change_l2": 2.0840125166483467,
+          "pitch_abs_change_deg_s": 85.72087288786352
+        }
+      },
+      "paired_long_inversions": {
+        "reference_only": [
+          519101,
+          519103,
+          519107,
+          519117,
+          519146,
+          519149,
+          519153
+        ],
+        "candidate_only": [
+          519109,
+          519115,
+          519118,
+          519128,
+          519131,
+          519133,
+          519141,
+          519148
+        ],
+        "both": [
+          519120,
+          519125,
+          519137
+        ]
+      }
+    },
+    "clean_r10_vs_clean_r00": {
+      "clean_matched_speed": {
+        "paired_episodes": 60,
+        "matched_step_mass_per_group": 47579,
+        "reference": {
+          "mean_speed_m_s": 11.151340766697388,
+          "pitch_abs_p90_deg": 9.241188013181262,
+          "mean_action_change_l2": 2.092251220808631,
+          "pitch_abs_change_deg_s": 87.29923081632988
+        },
+        "candidate": {
+          "mean_speed_m_s": 11.14299461250408,
+          "pitch_abs_p90_deg": 8.670960160556257,
+          "mean_action_change_l2": 2.021477446073746,
+          "pitch_abs_change_deg_s": 82.99930445079343
+        }
+      },
+      "paired_long_inversions": {
+        "reference_only": [
+          519102,
+          519104,
+          519111,
+          519113,
+          519117,
+          519122,
+          519124,
+          519126,
+          519129,
+          519146,
+          519149,
+          519153,
+          519154
+        ],
+        "candidate_only": [
+          519109,
+          519115,
+          519118,
+          519125,
+          519128,
+          519131,
+          519137,
+          519148
+        ],
+        "both": [
+          519120,
+          519133,
+          519141
+        ]
+      }
+    },
+    "clean_r50_vs_sac_500k": {
+      "clean_matched_speed": {
+        "paired_episodes": 60,
+        "matched_step_mass_per_group": 46106,
+        "reference": {
+          "mean_speed_m_s": 10.611437355944114,
+          "pitch_abs_p90_deg": 9.774471485616628,
+          "mean_action_change_l2": 2.0632062816020813,
+          "pitch_abs_change_deg_s": 84.10739760571232
+        },
+        "candidate": {
+          "mean_speed_m_s": 10.613815398023883,
+          "pitch_abs_p90_deg": 7.318997677134017,
+          "mean_action_change_l2": 2.0420812403454316,
+          "pitch_abs_change_deg_s": 65.54881499832777
+        }
+      },
+      "paired_long_inversions": {
+        "reference_only": [
+          519101,
+          519103,
+          519107,
+          519120,
+          519137,
+          519146,
+          519149,
+          519153
+        ],
+        "candidate_only": [
+          519114,
+          519156
+        ],
+        "both": [
+          519117,
+          519125
+        ]
+      }
+    },
+    "clean_r50_vs_clean_r00": {
+      "clean_matched_speed": {
+        "paired_episodes": 60,
+        "matched_step_mass_per_group": 37821,
+        "reference": {
+          "mean_speed_m_s": 10.929645436633026,
+          "pitch_abs_p90_deg": 9.28276758040615,
+          "mean_action_change_l2": 2.1477968525659645,
+          "pitch_abs_change_deg_s": 89.99443035054757
+        },
+        "candidate": {
+          "mean_speed_m_s": 10.90484787152116,
+          "pitch_abs_p90_deg": 6.917839718553872,
+          "mean_action_change_l2": 1.9530209107386842,
+          "pitch_abs_change_deg_s": 63.96202701587029
+        }
+      },
+      "paired_long_inversions": {
+        "reference_only": [
+          519102,
+          519104,
+          519111,
+          519113,
+          519120,
+          519122,
+          519124,
+          519126,
+          519129,
+          519133,
+          519141,
+          519146,
+          519149,
+          519153,
+          519154
+        ],
+        "candidate_only": [
+          519114,
+          519125,
+          519156
+        ],
+        "both": [
+          519117
+        ]
+      }
+    }
+  },
+  "raw_evaluation_sha256": {
+    "continuation/sac_500k_clean": {
+      "receipt": "8fee3013198df0ad667e22b0ef9a45a724d446faa2f47e695bd994cdf05be7bb",
+      "trace": "3d88fcf261e01dcc2e3542036e7361be96e56c384371def66f4335b1e14da401",
+      "episode_count": 60,
+      "step": 500000,
+      "checkpoint": "7c1643ff1b0ad1a04058a5b25bd447d4d84d057719801b99f7ca1f2e7a97117d"
+    },
+    "continuation/sac_500k_full": {
+      "receipt": "d819a2ba09cc8e034c311d7dfbf7b4c0cfe52819af05fd509eaccd3a2ca4a7e0",
+      "trace": "149012faa00c2310a3c808b5eb4fc7e1ed9498d32d108155ae41f5c48786f493",
+      "episode_count": 60,
+      "step": 500000,
+      "checkpoint": "7c1643ff1b0ad1a04058a5b25bd447d4d84d057719801b99f7ca1f2e7a97117d"
+    },
+    "continuation/clean_r00_clean": {
+      "receipt": "d3f2d86405a6eaa29a6363ac98662d689a920816a6ea5212cc80576dcc1a365d",
+      "trace": "1f779e96d4bbcf2b736cd59ced6b1856eaa1b1a203fbca797c9b5ef8a130dff5",
+      "episode_count": 60,
+      "step": 525000,
+      "checkpoint": "16d40b82ac850f2bf524e47fdcebed98b81c4aebe08efb960417ca41fe894e72"
+    },
+    "continuation/clean_r00_full": {
+      "receipt": "fffa01ac55c01ac636cb48025321e1f70fb16f5207751d91591f4d0e4c22bc4c",
+      "trace": "ce2f2a38e58afafa2437606e78d72b86719774d71c097aa00905feece811c12b",
+      "episode_count": 60,
+      "step": 525000,
+      "checkpoint": "16d40b82ac850f2bf524e47fdcebed98b81c4aebe08efb960417ca41fe894e72"
+    },
+    "continuation/clean_r10_clean": {
+      "receipt": "677816532c1b36177d9590b43bd222e07f2cfce314234f2e07bc13a584e7172b",
+      "trace": "49eb74df15426a7cb99edc9e9354b9b34e316fab1eaf649079c4ea3bbe91d399",
+      "episode_count": 60,
+      "step": 525000,
+      "checkpoint": "7ad5c23337e732db6e03c8ea687a16f7dd6fa402d48f9ea3c46c13f06c00e625"
+    },
+    "continuation/clean_r10_full": {
+      "receipt": "2ba8b2081d7287dc5930759fc16da2d2537dc5433034f5a7c0b9278790927cc9",
+      "trace": "99a71142c8a1c278caea314a69deea297e09a140aacf89be5bfd2035ffbe34fd",
+      "episode_count": 60,
+      "step": 525000,
+      "checkpoint": "7ad5c23337e732db6e03c8ea687a16f7dd6fa402d48f9ea3c46c13f06c00e625"
+    },
+    "continuation/clean_r50_clean": {
+      "receipt": "e953f8cfe2c2bece1a51316f1dee8860276e30803df0afd21b8caa7eabba8cd1",
+      "trace": "6fd0e57934e59cbbd44ebdb9170191f0675d20f065106ba05b44c74c721add92",
+      "episode_count": 60,
+      "step": 525000,
+      "checkpoint": "740aad73cfe65b38f42f7ada3fa0f73e5c7e5758ee06ff24085a2edf08cbb810"
+    },
+    "continuation/clean_r50_full": {
+      "receipt": "6ca59b35f39111829df72c3c1a7aabf1559991f84b4e6dba922f8137d6646671",
+      "trace": "5f377a3caf72fe2baf4db27d8830d42590bfa21e2f173f6a1c6cdd11ad64ee8c",
+      "episode_count": 60,
+      "step": 525000,
+      "checkpoint": "740aad73cfe65b38f42f7ada3fa0f73e5c7e5758ee06ff24085a2edf08cbb810"
+    }
+  },
+  "episode_count": 480
+}

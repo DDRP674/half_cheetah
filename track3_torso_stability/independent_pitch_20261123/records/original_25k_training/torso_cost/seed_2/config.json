@@ -1,0 +1,15 @@
+{
+  "training_seed": 2,
+  "interaction_seed": 61002,
+  "method": "torso_cost",
+  "parent_group": "smooth_0p3",
+  "parent_start_step": 500000,
+  "fine_tune_steps": 25000,
+  "replay_history_steps": 75000,
+  "learning_rate": 0.0001,
+  "parent_model_sha256": "8f06f1e63e35dd52d5004d4d6271232e01360ce2dc9916f9b2eb6b4446156029",
+  "mean_cost_on_parent_replay": 0.3159613740000958,
+  "pitch_rate_cost": 0.1,
+  "pitch_rate_cap_rad_s": 4.0,
+  "extra_inversion_cost": 2.0
+}

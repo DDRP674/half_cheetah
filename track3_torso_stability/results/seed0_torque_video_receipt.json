@@ -1,0 +1,10 @@
+{
+  "episode": 519206,
+  "torque_nm": 320,
+  "groups": [
+    "clean_r00",
+    "clean_r10"
+  ],
+  "replay_verified": true,
+  "video_sha256": "976a49ec862c510ed5b91e574d1ab676f71db353a6fc4feff906a95de49ff098"
+}

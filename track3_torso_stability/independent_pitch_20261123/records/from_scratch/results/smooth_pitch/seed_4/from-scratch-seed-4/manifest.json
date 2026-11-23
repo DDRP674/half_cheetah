@@ -1,0 +1,78 @@
+{
+  "command": [
+    "/mnt/data/kaigeliang/half_cheetah_study_20261114/.venv/bin/python",
+    "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/source/from_scratch.py",
+    "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/from_scratch",
+    "--seed",
+    "4",
+    "--arm",
+    "smooth_pitch"
+  ],
+  "config": {
+    "action_smoothness_lambda": 0.3,
+    "algo": "sac",
+    "coordination_lambda": 0.0,
+    "deterministic_eval": true,
+    "device": "cpu",
+    "env_id": "HalfCheetah-v5",
+    "eval_episodes": 30,
+    "eval_freq": 50000,
+    "eval_seed": 100000,
+    "experiment": "smooth_pitch",
+    "max_episode_steps": null,
+    "metric_freq": 1000,
+    "observation_noise_std": 0.0,
+    "observation_normalization": false,
+    "output_root": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/from_scratch/results",
+    "policy": "MlpPolicy",
+    "reset_noise_scale": 0.1,
+    "robust_reset_noise_scale": 0.2,
+    "run_name": "from-scratch-seed-4",
+    "sac": {
+      "batch_size": 256,
+      "buffer_size": 1000000,
+      "ent_coef": "auto",
+      "gamma": 0.99,
+      "gradient_steps": 1,
+      "learning_rate": 0.0003,
+      "learning_starts": 100,
+      "policy_kwargs": {
+        "net_arch": [
+          256,
+          256
+        ]
+      },
+      "tau": 0.005,
+      "train_freq": 1
+    },
+    "save_replay_buffer": false,
+    "seed": 4,
+    "torso_upright_lambda": 0.0,
+    "total_steps": 500000,
+    "video_camera": "track",
+    "video_episodes": 0,
+    "video_fps": 20
+  },
+  "created_at_utc": "2026-11-23T02:20:42.579104+00:00",
+  "git": {
+    "branch": null,
+    "commit": null,
+    "status_porcelain": null
+  },
+  "hardware": {
+    "cpu_count": 152,
+    "cuda_available": false,
+    "gpu_name": null,
+    "hostname": "kemove-Super-Server",
+    "platform": "Linux-6.8.0-124-generic-x86_64-with-glibc2.35",
+    "processor": "x86_64"
+  },
+  "software": {
+    "gymnasium": "1.4.0",
+    "mujoco": "4.0.0",
+    "numpy": "2.4.6",
+    "python": "3.11.13",
+    "stable_baselines3": "2.9.2",
+    "torch": "2.8.0"
+  }
+}

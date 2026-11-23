@@ -1,0 +1,788 @@
+{
+  "groups": {
+    "smooth_control": {
+      "raw": {
+        "clean": {
+          "mean_return": 6550.891991825513,
+          "seed_sd": 2653.6150139145902,
+          "inversions": 60,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 6840.2176562246605,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 2331.7164804807644,
+              "inversions": 60
+            },
+            {
+              "seed": 2,
+              "return": 6188.607740188871,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 8011.728498309926,
+              "inversions": 0
+            },
+            {
+              "seed": 4,
+              "return": 9382.189583923346,
+              "inversions": 0
+            }
+          ]
+        },
+        "reset_02": {
+          "mean_return": 6542.077494880222,
+          "seed_sd": 2651.8841566064257,
+          "inversions": 60,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 6821.503148388919,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 2327.1218256583165,
+              "inversions": 60
+            },
+            {
+              "seed": 2,
+              "return": 6186.76817098304,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 7996.797339843349,
+              "inversions": 0
+            },
+            {
+              "seed": 4,
+              "return": 9378.196989527483,
+              "inversions": 0
+            }
+          ]
+        },
+        "obs_005": {
+          "mean_return": 4471.167171411096,
+          "seed_sd": 1434.1872319249737,
+          "inversions": 63,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 4949.85834486503,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 1913.3907847791581,
+              "inversions": 60
+            },
+            {
+              "seed": 2,
+              "return": 5078.673220641044,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 5160.2097557391635,
+              "inversions": 3
+            },
+            {
+              "seed": 4,
+              "return": 5253.7037510310865,
+              "inversions": 0
+            }
+          ]
+        },
+        "obs_010": {
+          "mean_return": 3056.8261801430176,
+          "seed_sd": 915.37635427815,
+          "inversions": 70,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 3429.3281912280513,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 1437.5473646585938,
+              "inversions": 60
+            },
+            {
+              "seed": 2,
+              "return": 3623.5602291437162,
+              "inversions": 4
+            },
+            {
+              "seed": 3,
+              "return": 3258.2522973437685,
+              "inversions": 5
+            },
+            {
+              "seed": 4,
+              "return": 3535.442818340958,
+              "inversions": 1
+            }
+          ]
+        }
+      },
+      "gain050": {
+        "clean": {
+          "mean_return": 6237.070685641471,
+          "seed_sd": 2323.280971098023,
+          "inversions": 75,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 6771.705060160298,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 2322.5506262379026,
+              "inversions": 60
+            },
+            {
+              "seed": 2,
+              "return": 6171.032682532123,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 8100.888170598651,
+              "inversions": 0
+            },
+            {
+              "seed": 4,
+              "return": 7819.176888678379,
+              "inversions": 15
+            }
+          ]
+        },
+        "reset_02": {
+          "mean_return": 6295.441387812807,
+          "seed_sd": 2379.096854918508,
+          "inversions": 71,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 6797.705995394465,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 2312.3078296831077,
+              "inversions": 60
+            },
+            {
+              "seed": 2,
+              "return": 6170.5115157860055,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 8042.284331860822,
+              "inversions": 0
+            },
+            {
+              "seed": 4,
+              "return": 8154.397266339637,
+              "inversions": 11
+            }
+          ]
+        },
+        "obs_005": {
+          "mean_return": 4963.052286716268,
+          "seed_sd": 1626.4475618913216,
+          "inversions": 64,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 5611.503449226596,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 2082.2645331033746,
+              "inversions": 60
+            },
+            {
+              "seed": 2,
+              "return": 5344.577253966405,
+              "inversions": 1
+            },
+            {
+              "seed": 3,
+              "return": 5846.11095781203,
+              "inversions": 2
+            },
+            {
+              "seed": 4,
+              "return": 5930.805239472936,
+              "inversions": 1
+            }
+          ]
+        },
+        "obs_010": {
+          "mean_return": 3586.839038045321,
+          "seed_sd": 1056.5312181530937,
+          "inversions": 70,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 4193.912910555616,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 1709.6384026724766,
+              "inversions": 60
+            },
+            {
+              "seed": 2,
+              "return": 4040.716957590143,
+              "inversions": 4
+            },
+            {
+              "seed": 3,
+              "return": 3865.588627066064,
+              "inversions": 6
+            },
+            {
+              "seed": 4,
+              "return": 4124.338292342307,
+              "inversions": 0
+            }
+          ]
+        }
+      },
+      "gain080": {
+        "clean": {
+          "mean_return": 6548.713664049832,
+          "seed_sd": 2661.1807632279783,
+          "inversions": 60,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 6796.85854088906,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 2318.2209953117344,
+              "inversions": 60
+            },
+            {
+              "seed": 2,
+              "return": 6198.847053970319,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 8058.147178590705,
+              "inversions": 0
+            },
+            {
+              "seed": 4,
+              "return": 9371.494551487342,
+              "inversions": 0
+            }
+          ]
+        },
+        "reset_02": {
+          "mean_return": 6534.0480332206,
+          "seed_sd": 2649.574021860292,
+          "inversions": 60,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 6803.29739437076,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 2316.8518453810207,
+              "inversions": 60
+            },
+            {
+              "seed": 2,
+              "return": 6185.286320371013,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 8022.38555515875,
+              "inversions": 0
+            },
+            {
+              "seed": 4,
+              "return": 9342.419050821456,
+              "inversions": 0
+            }
+          ]
+        },
+        "obs_005": {
+          "mean_return": 4717.863481616779,
+          "seed_sd": 1537.459935875094,
+          "inversions": 63,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 5209.53798514785,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 1988.8065972859977,
+              "inversions": 60
+            },
+            {
+              "seed": 2,
+              "return": 5229.22116816452,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 5666.22691594492,
+              "inversions": 2
+            },
+            {
+              "seed": 4,
+              "return": 5495.524741540605,
+              "inversions": 1
+            }
+          ]
+        },
+        "obs_010": {
+          "mean_return": 3257.004402078639,
+          "seed_sd": 959.2575879331091,
+          "inversions": 67,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 3674.4528594182984,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 1563.4226854041524,
+              "inversions": 60
+            },
+            {
+              "seed": 2,
+              "return": 3895.5424270080885,
+              "inversions": 1
+            },
+            {
+              "seed": 3,
+              "return": 3459.1324352189044,
+              "inversions": 5
+            },
+            {
+              "seed": 4,
+              "return": 3692.4716033437508,
+              "inversions": 1
+            }
+          ]
+        }
+      }
+    },
+    "smooth_pitch": {
+      "raw": {
+        "clean": {
+          "mean_return": 6504.224525844527,
+          "seed_sd": 2736.1341584344063,
+          "inversions": 61,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 6468.466411403652,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 8478.656991463848,
+              "inversions": 0
+            },
+            {
+              "seed": 2,
+              "return": 9302.368681518743,
+              "inversions": 1
+            },
+            {
+              "seed": 3,
+              "return": 6006.339641198455,
+              "inversions": 0
+            },
+            {
+              "seed": 4,
+              "return": 2265.2909036379383,
+              "inversions": 60
+            }
+          ]
+        },
+        "reset_02": {
+          "mean_return": 6522.766507960187,
+          "seed_sd": 2762.321189612623,
+          "inversions": 60,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 6456.166241117214,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 8479.605050244192,
+              "inversions": 0
+            },
+            {
+              "seed": 2,
+              "return": 9405.634555620249,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 6005.146274070054,
+              "inversions": 0
+            },
+            {
+              "seed": 4,
+              "return": 2267.2804187492225,
+              "inversions": 60
+            }
+          ]
+        },
+        "obs_005": {
+          "mean_return": 4541.665630235605,
+          "seed_sd": 1581.5411007968473,
+          "inversions": 62,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 5519.936986000255,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 5203.064867420015,
+              "inversions": 1
+            },
+            {
+              "seed": 2,
+              "return": 5207.872738982378,
+              "inversions": 1
+            },
+            {
+              "seed": 3,
+              "return": 5048.283545251294,
+              "inversions": 0
+            },
+            {
+              "seed": 4,
+              "return": 1729.1700135240853,
+              "inversions": 60
+            }
+          ]
+        },
+        "obs_010": {
+          "mean_return": 2916.96220587104,
+          "seed_sd": 988.0066279258253,
+          "inversions": 67,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 3435.658820360633,
+              "inversions": 2
+            },
+            {
+              "seed": 1,
+              "return": 3378.2549073463106,
+              "inversions": 1
+            },
+            {
+              "seed": 2,
+              "return": 3092.1512457301005,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 3506.6094085639998,
+              "inversions": 4
+            },
+            {
+              "seed": 4,
+              "return": 1172.1366473541575,
+              "inversions": 60
+            }
+          ]
+        }
+      },
+      "gain050": {
+        "clean": {
+          "mean_return": 6435.976227129808,
+          "seed_sd": 2660.1003375992964,
+          "inversions": 60,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 6509.264424541657,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 8257.190891926088,
+              "inversions": 0
+            },
+            {
+              "seed": 2,
+              "return": 9153.64279293317,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 5995.444545070257,
+              "inversions": 0
+            },
+            {
+              "seed": 4,
+              "return": 2264.3384811778656,
+              "inversions": 60
+            }
+          ]
+        },
+        "reset_02": {
+          "mean_return": 6416.410187241121,
+          "seed_sd": 2647.2514427190613,
+          "inversions": 61,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 6486.126117193252,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 8239.397046342023,
+              "inversions": 0
+            },
+            {
+              "seed": 2,
+              "return": 9111.53647765734,
+              "inversions": 1
+            },
+            {
+              "seed": 3,
+              "return": 5982.042077696448,
+              "inversions": 0
+            },
+            {
+              "seed": 4,
+              "return": 2262.94921731654,
+              "inversions": 60
+            }
+          ]
+        },
+        "obs_005": {
+          "mean_return": 4959.8531493255705,
+          "seed_sd": 1691.0613165971877,
+          "inversions": 63,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 5713.894261436782,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 5832.099219153591,
+              "inversions": 2
+            },
+            {
+              "seed": 2,
+              "return": 5958.376655586094,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 5330.822025932824,
+              "inversions": 1
+            },
+            {
+              "seed": 4,
+              "return": 1964.0735845185636,
+              "inversions": 60
+            }
+          ]
+        },
+        "obs_010": {
+          "mean_return": 3390.96103762777,
+          "seed_sd": 1054.1192503861405,
+          "inversions": 68,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 3762.803653864684,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 4051.2121338382835,
+              "inversions": 1
+            },
+            {
+              "seed": 2,
+              "return": 3759.332718495301,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 3864.2107184774854,
+              "inversions": 7
+            },
+            {
+              "seed": 4,
+              "return": 1517.2459634630961,
+              "inversions": 60
+            }
+          ]
+        }
+      },
+      "gain080": {
+        "clean": {
+          "mean_return": 6511.8869415322015,
+          "seed_sd": 2749.0881368217756,
+          "inversions": 60,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 6470.627519025807,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 8440.878937495649,
+              "inversions": 0
+            },
+            {
+              "seed": 2,
+              "return": 9381.210944417095,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 5998.756199037463,
+              "inversions": 0
+            },
+            {
+              "seed": 4,
+              "return": 2267.961107684996,
+              "inversions": 60
+            }
+          ]
+        },
+        "reset_02": {
+          "mean_return": 6500.18883740249,
+          "seed_sd": 2747.811707679688,
+          "inversions": 61,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 6461.534888901857,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 8422.951712673028,
+              "inversions": 0
+            },
+            {
+              "seed": 2,
+              "return": 9382.779564253851,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 5965.260422059887,
+              "inversions": 1
+            },
+            {
+              "seed": 4,
+              "return": 2268.417599123827,
+              "inversions": 60
+            }
+          ]
+        },
+        "obs_005": {
+          "mean_return": 4696.383795172548,
+          "seed_sd": 1617.9713976626795,
+          "inversions": 65,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 5579.285737340389,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 5463.6040700656185,
+              "inversions": 2
+            },
+            {
+              "seed": 2,
+              "return": 5529.267941728617,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 5086.877347806518,
+              "inversions": 3
+            },
+            {
+              "seed": 4,
+              "return": 1822.883878921597,
+              "inversions": 60
+            }
+          ]
+        },
+        "obs_010": {
+          "mean_return": 3099.2733075620936,
+          "seed_sd": 1001.9899803651657,
+          "inversions": 68,
+          "per_seed": [
+            {
+              "seed": 0,
+              "return": 3632.865654805399,
+              "inversions": 0
+            },
+            {
+              "seed": 1,
+              "return": 3609.6569899994233,
+              "inversions": 1
+            },
+            {
+              "seed": 2,
+              "return": 3412.3380879763304,
+              "inversions": 0
+            },
+            {
+              "seed": 3,
+              "return": 3527.986832135347,
+              "inversions": 7
+            },
+            {
+              "seed": 4,
+              "return": 1313.5189728939692,
+              "inversions": 60
+            }
+          ]
+        }
+      }
+    }
+  }
+}

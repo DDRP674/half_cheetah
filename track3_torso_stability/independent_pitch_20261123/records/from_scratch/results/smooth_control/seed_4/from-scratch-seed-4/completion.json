@@ -1,0 +1,6 @@
+{
+  "completed": true,
+  "final_model": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/from_scratch/results/smooth_control/seed_4/from-scratch-seed-4/models/final_model.zip",
+  "total_steps": 500000,
+  "wall_time_seconds": 5644.262482319027
+}

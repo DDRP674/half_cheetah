@@ -1,0 +1,1706 @@
+{
+  "impulse": {
+    "clean_r50": {
+      "-480": {
+        "original_episodes": 40,
+        "pre_pulse_running": 40,
+        "any_inverted_first_5_s": 1,
+        "recovered_in_5_s": 39,
+        "median_recovery_start_s_among_recovered": 0.1,
+        "mean_recovery_start_censored_at_5_s": 0.9775,
+        "mean_peak_pitch_first_1_s_deg": 38.848822308569936,
+        "mean_inverted_s_first_5_s": 0.0037500000000000007,
+        "episodes": {
+          "519200": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.655723207176848,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 35.29658103176428,
+            "recovery_start_after_pulse_s": 0.15000000000000002
+          },
+          "519201": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.52819666829906,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 29.78915623191625,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519202": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.737851461059009,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 11.41059533280542,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519203": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.418729809209893,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 44.82221654931176,
+            "recovery_start_after_pulse_s": 2.15
+          },
+          "519204": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.263379060739723,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 38.212138014119674,
+            "recovery_start_after_pulse_s": 0.6000000000000001
+          },
+          "519205": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.871575360061868,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 28.228645672869586,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519206": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.412398320414553,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 30.49614477155069,
+            "recovery_start_after_pulse_s": 0.1
+          },
+          "519207": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.672021295653565,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 74.15623184166488,
+            "recovery_start_after_pulse_s": 3.8000000000000003
+          },
+          "519208": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.454274180194204,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 33.600999205193105,
+            "recovery_start_after_pulse_s": 0.2
+          },
+          "519209": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.884603244945069,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 37.165117740463465,
+            "recovery_start_after_pulse_s": 2.0
+          },
+          "519210": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 9.83560157562853,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 14.639204886312541,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519211": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.620684562197184,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 13.82071742272497,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519212": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.304115124254864,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 0.15000000000000002,
+            "peak_pitch_first_1_s_deg": 92.91764353187259,
+            "recovery_start_after_pulse_s": 4.25
+          },
+          "519213": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.303930165018969,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 63.509276265747815,
+            "recovery_start_after_pulse_s": 0.75
+          },
+          "519214": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.734900821371,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 17.003358454917187,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519215": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.485409073743298,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 60.01055268916099,
+            "recovery_start_after_pulse_s": null
+          },
+          "519216": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.551536723240105,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 18.244157462776773,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519217": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.676796076962972,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 30.675764040822795,
+            "recovery_start_after_pulse_s": 0.1
+          },
+          "519218": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.60118588365215,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 64.13624556133315,
+            "recovery_start_after_pulse_s": 0.7000000000000001
+          },
+          "519219": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.554014457014617,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 55.630937072214586,
+            "recovery_start_after_pulse_s": 0.55
+          },
+          "519220": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.589720423584637,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 69.07979299300801,
+            "recovery_start_after_pulse_s": 0.8
+          },
+          "519221": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.80520414538259,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 21.85903217510585,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519222": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.58612403002455,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 29.9308591444048,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519223": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.840899054612507,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 30.16652110070009,
+            "recovery_start_after_pulse_s": 0.1
+          },
+          "519224": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.540501584277735,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 80.1139473058359,
+            "recovery_start_after_pulse_s": 4.05
+          },
+          "519225": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.515463953360452,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 46.497857265316256,
+            "recovery_start_after_pulse_s": 2.15
+          },
+          "519226": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.555348418857449,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 50.739307115465465,
+            "recovery_start_after_pulse_s": 0.45
+          },
+          "519227": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.537708896604329,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 9.494732467427118,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519228": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.983921601743774,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 28.495791799913604,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519229": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.47543187554622,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 33.418988992041136,
+            "recovery_start_after_pulse_s": 0.15000000000000002
+          },
+          "519230": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.54450319215185,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 54.899316889878016,
+            "recovery_start_after_pulse_s": 3.5
+          },
+          "519231": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.367557180509905,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 18.793029953901826,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519232": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.60164834603448,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 19.900282060115416,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519233": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.679423806954702,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 23.109013560918555,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519234": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.447441854339417,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 42.206004348779494,
+            "recovery_start_after_pulse_s": 3.0
+          },
+          "519235": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.426292749422672,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 60.628738716186966,
+            "recovery_start_after_pulse_s": 0.75
+          },
+          "519236": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.979711094781166,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 32.956791739695184,
+            "recovery_start_after_pulse_s": 0.1
+          },
+          "519237": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.303283351208705,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 56.08264411321278,
+            "recovery_start_after_pulse_s": 3.7
+          },
+          "519238": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.60579264122454,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 25.142920351250265,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519239": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.685673006055168,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 26.671636470098118,
+            "recovery_start_after_pulse_s": 0.0
+          }
+        }
+      },
+      "-320": {
+        "original_episodes": 40,
+        "pre_pulse_running": 40,
+        "any_inverted_first_5_s": 0,
+        "recovered_in_5_s": 40,
+        "median_recovery_start_s_among_recovered": 0.0,
+        "mean_recovery_start_censored_at_5_s": 0.11125,
+        "mean_peak_pitch_first_1_s_deg": 25.128994951468407,
+        "mean_inverted_s_first_5_s": 0.0,
+        "episodes": {
+          "519200": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.655723207176848,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 21.602689186272595,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519201": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.52819666829906,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 22.828119010671013,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519202": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.737851461059009,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 37.18378646650937,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519203": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.418729809209893,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 32.316963066891546,
+            "recovery_start_after_pulse_s": 0.25
+          },
+          "519204": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.263379060739723,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 30.426844087153665,
+            "recovery_start_after_pulse_s": 0.25
+          },
+          "519205": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.871575360061868,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 21.339851117317142,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519206": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.412398320414553,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 23.108971563712544,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519207": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.672021295653565,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 27.450865390460397,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519208": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.454274180194204,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 33.077146462839146,
+            "recovery_start_after_pulse_s": 0.5
+          },
+          "519209": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.884603244945069,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 29.87190115291617,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519210": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 9.83560157562853,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 20.369185636320868,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519211": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.620684562197184,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 14.273989489094248,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519212": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.304115124254864,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 38.156982158129765,
+            "recovery_start_after_pulse_s": 0.7000000000000001
+          },
+          "519213": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.303930165018969,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 37.65336610512634,
+            "recovery_start_after_pulse_s": 0.4
+          },
+          "519214": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.734900821371,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 8.547168104089351,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519215": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.485409073743298,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 32.74758917287524,
+            "recovery_start_after_pulse_s": 0.2
+          },
+          "519216": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.551536723240105,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 15.175820637158747,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519217": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.676796076962972,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 23.942842624169256,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519218": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.60118588365215,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 35.938153797252646,
+            "recovery_start_after_pulse_s": 0.4
+          },
+          "519219": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.554014457014617,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 29.480221407960368,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519220": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.589720423584637,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 17.346644342348597,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519221": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.80520414538259,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 21.723220441476492,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519222": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.58612403002455,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 33.206956642913426,
+            "recovery_start_after_pulse_s": 0.55
+          },
+          "519223": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.840899054612507,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 23.32208917848674,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519224": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.540501584277735,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 22.224854813228546,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519225": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.515463953360452,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 30.896401407880138,
+            "recovery_start_after_pulse_s": 0.2
+          },
+          "519226": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.555348418857449,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 22.458780254100123,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519227": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.537708896604329,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 20.321668394894044,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519228": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.983921601743774,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 21.718696701813926,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519229": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.47543187554622,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 19.029032025104883,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519230": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.54450319215185,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 20.08590523229587,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519231": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.367557180509905,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 20.450990533905742,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519232": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.60164834603448,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 17.33363579286311,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519233": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.679423806954702,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 20.491922063129497,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519234": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.447441854339417,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 19.737443240113187,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519235": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.426292749422672,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 32.35400343273848,
+            "recovery_start_after_pulse_s": 0.4
+          },
+          "519236": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.979711094781166,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 26.353189939885134,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519237": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.303283351208705,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 31.039707183864905,
+            "recovery_start_after_pulse_s": 0.1
+          },
+          "519238": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.60579264122454,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 30.023488258562015,
+            "recovery_start_after_pulse_s": 0.5
+          },
+          "519239": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.685673006055168,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 19.548711542210885,
+            "recovery_start_after_pulse_s": 0.0
+          }
+        }
+      },
+      "0": {
+        "original_episodes": 40,
+        "pre_pulse_running": 40,
+        "any_inverted_first_5_s": 0,
+        "recovered_in_5_s": 40,
+        "median_recovery_start_s_among_recovered": 0.0,
+        "mean_recovery_start_censored_at_5_s": 0.0,
+        "mean_peak_pitch_first_1_s_deg": 8.561103199274068,
+        "mean_inverted_s_first_5_s": 0.0,
+        "episodes": {
+          "519200": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.655723207176848,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 6.878150005819441,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519201": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.52819666829906,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 9.165184970839029,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519202": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.737851461059009,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 7.205666053679999,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519203": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.418729809209893,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 7.205088069677761,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519204": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.263379060739723,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 7.490597359140206,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519205": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.871575360061868,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 7.511570883037258,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519206": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.412398320414553,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 7.058663745355508,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519207": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.672021295653565,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 7.6533738547039825,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519208": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.454274180194204,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 7.176316088536693,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519209": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.884603244945069,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 9.889881573695561,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519210": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 9.83560157562853,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 8.614662517102174,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519211": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.620684562197184,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 9.448087952822318,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519212": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.304115124254864,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 8.44149097034802,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519213": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.303930165018969,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 7.548363127412515,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519214": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.734900821371,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 9.496010357231015,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519215": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.485409073743298,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 9.427153561403893,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519216": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.551536723240105,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 9.017186118365657,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519217": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.676796076962972,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 8.522426759838309,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519218": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.60118588365215,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 9.369693166565149,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519219": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.554014457014617,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 8.978054417988284,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519220": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.589720423584637,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 9.086944977814436,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519221": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.80520414538259,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 11.223895483473747,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519222": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.58612403002455,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 10.282604057193408,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519223": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.840899054612507,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 8.708262352953598,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519224": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.540501584277735,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 10.25212247525603,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519225": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.515463953360452,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 9.057932241871196,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519226": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.555348418857449,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 8.325479784066882,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519227": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.537708896604329,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 10.496289747212282,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519228": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.983921601743774,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 7.83069941558116,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519229": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.47543187554622,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 8.811989456144683,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519230": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.54450319215185,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 6.8531756649295765,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519231": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.367557180509905,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 8.456993992032231,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519232": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.60164834603448,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 7.540529036198498,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519233": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.679423806954702,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 10.942500563502556,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519234": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.447441854339417,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 8.149418353185423,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519235": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.426292749422672,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 7.35388866410252,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519236": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.979711094781166,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 8.869978866594332,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519237": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.303283351208705,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 8.097468854472242,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519238": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.60579264122454,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 8.537785621039024,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519239": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.685673006055168,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 7.4685468097761625,
+            "recovery_start_after_pulse_s": 0.0
+          }
+        }
+      },
+      "320": {
+        "original_episodes": 40,
+        "pre_pulse_running": 40,
+        "any_inverted_first_5_s": 2,
+        "recovered_in_5_s": 37,
+        "median_recovery_start_s_among_recovered": 2.2,
+        "mean_recovery_start_censored_at_5_s": 2.045,
+        "mean_peak_pitch_first_1_s_deg": 51.627085092149784,
+        "mean_inverted_s_first_5_s": 0.21125000000000002,
+        "episodes": {
+          "519200": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.655723207176848,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 63.086440557651855,
+            "recovery_start_after_pulse_s": 3.85
+          },
+          "519201": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.52819666829906,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 28.30790369993197,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519202": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.737851461059009,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 58.82334146977725,
+            "recovery_start_after_pulse_s": 1.0
+          },
+          "519203": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.418729809209893,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 62.59207756006593,
+            "recovery_start_after_pulse_s": 4.15
+          },
+          "519204": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.263379060739723,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 4.1000000000000005,
+            "peak_pitch_first_1_s_deg": 97.43281462176625,
+            "recovery_start_after_pulse_s": null
+          },
+          "519205": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.871575360061868,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 71.14297639852113,
+            "recovery_start_after_pulse_s": 2.85
+          },
+          "519206": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.412398320414553,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 30.56984664010361,
+            "recovery_start_after_pulse_s": 0.25
+          },
+          "519207": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.672021295653565,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 54.343102574400824,
+            "recovery_start_after_pulse_s": 2.85
+          },
+          "519208": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.454274180194204,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 55.595025152677614,
+            "recovery_start_after_pulse_s": 2.3000000000000003
+          },
+          "519209": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.884603244945069,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 51.67734767796903,
+            "recovery_start_after_pulse_s": 3.25
+          },
+          "519210": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 9.83560157562853,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 63.88542655018825,
+            "recovery_start_after_pulse_s": 2.3000000000000003
+          },
+          "519211": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.620684562197184,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 53.57712321742386,
+            "recovery_start_after_pulse_s": 2.15
+          },
+          "519212": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.304115124254864,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 57.63934099660662,
+            "recovery_start_after_pulse_s": 1.4500000000000002
+          },
+          "519213": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.303930165018969,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 20.665221939292856,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519214": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.734900821371,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 53.801430449480634,
+            "recovery_start_after_pulse_s": 2.45
+          },
+          "519215": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.485409073743298,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 55.672418211571866,
+            "recovery_start_after_pulse_s": 1.9000000000000001
+          },
+          "519216": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.551536723240105,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 67.3415882970339,
+            "recovery_start_after_pulse_s": 2.85
+          },
+          "519217": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.676796076962972,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 24.55614573436094,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519218": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.60118588365215,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 23.159108373548026,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519219": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.554014457014617,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 20.099782176525594,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519220": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.589720423584637,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 28.518160446012143,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519221": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.80520414538259,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 73.46703682968585,
+            "recovery_start_after_pulse_s": 4.4
+          },
+          "519222": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.58612403002455,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 51.146152386863356,
+            "recovery_start_after_pulse_s": 0.75
+          },
+          "519223": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.840899054612507,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 26.202009171167102,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519224": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.540501584277735,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 39.63827957445539,
+            "recovery_start_after_pulse_s": 2.2
+          },
+          "519225": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.515463953360452,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 54.455156965356615,
+            "recovery_start_after_pulse_s": 2.6
+          },
+          "519226": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.555348418857449,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 18.849949119179048,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519227": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.537708896604329,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 61.145117018886765,
+            "recovery_start_after_pulse_s": 1.1
+          },
+          "519228": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.983921601743774,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 38.169708383541646,
+            "recovery_start_after_pulse_s": 2.3000000000000003
+          },
+          "519229": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.47543187554622,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 4.3500000000000005,
+            "peak_pitch_first_1_s_deg": 122.01877589500783,
+            "recovery_start_after_pulse_s": null
+          },
+          "519230": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.54450319215185,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 61.98627795175567,
+            "recovery_start_after_pulse_s": 3.95
+          },
+          "519231": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.367557180509905,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 59.985659313611364,
+            "recovery_start_after_pulse_s": 2.6
+          },
+          "519232": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.60164834603448,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 77.69576405369646,
+            "recovery_start_after_pulse_s": 2.9000000000000004
+          },
+          "519233": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.679423806954702,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 63.711105223769756,
+            "recovery_start_after_pulse_s": 3.4000000000000004
+          },
+          "519234": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.447441854339417,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 65.80609569381885,
+            "recovery_start_after_pulse_s": 2.7
+          },
+          "519235": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.426292749422672,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 23.87244975929731,
+            "recovery_start_after_pulse_s": 0.0
+          },
+          "519236": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.979711094781166,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 30.869729059204662,
+            "recovery_start_after_pulse_s": 0.35000000000000003
+          },
+          "519237": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.303283351208705,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 53.81684830935496,
+            "recovery_start_after_pulse_s": 0.35000000000000003
+          },
+          "519238": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.60579264122454,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 42.640094471034736,
+            "recovery_start_after_pulse_s": null
+          },
+          "519239": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.685673006055168,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 57.1205717613936,
+            "recovery_start_after_pulse_s": 3.6
+          }
+        }
+      },
+      "480": {
+        "original_episodes": 40,
+        "pre_pulse_running": 40,
+        "any_inverted_first_5_s": 22,
+        "recovered_in_5_s": 17,
+        "median_recovery_start_s_among_recovered": 3.25,
+        "mean_recovery_start_censored_at_5_s": 4.242500000000001,
+        "mean_peak_pitch_first_1_s_deg": 119.6647376128728,
+        "mean_inverted_s_first_5_s": 1.7637500000000004,
+        "episodes": {
+          "519200": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.655723207176848,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 0.6000000000000001,
+            "peak_pitch_first_1_s_deg": 171.47495683506463,
+            "recovery_start_after_pulse_s": null
+          },
+          "519201": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.52819666829906,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 1.5,
+            "peak_pitch_first_1_s_deg": 178.0666088766258,
+            "recovery_start_after_pulse_s": null
+          },
+          "519202": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.737851461059009,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 78.58776161481182,
+            "recovery_start_after_pulse_s": null
+          },
+          "519203": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.418729809209893,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 69.90396915505731,
+            "recovery_start_after_pulse_s": 3.0
+          },
+          "519204": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.263379060739723,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 67.10142534982306,
+            "recovery_start_after_pulse_s": 3.1500000000000004
+          },
+          "519205": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.871575360061868,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 0.8,
+            "peak_pitch_first_1_s_deg": 177.86612486422277,
+            "recovery_start_after_pulse_s": null
+          },
+          "519206": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.412398320414553,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 0.75,
+            "peak_pitch_first_1_s_deg": 176.23459435764744,
+            "recovery_start_after_pulse_s": null
+          },
+          "519207": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.672021295653565,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 70.18669585482169,
+            "recovery_start_after_pulse_s": 3.7
+          },
+          "519208": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.454274180194204,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 58.460212010475274,
+            "recovery_start_after_pulse_s": 3.1
+          },
+          "519209": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.884603244945069,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 55.50049000661653,
+            "recovery_start_after_pulse_s": 2.5
+          },
+          "519210": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 9.83560157562853,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 4.65,
+            "peak_pitch_first_1_s_deg": 125.69030772584928,
+            "recovery_start_after_pulse_s": null
+          },
+          "519211": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.620684562197184,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 67.74047223132936,
+            "recovery_start_after_pulse_s": 4.1000000000000005
+          },
+          "519212": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.304115124254864,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 61.97914624041863,
+            "recovery_start_after_pulse_s": 3.6
+          },
+          "519213": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.303930165018969,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 80.88293904632083,
+            "recovery_start_after_pulse_s": 3.4000000000000004
+          },
+          "519214": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.734900821371,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 68.28937224836156,
+            "recovery_start_after_pulse_s": 3.3000000000000003
+          },
+          "519215": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.485409073743298,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 69.55344023265128,
+            "recovery_start_after_pulse_s": 3.25
+          },
+          "519216": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.551536723240105,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 4.75,
+            "peak_pitch_first_1_s_deg": 167.03959225922057,
+            "recovery_start_after_pulse_s": null
+          },
+          "519217": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.676796076962972,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 4.25,
+            "peak_pitch_first_1_s_deg": 124.99559670605164,
+            "recovery_start_after_pulse_s": null
+          },
+          "519218": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.60118588365215,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 82.23352932782619,
+            "recovery_start_after_pulse_s": 4.45
+          },
+          "519219": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.554014457014617,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 72.2416277697015,
+            "recovery_start_after_pulse_s": 3.5
+          },
+          "519220": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.589720423584637,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 54.49085468123404,
+            "recovery_start_after_pulse_s": 1.8
+          },
+          "519221": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.80520414538259,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 4.7,
+            "peak_pitch_first_1_s_deg": 179.4799853856039,
+            "recovery_start_after_pulse_s": null
+          },
+          "519222": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.58612403002455,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 54.87003601392145,
+            "recovery_start_after_pulse_s": 1.75
+          },
+          "519223": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.840899054612507,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 3.95,
+            "peak_pitch_first_1_s_deg": 125.933945119992,
+            "recovery_start_after_pulse_s": null
+          },
+          "519224": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.540501584277735,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 0.7000000000000001,
+            "peak_pitch_first_1_s_deg": 171.0466463646067,
+            "recovery_start_after_pulse_s": null
+          },
+          "519225": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.515463953360452,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 61.21972085192513,
+            "recovery_start_after_pulse_s": 2.7
+          },
+          "519226": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.555348418857449,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 81.4357796436827,
+            "recovery_start_after_pulse_s": 4.5
+          },
+          "519227": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.537708896604329,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 4.7,
+            "peak_pitch_first_1_s_deg": 136.06653089211622,
+            "recovery_start_after_pulse_s": null
+          },
+          "519228": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.983921601743774,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 0.65,
+            "peak_pitch_first_1_s_deg": 171.46245170145252,
+            "recovery_start_after_pulse_s": null
+          },
+          "519229": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.47543187554622,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 4.65,
+            "peak_pitch_first_1_s_deg": 175.18532587548427,
+            "recovery_start_after_pulse_s": null
+          },
+          "519230": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.54450319215185,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 0.8500000000000001,
+            "peak_pitch_first_1_s_deg": 178.00117805252745,
+            "recovery_start_after_pulse_s": null
+          },
+          "519231": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.367557180509905,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 4.7,
+            "peak_pitch_first_1_s_deg": 136.46330480622277,
+            "recovery_start_after_pulse_s": null
+          },
+          "519232": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.60164834603448,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 4.75,
+            "peak_pitch_first_1_s_deg": 169.11425514419665,
+            "recovery_start_after_pulse_s": null
+          },
+          "519233": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.679423806954702,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 4.65,
+            "peak_pitch_first_1_s_deg": 174.709259949316,
+            "recovery_start_after_pulse_s": null
+          },
+          "519234": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.447441854339417,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 4.7,
+            "peak_pitch_first_1_s_deg": 175.41312925481827,
+            "recovery_start_after_pulse_s": null
+          },
+          "519235": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.426292749422672,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 4.55,
+            "peak_pitch_first_1_s_deg": 179.43534333482617,
+            "recovery_start_after_pulse_s": null
+          },
+          "519236": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.979711094781166,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 4.3500000000000005,
+            "peak_pitch_first_1_s_deg": 117.46055657161517,
+            "recovery_start_after_pulse_s": null
+          },
+          "519237": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.303283351208705,
+            "any_inverted_first_5_s": false,
+            "inverted_seconds_first_5_s": 0.0,
+            "peak_pitch_first_1_s_deg": 66.10232873730881,
+            "recovery_start_after_pulse_s": 2.9000000000000004
+          },
+          "519238": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.60579264122454,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 0.7000000000000001,
+            "peak_pitch_first_1_s_deg": 177.0556179187103,
+            "recovery_start_after_pulse_s": null
+          },
+          "519239": {
+            "pre_pulse_running": true,
+            "pre_pulse_speed_m_s": 10.685673006055168,
+            "any_inverted_first_5_s": true,
+            "inverted_seconds_first_5_s": 4.65,
+            "peak_pitch_first_1_s_deg": 177.61439150245434,
+            "recovery_start_after_pulse_s": null
+          }
+        }
+      }
+    }
+  },
+  "raw_evaluation_sha256": {
+    "impulse/clean_r50_0": {
+      "receipt": "ab46cb9299226326c5c83781e5fec4fba1f15f988723b1e2098dc83016258195",
+      "trace": "291225381cd0d0b4c5358511268dbab6b8a1ec62e90ce2d707208a897ee7e76e",
+      "episode_count": 40,
+      "step": 525000,
+      "checkpoint": "740aad73cfe65b38f42f7ada3fa0f73e5c7e5758ee06ff24085a2edf08cbb810"
+    },
+    "impulse/clean_r50_-480": {
+      "receipt": "1852cadaf1f026eba2aa6b369c4d48d1c659146e2c80afbb2c5a1a94bfd22421",
+      "trace": "84d22dfd79196816c642bce85e0decf22a0c34b48703fa968ff9380f76d452de",
+      "episode_count": 40,
+      "step": 525000,
+      "checkpoint": "740aad73cfe65b38f42f7ada3fa0f73e5c7e5758ee06ff24085a2edf08cbb810"
+    },
+    "impulse/clean_r50_-320": {
+      "receipt": "192bfd81a5d640d0ad9607d32c35c6bc3fe2e84e67c8a974ea9eaed8f1735985",
+      "trace": "0a10386bc4b7da5ef7988bfacd5fa7b48bf5a4825f430e46f9cdcb710a462153",
+      "episode_count": 40,
+      "step": 525000,
+      "checkpoint": "740aad73cfe65b38f42f7ada3fa0f73e5c7e5758ee06ff24085a2edf08cbb810"
+    },
+    "impulse/clean_r50_320": {
+      "receipt": "5728388bdcfb26e090608f7d1dc61e2854f84fb33f98695e5ef6c4b5c6eb325f",
+      "trace": "d8a54ceece3315fd0ef853a8b8dc8e87adf3228de3c2965426f45f800d3c6732",
+      "episode_count": 40,
+      "step": 525000,
+      "checkpoint": "740aad73cfe65b38f42f7ada3fa0f73e5c7e5758ee06ff24085a2edf08cbb810"
+    },
+    "impulse/clean_r50_480": {
+      "receipt": "958903cab59d26c111cd56ac320a6b80719f227b2f97ec2dbbceb10087bb2294",
+      "trace": "582203ca9a563e589d6781b0e45fdf0e41a25b57f0c9c8c68952e070b61d4f11",
+      "episode_count": 40,
+      "step": 525000,
+      "checkpoint": "740aad73cfe65b38f42f7ada3fa0f73e5c7e5758ee06ff24085a2edf08cbb810"
+    }
+  },
+  "screen_summary_sha256": "56b0635b9a8923b94c505d9815f8d6f38e8da6e98f75bf4149be7c3a3d674d53",
+  "selection_sha256": "5efc1a413741997aa27557b28de10c09cc2a590c38db687ccd6579ade8cd9327",
+  "episode_count": 200
+}

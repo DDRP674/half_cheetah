@@ -1,0 +1,9 @@
+[
+  {"start":0.30,"end":10.70,"text":"This replay starts thirty-nine seconds into the run. The point one action cost earns more forward reward and spends less on control, even with bigger torso swings."},
+  {"start":11.22,"end":20.20,"text":"At matched speeds, the pitch-rate penalty steadies the torso. Pitch P ninety falls twelve percent. The policy keeps ninety-nine percent of return and speed."},
+  {"start":20.64,"end":29.17,"text":"The full-budget comparison covers nine settings, including action smoothing, upright rewards, coordination, and observation noise."},
+  {"start":29.63,"end":36.15,"text":"In the actor-loss pilots, weight ten nearly stalls. Weight one keeps moving in this rollout."},
+  {"start":36.64,"end":43.13,"text":"Four reward variants isolate the pitch-rate cost. Most of the stability gain comes from that term."},
+  {"start":43.64,"end":50.23,"text":"With noisy observations, the baseline flips and almost stops. The point three action cost stays upright."},
+  {"start":50.63,"end":58.09,"text":"On fresh noisy runs, the pitch-rate policy has fewer prolonged inversions than the continuation control. It still flips late here."}
+]

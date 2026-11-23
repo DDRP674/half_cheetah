@@ -1,0 +1,69 @@
+{
+  "development_summary_sha256": "6380cf97c6dce334fed0901e9ab73c6dc9ec6fbdfb8459b4c908033099494029",
+  "protocol_sha256": "65afbcbf6ebac1dabde9b110b065da416c81137d1890bc36969e4760fe5dcdbc",
+  "selection": {
+    "smooth": {
+      "control": "smooth_control",
+      "candidate": "upright"
+    },
+    "pitch": {
+      "control": "smooth_pitch",
+      "candidate": "pitch_upright"
+    }
+  },
+  "comparisons": {
+    "upright": {
+      "control": "smooth_control",
+      "tests": {
+        "clean_inversions_fewer": true,
+        "clean_return_retained": true,
+        "noise_005_return_not_lower": true,
+        "noise_010_return_not_lower": true,
+        "noise_005_inversions_not_higher": true,
+        "noise_010_inversions_not_higher": true
+      },
+      "qualifies": true,
+      "minimum_noise_return_ratio": 1.2003661344180896
+    },
+    "noise": {
+      "control": "smooth_control",
+      "tests": {
+        "clean_inversions_fewer": false,
+        "clean_return_retained": false,
+        "noise_005_return_not_lower": false,
+        "noise_010_return_not_lower": true,
+        "noise_005_inversions_not_higher": true,
+        "noise_010_inversions_not_higher": true
+      },
+      "qualifies": false,
+      "minimum_noise_return_ratio": 0.9246192449684519
+    },
+    "upright_noise": {
+      "control": "smooth_control",
+      "tests": {
+        "clean_inversions_fewer": true,
+        "clean_return_retained": false,
+        "noise_005_return_not_lower": true,
+        "noise_010_return_not_lower": true,
+        "noise_005_inversions_not_higher": true,
+        "noise_010_inversions_not_higher": true
+      },
+      "qualifies": false,
+      "minimum_noise_return_ratio": 1.1629408335872944
+    },
+    "pitch_upright": {
+      "control": "smooth_pitch",
+      "tests": {
+        "clean_inversions_fewer": true,
+        "clean_return_retained": true,
+        "noise_005_return_not_lower": true,
+        "noise_010_return_not_lower": true,
+        "noise_005_inversions_not_higher": true,
+        "noise_010_inversions_not_higher": true
+      },
+      "qualifies": true,
+      "minimum_noise_return_ratio": 1.146875272135828
+    }
+  },
+  "note": "selection uses all five observed development seeds; validation seeds were not read"
+}
