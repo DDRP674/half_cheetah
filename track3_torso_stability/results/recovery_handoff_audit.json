@@ -1,0 +1,377 @@
+{
+  "sources": [
+    {
+      "source_summary": "/mnt/data/kaigeliang/half_cheetah_recovery_assist_20261120_Tp6zMi/study/screen/recovery_assist_summary.json",
+      "episode_seed_range": [
+        511000,
+        511059
+      ],
+      "deferred": false,
+      "cases": []
+    },
+    {
+      "source_summary": "/mnt/data/kaigeliang/half_cheetah_recovery_assist_20261120_Tp6zMi/study/screen/recovery_assist_summary.json",
+      "episode_seed_range": [
+        511000,
+        511059
+      ],
+      "deferred": false,
+      "cases": [
+        {
+          "condition": "obs_005",
+          "episode_seed": 511001,
+          "training_seed": 1,
+          "long_inversion": true,
+          "handoffs": [
+            {
+              "action_index": 738,
+              "reason": "observed_upright_forward",
+              "action_jump_l2": 2.2388406677472377,
+              "sustained_inversion_after_s": 0.4,
+              "mean_speed_during_next_s": 1.2755827650406673
+            }
+          ]
+        },
+        {
+          "condition": "obs_005",
+          "episode_seed": 511004,
+          "training_seed": 1,
+          "long_inversion": false,
+          "handoffs": []
+        },
+        {
+          "condition": "obs_005",
+          "episode_seed": 511045,
+          "training_seed": 1,
+          "long_inversion": true,
+          "handoffs": [
+            {
+              "action_index": 118,
+              "reason": "observed_upright_forward",
+              "action_jump_l2": 3.2735722165291197,
+              "sustained_inversion_after_s": 0.35000000000000003,
+              "mean_speed_during_next_s": 1.2006773510783013
+            }
+          ]
+        },
+        {
+          "condition": "obs_005",
+          "episode_seed": 511055,
+          "training_seed": 1,
+          "long_inversion": false,
+          "handoffs": [
+            {
+              "action_index": 198,
+              "reason": "time_limit",
+              "action_jump_l2": 2.184951184187071,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": 0.45024364228637737
+            }
+          ]
+        },
+        {
+          "condition": "obs_010",
+          "episode_seed": 511033,
+          "training_seed": 1,
+          "long_inversion": true,
+          "handoffs": [
+            {
+              "action_index": 729,
+              "reason": "time_limit",
+              "action_jump_l2": 1.3468729516406641,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": -0.2130875298271917
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_summary": "/mnt/data/kaigeliang/half_cheetah_recovery_assist_20261120_Tp6zMi/study/screen/recovery_assist_summary.json",
+      "episode_seed_range": [
+        511000,
+        511059
+      ],
+      "deferred": false,
+      "cases": [
+        {
+          "condition": "obs_005",
+          "episode_seed": 511023,
+          "training_seed": 2,
+          "long_inversion": false,
+          "handoffs": [
+            {
+              "action_index": 151,
+              "reason": "observed_upright_forward",
+              "action_jump_l2": 2.2919149688378924,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": 0.9040961819325055
+            }
+          ]
+        },
+        {
+          "condition": "obs_005",
+          "episode_seed": 511027,
+          "training_seed": 2,
+          "long_inversion": true,
+          "handoffs": [
+            {
+              "action_index": 590,
+              "reason": "time_limit",
+              "action_jump_l2": 2.073613613397647,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": 0.5045716365494002
+            }
+          ]
+        },
+        {
+          "condition": "obs_005",
+          "episode_seed": 511036,
+          "training_seed": 2,
+          "long_inversion": false,
+          "handoffs": [
+            {
+              "action_index": 812,
+              "reason": "observed_upright_forward",
+              "action_jump_l2": 2.3873652501547524,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": 0.8155548933893613
+            }
+          ]
+        },
+        {
+          "condition": "obs_005",
+          "episode_seed": 511038,
+          "training_seed": 2,
+          "long_inversion": false,
+          "handoffs": [
+            {
+              "action_index": 672,
+              "reason": "time_limit",
+              "action_jump_l2": 2.56175386161984,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": 0.8325458902463652
+            }
+          ]
+        },
+        {
+          "condition": "obs_005",
+          "episode_seed": 511048,
+          "training_seed": 2,
+          "long_inversion": true,
+          "handoffs": [
+            {
+              "action_index": 476,
+              "reason": "time_limit",
+              "action_jump_l2": 1.154615372753182,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": 1.07780276907134
+            }
+          ]
+        },
+        {
+          "condition": "obs_005",
+          "episode_seed": 511052,
+          "training_seed": 2,
+          "long_inversion": false,
+          "handoffs": [
+            {
+              "action_index": 133,
+              "reason": "observed_upright_forward",
+              "action_jump_l2": 1.8812310319539005,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": 0.8108606212355234
+            }
+          ]
+        },
+        {
+          "condition": "obs_005",
+          "episode_seed": 511053,
+          "training_seed": 2,
+          "long_inversion": true,
+          "handoffs": [
+            {
+              "action_index": 373,
+              "reason": "time_limit",
+              "action_jump_l2": 3.571011631894796,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": 0.23680514459397273
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_summary": "/mnt/data/kaigeliang/half_cheetah_recovery_defer_20261120_MWerxs/study/screen/recovery_assist_summary.json",
+      "episode_seed_range": [
+        512000,
+        512059
+      ],
+      "deferred": true,
+      "cases": [
+        {
+          "condition": "obs_005",
+          "episode_seed": 512030,
+          "training_seed": 0,
+          "long_inversion": true,
+          "handoffs": []
+        }
+      ]
+    },
+    {
+      "source_summary": "/mnt/data/kaigeliang/half_cheetah_recovery_defer_20261120_MWerxs/study/screen/recovery_assist_summary.json",
+      "episode_seed_range": [
+        512000,
+        512059
+      ],
+      "deferred": true,
+      "cases": [
+        {
+          "condition": "obs_005",
+          "episode_seed": 512005,
+          "training_seed": 1,
+          "long_inversion": true,
+          "handoffs": [
+            {
+              "action_index": 270,
+              "reason": "time_limit",
+              "action_jump_l2": 2.390928278485337,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": -0.33963722699638055
+            }
+          ]
+        },
+        {
+          "condition": "obs_005",
+          "episode_seed": 512023,
+          "training_seed": 1,
+          "long_inversion": true,
+          "handoffs": [
+            {
+              "action_index": 293,
+              "reason": "observed_upright_forward",
+              "action_jump_l2": 3.4238998106378866,
+              "sustained_inversion_after_s": 1.25,
+              "mean_speed_during_next_s": 0.9314974677939531
+            }
+          ]
+        },
+        {
+          "condition": "obs_005",
+          "episode_seed": 512054,
+          "training_seed": 1,
+          "long_inversion": true,
+          "handoffs": [
+            {
+              "action_index": 639,
+              "reason": "time_limit",
+              "action_jump_l2": 1.9600022395366772,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": 0.3942133960749743
+            }
+          ]
+        },
+        {
+          "condition": "obs_005",
+          "episode_seed": 512056,
+          "training_seed": 1,
+          "long_inversion": true,
+          "handoffs": [
+            {
+              "action_index": 889,
+              "reason": "time_limit",
+              "action_jump_l2": 2.1064351803172,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": -0.27177554277847094
+            }
+          ]
+        },
+        {
+          "condition": "obs_005",
+          "episode_seed": 512058,
+          "training_seed": 1,
+          "long_inversion": true,
+          "handoffs": [
+            {
+              "action_index": 881,
+              "reason": "time_limit",
+              "action_jump_l2": 2.1097887033847065,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": -0.11135563272185323
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_summary": "/mnt/data/kaigeliang/half_cheetah_recovery_defer_20261120_MWerxs/study/screen/recovery_assist_summary.json",
+      "episode_seed_range": [
+        512000,
+        512059
+      ],
+      "deferred": true,
+      "cases": [
+        {
+          "condition": "obs_005",
+          "episode_seed": 512006,
+          "training_seed": 2,
+          "long_inversion": true,
+          "handoffs": [
+            {
+              "action_index": 393,
+              "reason": "time_limit",
+              "action_jump_l2": 2.4356108793804903,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": 0.33910168031064813
+            }
+          ]
+        },
+        {
+          "condition": "obs_005",
+          "episode_seed": 512025,
+          "training_seed": 2,
+          "long_inversion": true,
+          "handoffs": [
+            {
+              "action_index": 871,
+              "reason": "time_limit",
+              "action_jump_l2": 1.7396922931653012,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": 1.316676621379628
+            }
+          ]
+        },
+        {
+          "condition": "obs_005",
+          "episode_seed": 512028,
+          "training_seed": 2,
+          "long_inversion": false,
+          "handoffs": [
+            {
+              "action_index": 621,
+              "reason": "time_limit",
+              "action_jump_l2": 1.2038455933235166,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": 0.19005282771169618
+            }
+          ]
+        },
+        {
+          "condition": "obs_010",
+          "episode_seed": 512044,
+          "training_seed": 2,
+          "long_inversion": false,
+          "handoffs": [
+            {
+              "action_index": 540,
+              "reason": "observed_upright_forward",
+              "action_jump_l2": 2.347259061048885,
+              "sustained_inversion_after_s": null,
+              "mean_speed_during_next_s": 0.8286014610104075
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

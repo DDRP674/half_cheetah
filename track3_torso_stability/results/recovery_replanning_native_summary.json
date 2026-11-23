@@ -1,0 +1,477 @@
+{
+  "total_trials": 18,
+  "success_count": {
+    "parent": 2,
+    "pitch_rate": 3,
+    "replanning": 14,
+    "open_loop": 7
+  },
+  "max_plan_updates": 4,
+  "replan_interval_steps": 10,
+  "mean_planning_seconds": 2.0893731091378465,
+  "open_loop_summary_sha256": "69b17c52b5e01e9f090bb849503263b6e5c0fd98fa27202cb63ade8c86842de0",
+  "cases": [
+    {
+      "case": 0,
+      "state_index": 0,
+      "states_sha256": "8acbf3c9b9a9eac2a28899a8da097cae2a99fe594c941abd34cdcfe82a35ae60",
+      "source_training_seed": 0,
+      "source_episode_seed": 508003,
+      "source_group": "pitch_rate_505k",
+      "frame": 355,
+      "trials": [
+        {
+          "trial": 0,
+          "noise_seed": 84000,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.8168770351718635
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.9890289810961761
+            },
+            "replanning": {
+              "success": true,
+              "steps": 32,
+              "terminal_speed_m_s": 2.139421908309256,
+              "planning_seconds": 1.6756613235920668
+            }
+          }
+        },
+        {
+          "trial": 1,
+          "noise_seed": 84100,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.8736409927954991
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.7747690936648919
+            },
+            "replanning": {
+              "success": true,
+              "steps": 27,
+              "terminal_speed_m_s": 1.848346509437766,
+              "planning_seconds": 0.33081079833209515
+            }
+          }
+        },
+        {
+          "trial": 2,
+          "noise_seed": 84200,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.21892049547927783
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 74,
+              "terminal_speed_m_s": 2.1932482056034974
+            },
+            "replanning": {
+              "success": true,
+              "steps": 25,
+              "terminal_speed_m_s": 1.5528542316661387,
+              "planning_seconds": 2.577292449772358
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": 1,
+      "state_index": 7,
+      "states_sha256": "8acbf3c9b9a9eac2a28899a8da097cae2a99fe594c941abd34cdcfe82a35ae60",
+      "source_training_seed": 2,
+      "source_episode_seed": 508001,
+      "source_group": "pitch_rate_505k",
+      "frame": 645,
+      "trials": [
+        {
+          "trial": 0,
+          "noise_seed": 84007,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.4001398834356351
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.16806157720617776
+            },
+            "replanning": {
+              "success": true,
+              "steps": 31,
+              "terminal_speed_m_s": 1.962597017161558,
+              "planning_seconds": 0.8480054382234812
+            }
+          }
+        },
+        {
+          "trial": 1,
+          "noise_seed": 84107,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 26,
+              "terminal_speed_m_s": 1.9136157836082734
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 36,
+              "terminal_speed_m_s": 1.5079461822260853
+            },
+            "replanning": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.06772085383776272,
+              "planning_seconds": 3.7397310566157103
+            }
+          }
+        },
+        {
+          "trial": 2,
+          "noise_seed": 84207,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 25,
+              "terminal_speed_m_s": 2.1117629965987295
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.23315242717071527
+            },
+            "replanning": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.001056387896607447,
+              "planning_seconds": 4.902464777231216
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "state_index": 14,
+      "states_sha256": "8acbf3c9b9a9eac2a28899a8da097cae2a99fe594c941abd34cdcfe82a35ae60",
+      "source_training_seed": 2,
+      "source_episode_seed": 508021,
+      "source_group": "pitch_rate_505k",
+      "frame": 198,
+      "trials": [
+        {
+          "trial": 0,
+          "noise_seed": 84014,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.5406822349668339
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.15154134774055805
+            },
+            "replanning": {
+              "success": true,
+              "steps": 24,
+              "terminal_speed_m_s": 2.14760216990892,
+              "planning_seconds": 0.8701753132045269
+            }
+          }
+        },
+        {
+          "trial": 1,
+          "noise_seed": 84114,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.1293141849231194
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.6159413746681928
+            },
+            "replanning": {
+              "success": true,
+              "steps": 25,
+              "terminal_speed_m_s": 1.6885402937750804,
+              "planning_seconds": 1.233925187960267
+            }
+          }
+        },
+        {
+          "trial": 2,
+          "noise_seed": 84214,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.534314085388603
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.6171268207920022
+            },
+            "replanning": {
+              "success": true,
+              "steps": 31,
+              "terminal_speed_m_s": 1.3415096191993392,
+              "planning_seconds": 1.2016850616782904
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": 3,
+      "state_index": 21,
+      "states_sha256": "8acbf3c9b9a9eac2a28899a8da097cae2a99fe594c941abd34cdcfe82a35ae60",
+      "source_training_seed": 2,
+      "source_episode_seed": 508030,
+      "source_group": "pitch_rate_505k",
+      "frame": 872,
+      "trials": [
+        {
+          "trial": 0,
+          "noise_seed": 84021,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.9443004043861958
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 35,
+              "terminal_speed_m_s": 2.7514216302302863
+            },
+            "replanning": {
+              "success": true,
+              "steps": 26,
+              "terminal_speed_m_s": 3.1253659545553525,
+              "planning_seconds": 0.3305356539785862
+            }
+          }
+        },
+        {
+          "trial": 1,
+          "noise_seed": 84121,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 2.058460318179538
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.1233512631852705
+            },
+            "replanning": {
+              "success": true,
+              "steps": 52,
+              "terminal_speed_m_s": 1.4663436521488116,
+              "planning_seconds": 1.3821996059268713
+            }
+          }
+        },
+        {
+          "trial": 2,
+          "noise_seed": 84221,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.13813440112938835
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.30688957062559474
+            },
+            "replanning": {
+              "success": true,
+              "steps": 25,
+              "terminal_speed_m_s": 1.6741595670025688,
+              "planning_seconds": 0.6161979604512453
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": 4,
+      "state_index": 28,
+      "states_sha256": "8acbf3c9b9a9eac2a28899a8da097cae2a99fe594c941abd34cdcfe82a35ae60",
+      "source_training_seed": 2,
+      "source_episode_seed": 508036,
+      "source_group": "pitch_rate_505k",
+      "frame": 217,
+      "trials": [
+        {
+          "trial": 0,
+          "noise_seed": 84028,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.2715589286854936
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.34167389509921264
+            },
+            "replanning": {
+              "success": true,
+              "steps": 66,
+              "terminal_speed_m_s": 1.96347598725092,
+              "planning_seconds": 2.160190988332033
+            }
+          }
+        },
+        {
+          "trial": 1,
+          "noise_seed": 84128,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.32475600593276255
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.49140861650154744
+            },
+            "replanning": {
+              "success": true,
+              "steps": 39,
+              "terminal_speed_m_s": 1.4908368995594667,
+              "planning_seconds": 2.9417560510337353
+            }
+          }
+        },
+        {
+          "trial": 2,
+          "noise_seed": 84228,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.011375106646648
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.049138348309258895
+            },
+            "replanning": {
+              "success": true,
+              "steps": 34,
+              "terminal_speed_m_s": 1.589709241877335,
+              "planning_seconds": 2.3057046327739954
+            }
+          }
+        }
+      ]
+    },
+    {
+      "case": 5,
+      "state_index": 35,
+      "states_sha256": "8acbf3c9b9a9eac2a28899a8da097cae2a99fe594c941abd34cdcfe82a35ae60",
+      "source_training_seed": 2,
+      "source_episode_seed": 508048,
+      "source_group": "pitch_rate_505k",
+      "frame": 588,
+      "trials": [
+        {
+          "trial": 0,
+          "noise_seed": 84035,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.15237769607010065
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.038254068924077345
+            },
+            "replanning": {
+              "success": true,
+              "steps": 49,
+              "terminal_speed_m_s": 1.1227181868294434,
+              "planning_seconds": 0.6602733973413706
+            }
+          }
+        },
+        {
+          "trial": 1,
+          "noise_seed": 84135,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.0967895113182546
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.05232562771236626
+            },
+            "replanning": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.0073297657486204315,
+              "planning_seconds": 5.226055849343538
+            }
+          }
+        },
+        {
+          "trial": 2,
+          "noise_seed": 84235,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.10093460703885171
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.38658910720990924
+            },
+            "replanning": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.44200845383423726,
+              "planning_seconds": 4.606050418689847
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

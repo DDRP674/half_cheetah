@@ -1,0 +1,16 @@
+{
+  "training_seed": 3,
+  "interaction_seed": 61003,
+  "method": "control",
+  "parent_group": "smooth_0p3",
+  "parent_start_step": 500000,
+  "fine_tune_steps": 25000,
+  "replay_history_steps": 75000,
+  "learning_rate": 0.0001,
+  "parent_model_sha256": "09e7089434d174ced7eeaecf2c33abadbdd442729fa8982162857c2f5c1a49d4",
+  "mean_cost_on_parent_replay": 0.0,
+  "pitch_rate_cost": 0.0,
+  "pitch_rate_cap_rad_s": 4.0,
+  "extra_inversion_cost": 0.0,
+  "model_sha256": "743f38436a7ad57b0d75c21b4943e6f4b8ed5f0e7625016ac485f932c388bc0b"
+}

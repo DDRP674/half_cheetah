@@ -1,0 +1,63 @@
+1
+00:00:00,300 --> 00:00:03,220
+This replay starts 39 seconds into the run.
+
+2
+00:00:03,450 --> 00:00:06,750
+The λ = 0.1 action cost earns more forward reward
+
+3
+00:00:06,800 --> 00:00:10,460
+and spends less on control, even with bigger torso swings.
+
+4
+00:00:11,220 --> 00:00:14,480
+At matched speeds, the pitch-rate penalty steadies the torso.
+
+5
+00:00:14,800 --> 00:00:16,800
+Pitch P90 falls 12%.
+
+6
+00:00:16,990 --> 00:00:20,080
+The policy keeps 99% of return and speed.
+
+7
+00:00:20,640 --> 00:00:23,440
+The full-budget comparison covers nine settings,
+
+8
+00:00:23,740 --> 00:00:28,760
+including action smoothing, upright rewards, coordination, and observation noise.
+
+9
+00:00:29,630 --> 00:00:32,840
+In the actor-loss pilots, weight 10 nearly stalls.
+
+10
+00:00:33,180 --> 00:00:35,140
+Weight 1 keeps moving in this rollout.
+
+11
+00:00:36,640 --> 00:00:39,770
+Four reward variants isolate the pitch-rate cost.
+
+12
+00:00:40,200 --> 00:00:42,450
+Most of the stability gain comes from that term.
+
+13
+00:00:43,640 --> 00:00:47,490
+With noisy observations, the baseline flips and almost stops.
+
+14
+00:00:47,720 --> 00:00:50,220
+The λ = 0.3 action cost stays upright.
+
+15
+00:00:50,630 --> 00:00:56,450
+On fresh noisy runs, the pitch-rate policy has fewer prolonged inversions than the continuation control.
+
+16
+00:00:56,740 --> 00:00:58,160
+It still flips late here.

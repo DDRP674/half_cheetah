@@ -1,0 +1,13 @@
+{
+  "seed": 5,
+  "arm": "upright",
+  "steps": 500000,
+  "upright_weight": 0.5,
+  "training_observation_noise_std": 0.0,
+  "pitch_rate_weight": 0.0,
+  "pitch_rate_cap": 4.0,
+  "action_smoothness_weight": 0.3,
+  "model_sha256": "2ec8779009b3bee882b1e35d5e93d7480a022510dcb04bf7420d7580afbbcb51",
+  "implementation_sha256": "f7c92cb5e195d2d3742901ed778b287ce316fe8464ff9b22f2a5a48ab94cd5d3",
+  "baseline_train_sha256": "0c338eb64f48077477ce1c779b7cb1ca033a56f0f342d7f577f7ee6e387bdd16"
+}

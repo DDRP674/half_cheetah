@@ -1,0 +1,79 @@
+{
+  "training_seed": 0,
+  "episode": 500010,
+  "noise": 0.0,
+  "panels": [
+    {
+      "label": "SAC baseline",
+      "model_sha256": "7c1643ff1b0ad1a04058a5b25bd447d4d84d057719801b99f7ca1f2e7a97117d",
+      "return": 9716.405903735485,
+      "forward_reward": 10109.901561544564,
+      "control_cost": 393.4956578090787,
+      "inverted_fraction": 0.0
+    },
+    {
+      "label": "Action cost 0.03",
+      "model_sha256": "fe2f84991c52c962240c7a49a2eac98d068fc6082af42fa428c86b923f0db0a6",
+      "return": 9335.19058983149,
+      "forward_reward": 9713.783090294619,
+      "control_cost": 378.5925004631281,
+      "inverted_fraction": 0.0
+    },
+    {
+      "label": "Action cost 0.1",
+      "model_sha256": "bcbd94b08f5c1637986c9f9b3a422b74ea856b9da0ea02ca30c3f7206cc0eb8f",
+      "return": 9284.261832682507,
+      "forward_reward": 9674.819351432936,
+      "control_cost": 390.55751875042915,
+      "inverted_fraction": 0.0
+    },
+    {
+      "label": "Action cost 0.3",
+      "model_sha256": "1000e6723054ea291ddb6cd18edfb1809b150036b011dc1077de9841db18b2cd",
+      "return": 7011.062176994246,
+      "forward_reward": 7411.1090761341275,
+      "control_cost": 400.04689913988113,
+      "inverted_fraction": 0.0
+    },
+    {
+      "label": "Upright 0.5",
+      "model_sha256": "eacd0e146a0bc7a510f1d32dcd932e0f022d8af5dfa56b5b087da582cee32cc1",
+      "return": 6136.985184321696,
+      "forward_reward": 6540.545774782592,
+      "control_cost": 403.5605904608965,
+      "inverted_fraction": 0.0
+    },
+    {
+      "label": "Upright + action cost",
+      "model_sha256": "f8ccf02c28e1da6724b597766bb9df3553ccf42f14e2c81dbe1c0eb98ad220ed",
+      "return": 7951.585537322133,
+      "forward_reward": 8315.265714276851,
+      "control_cost": 363.68017695471644,
+      "inverted_fraction": 0.0
+    },
+    {
+      "label": "Coordination 0.1",
+      "model_sha256": "0f7768a1dbbc6e6f3f1a277fb8846f354c52891699f09ccea4c2f256ade0a19a",
+      "return": 10199.843586235456,
+      "forward_reward": 10582.541671856456,
+      "control_cost": 382.69808562099934,
+      "inverted_fraction": 0.0
+    },
+    {
+      "label": "Coordination + action cost",
+      "model_sha256": "faa13afeb277560b65279b484d6e0f97ec0bbf74cb0921070bca1fe1c5d5762c",
+      "return": 7143.067540401858,
+      "forward_reward": 7537.518243195755,
+      "control_cost": 394.4507027938962,
+      "inverted_fraction": 0.0
+    },
+    {
+      "label": "Observation noise training",
+      "model_sha256": "6cb16a80c42c69db85985dfa010d4c19ed9a2913d6ac2026bcb0c43d8f59c0de",
+      "return": 1526.4700015003334,
+      "forward_reward": 1832.5445610845934,
+      "control_cost": 306.07455958426,
+      "inverted_fraction": 0.987
+    }
+  ]
+}

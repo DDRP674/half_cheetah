@@ -1,0 +1,12 @@
+{
+  "seed": 6,
+  "group": "smooth_control",
+  "model_sha256": "1139f2e89830eb0385d28609f3243b5eeb282da3a735af2d1852a72983587f24",
+  "episode_range": [
+    652500,
+    652507
+  ],
+  "sample_count": 8000,
+  "quantile": 0.999,
+  "threshold": 0.11450187981269644
+}

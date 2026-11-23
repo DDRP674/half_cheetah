@@ -1,0 +1,15 @@
+{
+  "group": "baseline",
+  "seed": 2,
+  "condition": "obs_010",
+  "noise_std": 0.1,
+  "reset_noise_scale": 0.1,
+  "episode_seeds": [
+    620000,
+    620059
+  ],
+  "episodes": 60,
+  "model_sha256": "856d471c0155a29e959c3f044e9695962e0fc6fed8eac19934bc1b3a643ed6d9",
+  "seconds": 80.97280030697584,
+  "inference_device": "cpu"
+}

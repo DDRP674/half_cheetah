@@ -1,0 +1,15 @@
+{
+  "training_seed": 0,
+  "interaction_seed": 61000,
+  "method": "control",
+  "parent_group": "smooth_0p3",
+  "parent_start_step": 500000,
+  "fine_tune_steps": 50000,
+  "replay_history_steps": 75000,
+  "learning_rate": 0.0001,
+  "parent_model_sha256": "1000e6723054ea291ddb6cd18edfb1809b150036b011dc1077de9841db18b2cd",
+  "mean_cost_on_parent_replay": 0.0,
+  "pitch_rate_cost": 0.0,
+  "pitch_rate_cap_rad_s": 4.0,
+  "extra_inversion_cost": 0.0
+}

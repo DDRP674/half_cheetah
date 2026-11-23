@@ -1,0 +1,103 @@
+{
+  "purpose": "independent held-out seeds 3\u20134 at 25k; exploratory 50k continuation on all five",
+  "parents": [
+    {
+      "seed": 0,
+      "model": "/mnt/data/kaigeliang/half_cheetah_main_rerun_20261117/results/smooth_0p3/seed_0/main-rerun-seed-0/models/final_model.zip",
+      "model_sha256": "1000e6723054ea291ddb6cd18edfb1809b150036b011dc1077de9841db18b2cd",
+      "replay_sha256": "c08d8817d927b5ec24b7b6e10bb87b5a7b7c69f29e4d022574a64cf396805e3c",
+      "config_sha256": "8cb2ba49f96c79d80861ab1f6301d64fa2922d98666196cdca202ae8c43f906e",
+      "evaluation_receipt_sha256": "5e8eac5c342c05830c3423a19eb21b97df4775d9ebfc45edf5f2d5749ab15397"
+    },
+    {
+      "seed": 1,
+      "model": "/mnt/data/kaigeliang/half_cheetah_main_rerun_20261117/results/smooth_0p3/seed_1/main-rerun-seed-1/models/final_model.zip",
+      "model_sha256": "b213d09483de1e5d6f2374b08d0bf40d3412f121e07553e4fb9ac5fcd3e477aa",
+      "replay_sha256": "6541036812879915e62d7f545aff7a4465f3b1896ddddb8f767694d830a0b0d1",
+      "config_sha256": "c535bad1bc3aad77ed1494b63b36cef276a71e7a0e64480cd3f1cf2e1f657e41",
+      "evaluation_receipt_sha256": "795cd22a452d97fc16b1e27f4a646ea2f364c9960ee50490295e6ff3d42dbf5f"
+    },
+    {
+      "seed": 2,
+      "model": "/mnt/data/kaigeliang/half_cheetah_main_rerun_20261117/results/smooth_0p3/seed_2/main-rerun-seed-2/models/final_model.zip",
+      "model_sha256": "8f06f1e63e35dd52d5004d4d6271232e01360ce2dc9916f9b2eb6b4446156029",
+      "replay_sha256": "e4e3f18ed9a981ff59f9c9e6f6f3db9c214e8f4d2861183f9b2e9e007bfb4bf1",
+      "config_sha256": "275f722f554bf3b878be21f2e753729236ed6b71742a432e9c204473b9214415",
+      "evaluation_receipt_sha256": "d9ee2d80e609a55d8e4b64581fc20608b6e7b3949641383f9859fa261bc3b4a8"
+    },
+    {
+      "seed": 3,
+      "model": "/mnt/data/kaigeliang/half_cheetah_extension_20261122/results/smooth_0p3/seed_3/main-rerun-seed-3/models/final_model.zip",
+      "model_sha256": "09e7089434d174ced7eeaecf2c33abadbdd442729fa8982162857c2f5c1a49d4",
+      "replay_sha256": "a82d878f6d20bb129c161ef14bfe210ffa7cc7fedf96b436511153c5b4f0e45d",
+      "config_sha256": "f6ea8b50da2045a65dbd15a51c6ba4054962ec291c5b7430d6742cfb30da1c7b",
+      "evaluation_receipt_sha256": "90fb672ce3b2af308e95892b3c9fce0294c1e1843fac956be374bb2786482131"
+    },
+    {
+      "seed": 4,
+      "model": "/mnt/data/kaigeliang/half_cheetah_extension_20261122/results/smooth_0p3/seed_4/main-rerun-seed-4/models/final_model.zip",
+      "model_sha256": "53382ebaf544b4cc0eec2de26948963fce35e17a0d79abb65ea015419d80500d",
+      "replay_sha256": "7f844393be45f6b1d5567563a1744767f03e8da4d285680fa7f51b2fb53a4617",
+      "config_sha256": "5769c8188f73ba710f9fb9513f258fad3a3c525eb6f3afa242bcf05f4890c4eb",
+      "evaluation_receipt_sha256": "7e84e1fc7905225825247c11bf6223e13e3ccdc4aea27ab6fb4d4c20107fd033"
+    }
+  ],
+  "arms": {
+    "control": [
+      0.0,
+      0.0
+    ],
+    "pitch_rate_only": [
+      0.1,
+      0.0
+    ]
+  },
+  "pitch_rate_cap_rad_s": 4.0,
+  "replay_history": 75000,
+  "learning_rate": 0.0001,
+  "interaction_seed": "61000 + training_seed",
+  "training_steps": {
+    "confirm25": 25000,
+    "long50": 50000
+  },
+  "evaluation": {
+    "episodes_per_seed_and_condition": 60,
+    "episode_start": {
+      "confirm25": 630000,
+      "long50": 630100
+    },
+    "conditions": {
+      "clean": [
+        0.1,
+        0.0
+      ],
+      "reset_02": [
+        0.2,
+        0.0
+      ],
+      "obs_005": [
+        0.1,
+        0.05
+      ],
+      "obs_010": [
+        0.1,
+        0.1
+      ]
+    },
+    "metrics": [
+      "original return",
+      "velocity",
+      "long inversion >10% frames",
+      "matched pitch p90",
+      "matched pitch change"
+    ],
+    "pitch_match": "upright |pitch| <=45 deg, speed >=1m/s after 5s; balance 0.5m/s bins within paired episodes"
+  },
+  "interpretation": "25k seeds 3\u20134 are independent follow-up; 50k and fresh episodes for original seeds are exploratory; 60 episodes per policy do not represent 60 training seeds",
+  "code_sha256": {
+    "study.py": "3b8fa50bebf1013fdf3ad465066643a46deda15c42126fc0b1f59b8eff11745a",
+    "evaluate.py": "062a4471ecf62bed61a0fd207fe2946a1acdb802467a63d58b4764f092bbf354",
+    "train.py": "247b1fe067a174a7aefafd0383c700b169acd2221360cf40960623309f0e2074",
+    "trajectory_metrics.py": "a9c8d948e7c20c82f1a7a89860b1d3ebc8631e4320b2ae6a81697a49a7981ccc"
+  }
+}

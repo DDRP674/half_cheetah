@@ -1,0 +1,99 @@
+{
+  "source_summary": "/mnt/data/kaigeliang/half_cheetah_noise_cycle_20261120_E7j6u1/replay_study/screen/noise_cycle_summary.json",
+  "condition": "clean",
+  "episode_seed_range": [
+    516000,
+    516059
+  ],
+  "sustained_event_min_s": 0.5,
+  "upright_recovery_min_s": 1.0,
+  "long_inversion_counts": {
+    "parent": 0,
+    "control": 0,
+    "pitch_rate_only": 0,
+    "rate_alternating_noise": 0,
+    "rate_cycled_noise": 1
+  },
+  "cases": [
+    {
+      "training_seed": 1,
+      "episode_seed": 516039,
+      "prolonged_inversion": [
+        "rate_cycled_noise"
+      ],
+      "groups": {
+        "parent": {
+          "episode_mean_speed_m_s": 9.861872819366235,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "control": {
+          "episode_mean_speed_m_s": 10.1657319120748,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "pitch_rate_only": {
+          "episode_mean_speed_m_s": 10.155878789840838,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "rate_alternating_noise": {
+          "episode_mean_speed_m_s": 10.1410940853626,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "rate_cycled_noise": {
+          "episode_mean_speed_m_s": 9.167658322313542,
+          "inverted_fraction": 0.122,
+          "ended_inverted": true,
+          "sustained_events": [
+            {
+              "onset_s": 43.95,
+              "duration_s": 6.1,
+              "mean_speed_before_m_s": 9.929428706164458,
+              "mean_speed_inverted_m_s": 1.8288917098044801,
+              "recovered_upright_s": null,
+              "mean_speed_recovered_m_s": null
+            }
+          ]
+        }
+      },
+      "reward_components": {
+        "parent": {
+          "return": 9480.587245570803,
+          "forward_reward": 9861.872819366245,
+          "control_cost": 381.2855737954378,
+          "mean_x_velocity": 9.861872819366235
+        },
+        "control": {
+          "return": 9824.439877735627,
+          "forward_reward": 10165.731912074787,
+          "control_cost": 341.2920343391597,
+          "mean_x_velocity": 10.1657319120748
+        },
+        "pitch_rate_only": {
+          "return": 9817.213096162874,
+          "forward_reward": 10155.878789840835,
+          "control_cost": 338.6656936779618,
+          "mean_x_velocity": 10.155878789840838
+        },
+        "rate_alternating_noise": {
+          "return": 9787.14106492404,
+          "forward_reward": 10141.094085362593,
+          "control_cost": 353.9530204385519,
+          "mean_x_velocity": 10.1410940853626
+        },
+        "rate_cycled_noise": {
+          "return": 8806.766792067992,
+          "forward_reward": 9167.658322313539,
+          "control_cost": 360.8915302455425,
+          "mean_x_velocity": 9.167658322313542
+        }
+      }
+    }
+  ]
+}

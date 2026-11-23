@@ -1,0 +1,53 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "arms": [
+    "smooth_control",
+    "smooth_pitch"
+  ],
+  "environment_steps_per_seed": 500000,
+  "device": "cpu",
+  "action_change_weight": 0.3,
+  "pitch_rate_weights": [
+    0,
+    0.1
+  ],
+  "pitch_rate_cap_rad_s": 4.0,
+  "eval_episode_range": [
+    640000,
+    640059
+  ],
+  "conditions": {
+    "clean": [
+      0.1,
+      0.0
+    ],
+    "reset_02": [
+      0.2,
+      0.0
+    ],
+    "obs_005": [
+      0.1,
+      0.05
+    ],
+    "obs_010": [
+      0.1,
+      0.1
+    ]
+  },
+  "eval_original_reward": true,
+  "code_sha256": {
+    "from_scratch.py": "0cb53f7df075e1f9ee4d0146e5e243c6dd6f0d5bd2f67da207aa09a7888ceb84",
+    "scratch_evaluate.py": "377165cf7cd4dbe8f7ebd822b61687d24159af20784d0dfbc8f39e5e85d704ac",
+    "train.py": "247b1fe067a174a7aefafd0383c700b169acd2221360cf40960623309f0e2074",
+    "evaluate.py": "062a4471ecf62bed61a0fd207fe2946a1acdb802467a63d58b4764f092bbf354",
+    "trajectory_metrics.py": "a9c8d948e7c20c82f1a7a89860b1d3ebc8631e4320b2ae6a81697a49a7981ccc",
+    "test_scratch_reward.py": "5b23d69aa6ec6f0f8f54764a1f507b20074883201811c3086f190d6c8b81303e"
+  },
+  "interpretation": "Seeds 3\u20134 were not used to choose pitch weight; 0\u20132 are development seeds. Noise episodes are repeated observations within each trained policy."
+}

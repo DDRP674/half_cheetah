@@ -1,0 +1,54 @@
+{
+  "purpose": "post-selection additional independent-seed replication; no model selection or tuning on these data",
+  "seeds": [
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "arms": [
+    "smooth_control",
+    "upright",
+    "smooth_pitch",
+    "pitch_upright"
+  ],
+  "steps": 500000,
+  "device": "cpu",
+  "evaluation_episodes": [
+    654000,
+    654059
+  ],
+  "conditions": {
+    "clean": [
+      0.1,
+      0.0
+    ],
+    "reset_02": [
+      0.2,
+      0.0
+    ],
+    "obs_005": [
+      0.1,
+      0.05
+    ],
+    "obs_010": [
+      0.1,
+      0.1
+    ]
+  },
+  "gate": "fixed post-hoc gate, calibrated on eight separate clean episodes 653500\u2013653507 per control policy, evaluated on same episodes as raw",
+  "metrics": "original task return, prolonged inversion (>10% frames), per-training-seed paired differences; episodes within a policy are not independent replicates",
+  "interpretation": "five additional seeds after previous selection; report all paired results, including failures; no retuning on these results",
+  "selection_sha256": "3d8fdc533d51357bb259120b109ad46628dff6ce0ed4f03b0bf6d092cabac05c",
+  "source_sha256": {
+    "variant_train.py": "f7c92cb5e195d2d3742901ed778b287ce316fe8464ff9b22f2a5a48ab94cd5d3",
+    "validation_train.py": "7839847028084d1e3d662593f0079653a2b90b338f0c3e9b69c66e6f657745f9",
+    "evaluate.py": "062a4471ecf62bed61a0fd207fe2946a1acdb802467a63d58b4764f092bbf354",
+    "gated_observer.py": "184f41fb831ae17606218f4d1f3a565d448c37705b3f6a723ba6a25d57433556",
+    "observer_screen.py": "c7131a3d4a11185228d25c8d2681a85f545704d3d18067863a2377fbc5911751",
+    "trajectory_metrics.py": "a9c8d948e7c20c82f1a7a89860b1d3ebc8631e4320b2ae6a81697a49a7981ccc",
+    "train.py": "247b1fe067a174a7aefafd0383c700b169acd2221360cf40960623309f0e2074"
+  },
+  "replication_source_sha256": "3045f31357355d6a519f8b7762521390143121450b4284319c942f736095b906"
+}
