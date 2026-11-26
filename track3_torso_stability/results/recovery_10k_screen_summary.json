@@ -1,0 +1,3109 @@
+{
+  "protocol": {
+    "runtime": {
+      "device": "cpu",
+      "python": "3.11.13",
+      "packages": {
+        "gymnasium": "1.4.0",
+        "mujoco": "4.0.0",
+        "numpy": "2.4.6",
+        "stable-baselines3": "2.9.2",
+        "torch": "2.8.0"
+      },
+      "source_sha256": {
+        "continuation_curve.py": "3fcb2e15ed49798bd7f3c7330ff0d7428475ff918b8882e75570915aa8e737da",
+        "confirm.py": "072bce428d33cfb7447c235d79069925f9c5fd7bdf1c8ecdfe22e74fcb8d83af",
+        "evaluate.py": "62417a6cd0024219fd67984befbd3ba106d4f8ab3685408bcff7815fdbfe480d",
+        "train.py": "4bcbc2fb543e2ea33d54a3225f956b50df313d593e74c81ab0ea61e637a1f21b",
+        "trajectory_metrics.py": "a9c8d948e7c20c82f1a7a89860b1d3ebc8631e4320b2ae6a81697a49a7981ccc",
+        "baseline_core.py": "13a18a586ae1463f2921c8d59a4c3524bc8794a07c24e202f89e58ea10ca48da",
+        "recovery_study.py": "fae4dca878e80a98d75988a635e09f99399401a95799203a897ce800e2093817",
+        "recovery_env.py": "774633cf8b1d665cbf4872c0187817de9292c90f9e8e4f6fc9b4d4d2c996e5d6"
+      }
+    },
+    "train_states": {
+      "path": "/mnt/data/kaigeliang/half_cheetah_recovery_20261120_02RZT3/states/train.json",
+      "sha256": "fbaf5ca3bd92dc19f89e9fccdb96b902efd4b584760a8351e61ffad9d2e6a830"
+    },
+    "held_states": {
+      "path": "/mnt/data/kaigeliang/half_cheetah_recovery_20261120_02RZT3/states/held.json",
+      "sha256": "8acbf3c9b9a9eac2a28899a8da097cae2a99fe594c941abd34cdcfe82a35ae60"
+    },
+    "training_steps": 10000,
+    "noise_std": 0.05,
+    "max_recovery_steps": 100,
+    "success": "10 consecutive frames at pitch within \u00b145 degrees and forward velocity at least 1 m/s",
+    "screen_gate": {
+      "minimum_success_rate": 0.7,
+      "more_successes_than_both_fixed_policies_in_each_seed": true
+    }
+  },
+  "total_states_evaluated": 126,
+  "success_count": {
+    "parent": 32,
+    "pitch_rate": 21,
+    "recovery": 0
+  },
+  "mean_per_seed_success_rate": {
+    "parent": 0.25396825396825395,
+    "pitch_rate": 0.16666666666666666,
+    "recovery": 0.0
+  },
+  "training_seeds": [
+    {
+      "training_seed": 0,
+      "cases": [
+        {
+          "state_index": 0,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 355,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.8168770351718635
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.9890289810961761
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.009727746638104051
+            }
+          }
+        },
+        {
+          "state_index": 1,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 358,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.3353095437077691
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.4412762406770465
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.12659523018827556
+            }
+          }
+        },
+        {
+          "state_index": 2,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 366,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.35790208507716414
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.15321165736472908
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.07485536333350362
+            }
+          }
+        },
+        {
+          "state_index": 3,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 381,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.6099020140430267
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.7845077825586699
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.03212027839439857
+            }
+          }
+        },
+        {
+          "state_index": 4,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 401,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 94,
+              "terminal_speed_m_s": 3.8509234036008078
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.194507232965698
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.41764034269040406
+            }
+          }
+        },
+        {
+          "state_index": 5,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 421,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.9958934645568074
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.5570141604637668
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.6182837462612547
+            }
+          }
+        },
+        {
+          "state_index": 6,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 461,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.3461143617881923
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.0087624285818264
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.2152154181528687
+            }
+          }
+        },
+        {
+          "state_index": 7,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 645,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.00048408828467572107
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 26,
+              "terminal_speed_m_s": 1.5966863838354861
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.5841799130795255
+            }
+          }
+        },
+        {
+          "state_index": 8,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 648,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 74,
+              "terminal_speed_m_s": 3.5158982699592123
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.4674063146156415
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.29657339861144827
+            }
+          }
+        },
+        {
+          "state_index": 9,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 656,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.392834188389065
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.35186852054572726
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.7682226777810053
+            }
+          }
+        },
+        {
+          "state_index": 10,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 671,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.2942502611359519
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.13288936826154618
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.642601787939816
+            }
+          }
+        },
+        {
+          "state_index": 11,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 691,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.5099782811897722
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.1430015982276331
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.4524906714485333
+            }
+          }
+        },
+        {
+          "state_index": 12,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 711,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.8684396149257978
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.6727931113807761
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.993937393357063
+            }
+          }
+        },
+        {
+          "state_index": 13,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 751,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.6025850472444705
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.11999496964555378
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.5178822045188314
+            }
+          }
+        },
+        {
+          "state_index": 14,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 198,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.8398799102590981
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.2649170885929042
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.5600777003828483
+            }
+          }
+        },
+        {
+          "state_index": 15,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 201,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.7675712080367081
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.32372234399435484
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.08509143165951194
+            }
+          }
+        },
+        {
+          "state_index": 16,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 209,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 97,
+              "terminal_speed_m_s": 3.4642332081259797
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.6534856724167515
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.2081854355877564
+            }
+          }
+        },
+        {
+          "state_index": 17,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 224,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.235531104185692
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.22666000460940694
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.2896444892621297
+            }
+          }
+        },
+        {
+          "state_index": 18,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 244,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.1523749088330728
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.5828559321373339
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.6505170569712027
+            }
+          }
+        },
+        {
+          "state_index": 19,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 264,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.49154080291242963
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.2585334432152653
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.32423479922694093
+            }
+          }
+        },
+        {
+          "state_index": 20,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 304,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.8960684522589002
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.4649189890192029
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.11612821951773225
+            }
+          }
+        },
+        {
+          "state_index": 21,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 872,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 66,
+              "terminal_speed_m_s": 4.024628187516441
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.3356952366569921
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.030088419785663234
+            }
+          }
+        },
+        {
+          "state_index": 22,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 875,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.49855091023795595
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.1766278053949364
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.2277458888455683
+            }
+          }
+        },
+        {
+          "state_index": 23,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 883,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 55,
+              "terminal_speed_m_s": 2.6918362471371893
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.8915848640415303
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.0848981595601428
+            }
+          }
+        },
+        {
+          "state_index": 24,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 898,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.22625234081107504
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.312704022726904
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.13300421903923998
+            }
+          }
+        },
+        {
+          "state_index": 25,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 918,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.6543177862227356
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.0028209651670885183
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.9493694760868387
+            }
+          }
+        },
+        {
+          "state_index": 26,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 938,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.685973822752104
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.49204124868681975
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.47665390995187296
+            }
+          }
+        },
+        {
+          "state_index": 27,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 978,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.33135506266090964
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.6731400585354591
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.0904118309549438
+            }
+          }
+        },
+        {
+          "state_index": 28,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 217,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 78,
+              "terminal_speed_m_s": 2.4381002902160054
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.6043948386631381
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.5799098956671855
+            }
+          }
+        },
+        {
+          "state_index": 29,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 220,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.8606798629157795
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.024791238454283104
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.06291189787542173
+            }
+          }
+        },
+        {
+          "state_index": 30,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 228,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 69,
+              "terminal_speed_m_s": 3.6781035558188435
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.8022441478750386
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.03295342665257772
+            }
+          }
+        },
+        {
+          "state_index": 31,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 243,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.3342256183923151
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.6089478140957394
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.0767332288094034
+            }
+          }
+        },
+        {
+          "state_index": 32,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 263,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.5090145920325639
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.6011832514899418
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.9766855232185212
+            }
+          }
+        },
+        {
+          "state_index": 33,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 283,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.27700657472855716
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.27650792529835044
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.0662151052461759
+            }
+          }
+        },
+        {
+          "state_index": 34,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 323,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.3830797589280608
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.7568514849844638
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.5480822594382112
+            }
+          }
+        },
+        {
+          "state_index": 35,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 588,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.3637803843306475
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.4798353814544587
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.8850386613275152
+            }
+          }
+        },
+        {
+          "state_index": 36,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 591,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.6718459664716203
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.12087737130869858
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.724140219957099
+            }
+          }
+        },
+        {
+          "state_index": 37,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 599,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.4474711083476244
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.5648037343669774
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.39620271339743995
+            }
+          }
+        },
+        {
+          "state_index": 38,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 614,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.3203822616314076
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.32867750134433216
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.08526340204368488
+            }
+          }
+        },
+        {
+          "state_index": 39,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 634,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 72,
+              "terminal_speed_m_s": 3.656244725633777
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 2.0190471795845744
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.0909167321348979
+            }
+          }
+        },
+        {
+          "state_index": 40,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 654,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.17391347697169657
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.7436762380952286
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.46167557907454304
+            }
+          }
+        },
+        {
+          "state_index": 41,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 694,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.3882389403439851
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.955984485786546
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.07970745047436056
+            }
+          }
+        }
+      ],
+      "success": {
+        "parent": 8,
+        "pitch_rate": 1,
+        "recovery": 0
+      }
+    },
+    {
+      "training_seed": 1,
+      "cases": [
+        {
+          "state_index": 0,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 355,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 59,
+              "terminal_speed_m_s": 4.15438077944585
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 2.166434654270022
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.029752402682072798
+            }
+          }
+        },
+        {
+          "state_index": 1,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 358,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 79,
+              "terminal_speed_m_s": 2.5784919578557552
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 33,
+              "terminal_speed_m_s": 3.1825629624234075
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.2834587582498793
+            }
+          }
+        },
+        {
+          "state_index": 2,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 366,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 71,
+              "terminal_speed_m_s": 3.8872493479225545
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.38909931214416105
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.006783342395229042
+            }
+          }
+        },
+        {
+          "state_index": 3,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 381,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.06244398835999809
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.9432364229456747
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.6740346985324241
+            }
+          }
+        },
+        {
+          "state_index": 4,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 401,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.4598469335898037
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 65,
+              "terminal_speed_m_s": 3.338750482752282
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.12122008043032151
+            }
+          }
+        },
+        {
+          "state_index": 5,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 421,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.1778061197366254
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.64426444242834
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.16971820064243026
+            }
+          }
+        },
+        {
+          "state_index": 6,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 461,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 50,
+              "terminal_speed_m_s": 1.7375691131501103
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 56,
+              "terminal_speed_m_s": 2.843271146235473
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.2823573996470524
+            }
+          }
+        },
+        {
+          "state_index": 7,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 645,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.24650610822614993
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 35,
+              "terminal_speed_m_s": 1.298965006232713
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.10200674766963402
+            }
+          }
+        },
+        {
+          "state_index": 8,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 648,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 31,
+              "terminal_speed_m_s": 1.984933205085202
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 32,
+              "terminal_speed_m_s": 1.2622591622594648
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.1191907444770468
+            }
+          }
+        },
+        {
+          "state_index": 9,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 656,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.1943624201867442
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.10859317244336975
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.4034870617241326
+            }
+          }
+        },
+        {
+          "state_index": 10,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 671,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 85,
+              "terminal_speed_m_s": 3.37040989144451
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.48112577861369
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.4113092072416169
+            }
+          }
+        },
+        {
+          "state_index": 11,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 691,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 52,
+              "terminal_speed_m_s": 3.2792733270177843
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 56,
+              "terminal_speed_m_s": 2.336817754105187
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.07776979828660657
+            }
+          }
+        },
+        {
+          "state_index": 12,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 711,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.8397797894371994
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.5879879954626743
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.3668663688048057
+            }
+          }
+        },
+        {
+          "state_index": 13,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 751,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.7232720803756099
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.7806615830101282
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.5855163567897381
+            }
+          }
+        },
+        {
+          "state_index": 14,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 198,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.09630083097188269
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.11794095654527048
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.3684796074240726
+            }
+          }
+        },
+        {
+          "state_index": 15,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 201,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 81,
+              "terminal_speed_m_s": 3.777036674917449
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.7030510692676604
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.059197299925708435
+            }
+          }
+        },
+        {
+          "state_index": 16,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 209,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 86,
+              "terminal_speed_m_s": 2.2880762854109626
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 81,
+              "terminal_speed_m_s": 2.733592656247952
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.10352626778143303
+            }
+          }
+        },
+        {
+          "state_index": 17,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 224,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 91,
+              "terminal_speed_m_s": 3.291791890202851
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 97,
+              "terminal_speed_m_s": 1.8906298688595058
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.16688031390635016
+            }
+          }
+        },
+        {
+          "state_index": 18,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 244,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 59,
+              "terminal_speed_m_s": 2.776851841232628
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 61,
+              "terminal_speed_m_s": 4.178473314830701
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.5715828856924521
+            }
+          }
+        },
+        {
+          "state_index": 19,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 264,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 71,
+              "terminal_speed_m_s": 2.741398121820069
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 83,
+              "terminal_speed_m_s": 3.769101293602004
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.672640987562213
+            }
+          }
+        },
+        {
+          "state_index": 20,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 304,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 71,
+              "terminal_speed_m_s": 2.2717847065512475
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.009756967383898751
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.19992264292943096
+            }
+          }
+        },
+        {
+          "state_index": 21,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 872,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.30454581364400823
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 89,
+              "terminal_speed_m_s": 4.3677207385701955
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.006810456056260961
+            }
+          }
+        },
+        {
+          "state_index": 22,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 875,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 32,
+              "terminal_speed_m_s": 2.2454814884406105
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.31483646799812526
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.052351048476459994
+            }
+          }
+        },
+        {
+          "state_index": 23,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 883,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 91,
+              "terminal_speed_m_s": 3.2425046636983845
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 4.75197634509243
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.1299690365789452
+            }
+          }
+        },
+        {
+          "state_index": 24,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 898,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.1560391635099565
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 89,
+              "terminal_speed_m_s": 3.428609306870074
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.04685209786676525
+            }
+          }
+        },
+        {
+          "state_index": 25,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 918,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 68,
+              "terminal_speed_m_s": 2.993379547474886
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 68,
+              "terminal_speed_m_s": 3.5327296120934193
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.44931171828157784
+            }
+          }
+        },
+        {
+          "state_index": 26,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 938,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 83,
+              "terminal_speed_m_s": 2.5575147029991507
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 66,
+              "terminal_speed_m_s": 4.225010264538662
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.15334972758249243
+            }
+          }
+        },
+        {
+          "state_index": 27,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 978,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 63,
+              "terminal_speed_m_s": 1.3687119302198902
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 68,
+              "terminal_speed_m_s": 1.6504743944670186
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.21711467818342545
+            }
+          }
+        },
+        {
+          "state_index": 28,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 217,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.7768896644583578
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.3409390538233268
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.2454177330843743
+            }
+          }
+        },
+        {
+          "state_index": 29,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 220,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.16211144076184847
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.17010226992273836
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.20539703441990742
+            }
+          }
+        },
+        {
+          "state_index": 30,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 228,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 3.840483046568144
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.2295923572985945
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.16894385264001333
+            }
+          }
+        },
+        {
+          "state_index": 31,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 243,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 57,
+              "terminal_speed_m_s": 3.8968970924575563
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 60,
+              "terminal_speed_m_s": 3.946391131186414
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.39666548177136995
+            }
+          }
+        },
+        {
+          "state_index": 32,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 263,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.3190068677597688
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 89,
+              "terminal_speed_m_s": 1.4954580128269546
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.5178481508576072
+            }
+          }
+        },
+        {
+          "state_index": 33,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 283,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.4336207836802062
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.32659423347653815
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.19047584144746388
+            }
+          }
+        },
+        {
+          "state_index": 34,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 323,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 62,
+              "terminal_speed_m_s": 1.7131516975091743
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.43125610746636234
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.5425370347984626
+            }
+          }
+        },
+        {
+          "state_index": 35,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 588,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 62,
+              "terminal_speed_m_s": 3.540885183223992
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.976393236735138
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.3389359414937143
+            }
+          }
+        },
+        {
+          "state_index": 36,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 591,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 65,
+              "terminal_speed_m_s": 2.386844529817589
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.273040584747891
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.25047978337892296
+            }
+          }
+        },
+        {
+          "state_index": 37,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 599,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.2049610739963681
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.2819224399115483
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.4950677617467347
+            }
+          }
+        },
+        {
+          "state_index": 38,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 614,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.2031753527921365
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.5953982143704909
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.0819924283917803
+            }
+          }
+        },
+        {
+          "state_index": 39,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 634,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 4.18481810134982
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.3686896077253943
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.1624856687811971
+            }
+          }
+        },
+        {
+          "state_index": 40,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 654,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.21138795309085134
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.021112974810977292
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.491625368287843
+            }
+          }
+        },
+        {
+          "state_index": 41,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 694,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 77,
+              "terminal_speed_m_s": 3.92848250498421
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 80,
+              "terminal_speed_m_s": 4.156065169930554
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.39483010615496195
+            }
+          }
+        }
+      ],
+      "success": {
+        "parent": 23,
+        "pitch_rate": 18,
+        "recovery": 0
+      }
+    },
+    {
+      "training_seed": 2,
+      "cases": [
+        {
+          "state_index": 0,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 355,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.23585964617685917
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.04401147117323312
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.08684857853975991
+            }
+          }
+        },
+        {
+          "state_index": 1,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 358,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.8374321069163315
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.005283711245285261
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.011334142594329
+            }
+          }
+        },
+        {
+          "state_index": 2,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 366,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.3820763109082126
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.09672947059255921
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.2203854520949164
+            }
+          }
+        },
+        {
+          "state_index": 3,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 381,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.9876564549400102
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.20093024039739782
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.024622754575855388
+            }
+          }
+        },
+        {
+          "state_index": 4,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 401,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.21880215239541437
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 2.015469333382853
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.29263719740721506
+            }
+          }
+        },
+        {
+          "state_index": 5,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 421,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.5381228096788826
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.21693119887946422
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.7507465650920131
+            }
+          }
+        },
+        {
+          "state_index": 6,
+          "source_training_seed": 0,
+          "source_episode_seed": 508003,
+          "source_group": "pitch_rate_505k",
+          "frame": 461,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.10581767515349508
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.0513455484226865
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.2305179590292448
+            }
+          }
+        },
+        {
+          "state_index": 7,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 645,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.4001398834356351
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.16806157720617776
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.7358294371643925
+            }
+          }
+        },
+        {
+          "state_index": 8,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 648,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.41205630318119635
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.7381323204234214
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.6537654472019394
+            }
+          }
+        },
+        {
+          "state_index": 9,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 656,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.6142259391895144
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.12981877769462732
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.23642130939770745
+            }
+          }
+        },
+        {
+          "state_index": 10,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 671,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.9882281673084192
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.36432206001737133
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.0399092481578087
+            }
+          }
+        },
+        {
+          "state_index": 11,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 691,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.23719274222109954
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.44099405333535957
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.4258345379036177
+            }
+          }
+        },
+        {
+          "state_index": 12,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 711,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.2319475423262768
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.10678510066191027
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.3601266586148233
+            }
+          }
+        },
+        {
+          "state_index": 13,
+          "source_training_seed": 2,
+          "source_episode_seed": 508001,
+          "source_group": "pitch_rate_505k",
+          "frame": 751,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.33471160396615574
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.9602736269881273
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.40658417662695845
+            }
+          }
+        },
+        {
+          "state_index": 14,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 198,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.5406822349668339
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.15154134774055805
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.1156520430504013
+            }
+          }
+        },
+        {
+          "state_index": 15,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 201,
+          "outcomes": {
+            "parent": {
+              "success": true,
+              "steps": 33,
+              "terminal_speed_m_s": 1.3595245085966479
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 34,
+              "terminal_speed_m_s": 1.670713746693444
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.19407661104224871
+            }
+          }
+        },
+        {
+          "state_index": 16,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 209,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.3557259537088306
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.4305352568846832
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.632413874461033
+            }
+          }
+        },
+        {
+          "state_index": 17,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 224,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.20017388900460675
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.1896348363155518
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.14066796843753782
+            }
+          }
+        },
+        {
+          "state_index": 18,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 244,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.08703902337979352
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.6247507923691353
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.16944252767963963
+            }
+          }
+        },
+        {
+          "state_index": 19,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 264,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.6167042615992574
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.5458141323076632
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.2630157693627497
+            }
+          }
+        },
+        {
+          "state_index": 20,
+          "source_training_seed": 2,
+          "source_episode_seed": 508021,
+          "source_group": "pitch_rate_505k",
+          "frame": 304,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.12704644565862094
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.6019802498224364
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.5289447719132401
+            }
+          }
+        },
+        {
+          "state_index": 21,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 872,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.9443004043861958
+            },
+            "pitch_rate": {
+              "success": true,
+              "steps": 35,
+              "terminal_speed_m_s": 2.7514216302302863
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.8592905445190269
+            }
+          }
+        },
+        {
+          "state_index": 22,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 875,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.981610187529558
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.45731452355288305
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.2357673112268408
+            }
+          }
+        },
+        {
+          "state_index": 23,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 883,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.5121814122949564
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.2032285594281977
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.494002073929547
+            }
+          }
+        },
+        {
+          "state_index": 24,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 898,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.19670853921211817
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -1.1012771311681746
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.420718854082045
+            }
+          }
+        },
+        {
+          "state_index": 25,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 918,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.27331744727626156
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.6639574665028714
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.1509969194805336
+            }
+          }
+        },
+        {
+          "state_index": 26,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 938,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.6336038767959762
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.6084113309380879
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.5853259153567114
+            }
+          }
+        },
+        {
+          "state_index": 27,
+          "source_training_seed": 2,
+          "source_episode_seed": 508030,
+          "source_group": "pitch_rate_505k",
+          "frame": 978,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.640171980082409
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.2943486491027575
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.14610884363035925
+            }
+          }
+        },
+        {
+          "state_index": 28,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 217,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.2715589286854936
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.34167389509921264
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.5016652772301722
+            }
+          }
+        },
+        {
+          "state_index": 29,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 220,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.06498427426943287
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.1363047835910125
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.03154723849833285
+            }
+          }
+        },
+        {
+          "state_index": 30,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 228,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.10864941711359877
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.5547950254551616
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.3314385332691838
+            }
+          }
+        },
+        {
+          "state_index": 31,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 243,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.056379064598280904
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.8732560125332633
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.16648665888274516
+            }
+          }
+        },
+        {
+          "state_index": 32,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 263,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.7514167462457833
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.06609450600694622
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.2285102203979994
+            }
+          }
+        },
+        {
+          "state_index": 33,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 283,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.3856258750334893
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.5933032678786418
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.04062568703175895
+            }
+          }
+        },
+        {
+          "state_index": 34,
+          "source_training_seed": 2,
+          "source_episode_seed": 508036,
+          "source_group": "pitch_rate_505k",
+          "frame": 323,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.5721626144457526
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.05820447897086023
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.03390185940478
+            }
+          }
+        },
+        {
+          "state_index": 35,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 588,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.15237769607010065
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.038254068924077345
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.2609694204403201
+            }
+          }
+        },
+        {
+          "state_index": 36,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 591,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.07164450642319409
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.12765462787936777
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.5546621128000861
+            }
+          }
+        },
+        {
+          "state_index": 37,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 599,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.9122253929603232
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.08409514270445673
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.9519773948881838
+            }
+          }
+        },
+        {
+          "state_index": 38,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 614,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.5170252168600609
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.2988254054982986
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.0275241436597304
+            }
+          }
+        },
+        {
+          "state_index": 39,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 634,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.03176990595077367
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.41382402382527106
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.0287540581590449
+            }
+          }
+        },
+        {
+          "state_index": 40,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 654,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.7700190690960493
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": -0.37298407639334785
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.4346478003751386
+            }
+          }
+        },
+        {
+          "state_index": 41,
+          "source_training_seed": 2,
+          "source_episode_seed": 508048,
+          "source_group": "pitch_rate_505k",
+          "frame": 694,
+          "outcomes": {
+            "parent": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.37002079964622125
+            },
+            "pitch_rate": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 0.5656715740217306
+            },
+            "recovery": {
+              "success": false,
+              "steps": 100,
+              "terminal_speed_m_s": 1.0603470785080171
+            }
+          }
+        }
+      ],
+      "success": {
+        "parent": 1,
+        "pitch_rate": 2,
+        "recovery": 0
+      }
+    }
+  ],
+  "qualifies": false
+}

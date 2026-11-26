@@ -1,0 +1,58 @@
+{
+  "training_seed": 4,
+  "episode_range": [
+    620000,
+    620059
+  ],
+  "episodes": 60,
+  "cycle_landmark": "local minimum of back thigh angle, >=0.10 rad relief on both sides within 20 steps, >=4 samples apart",
+  "cycle_limits_steps": [
+    5,
+    40
+  ],
+  "phase_bins": 32,
+  "speed_bin_m_s": 0.5,
+  "duration_bin_s": 0,
+  "settle_seconds": 5,
+  "groups": [
+    "baseline",
+    "smooth_0p3"
+  ],
+  "model_sha256": [
+    "f38a5124a7b981b59c20f265f797af465340cbb626e3b6aada7b4aba6e1935f1",
+    "53382ebaf544b4cc0eec2de26948963fce35e17a0d79abb65ea015419d80500d"
+  ],
+  "matched": {
+    "matched_cycles_per_policy": 0,
+    "matched_episodes": 0,
+    "eligible_cycles_by_policy": [
+      0,
+      6726
+    ],
+    "uninterpolated_mean_cycle_l2": null,
+    "phase_mean_action_change_l2": null,
+    "mean_action_change_l2": null,
+    "phase_harmonic_power": null,
+    "mean_cycle_seconds": null,
+    "mean_cycle_speed_m_s": null,
+    "speed_bin_counts_by_policy": [
+      {},
+      {
+        "11": 1,
+        "12": 42,
+        "13": 429,
+        "14": 2033,
+        "15": 2747,
+        "16": 1344,
+        "17": 130
+      }
+    ]
+  },
+  "speed_only": {
+    "matched_step_mass_per_group": 37790,
+    "mean_l2_by_policy": [
+      2.7840521824280944,
+      2.3632369933279094
+    ]
+  }
+}

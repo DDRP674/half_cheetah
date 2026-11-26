@@ -1,0 +1,39 @@
+{
+  "training_seed": 2,
+  "episode": 502010,
+  "noise": 0.0,
+  "panels": [
+    {
+      "label": "100k SAC baseline",
+      "model_sha256": "511fea2fb5fb5db36b10a169af1ee9b98faa3e9818ce9b34d8e15bf03d2d8f97",
+      "return": 4945.794299403869,
+      "forward_reward": 5399.6773278514975,
+      "control_cost": 453.883028447628,
+      "inverted_fraction": 0.0
+    },
+    {
+      "label": "100k action cost 0.3",
+      "model_sha256": "95fac68c98925c787fa4e858cdb3816e5047ccd592434471d370ad3051f17066",
+      "return": 4159.663195639403,
+      "forward_reward": 4613.031054563375,
+      "control_cost": 453.36785892397165,
+      "inverted_fraction": 0.0
+    },
+    {
+      "label": "Actor loss weight 10",
+      "model_sha256": "c885d3592301e202cc740d05b00ce776ffaaa4d1ddfa1137d716c728dfd7726d",
+      "return": -176.9400495607963,
+      "forward_reward": 17.207863902617444,
+      "control_cost": 194.14791346341372,
+      "inverted_fraction": 0.0
+    },
+    {
+      "label": "Actor loss weight 1",
+      "model_sha256": "76585d2e27ece5253b97bf4a7f3493978710a2a45a32647dd3c9e48213931d3c",
+      "return": 4383.297904996965,
+      "forward_reward": 4754.893899335359,
+      "control_cost": 371.5959943383932,
+      "inverted_fraction": 0.0
+    }
+  ]
+}

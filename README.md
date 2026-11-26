@@ -2,7 +2,7 @@
 
 这个目录复现 handbook Track 3 的未修改 baseline：Gymnasium `HalfCheetah-v5`、Stable-Baselines3 SAC、`MlpPolicy`、默认奖励和 `reset_noise_scale=0.1`。正式默认预算是每个 seed 500,000 environment steps，共 3 个 seeds；每 50,000 steps 用固定 episode seeds 运行 30 个 deterministic evaluation episodes，并在最终模型上额外评估 `reset_noise_scale=0.2`。
 
-代码不会伪造或附带正式实验结果。`tmp/` 中的短跑材料只用于开发验证，不能放进报告。
+正式实验的[数据与报告](reports/halfcheetah_cuda_stability_results.md)、[早期实验结果表](reports/Track_3_All_Experiment_Results.md)和[视频与复现说明](track3_videos/presentation/README.md)已归档。`tmp/` 中的短跑材料只用于开发验证，不能放进报告。
 
 ## 1. 安装与环境确认
 

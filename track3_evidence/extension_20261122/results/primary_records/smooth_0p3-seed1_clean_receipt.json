@@ -1,0 +1,15 @@
+{
+  "group": "smooth_0p3",
+  "seed": 1,
+  "condition": "clean",
+  "noise_std": 0.0,
+  "reset_noise_scale": 0.1,
+  "episode_seeds": [
+    500000,
+    500029
+  ],
+  "episodes": 30,
+  "model_sha256": "b213d09483de1e5d6f2374b08d0bf40d3412f121e07553e4fb9ac5fcd3e477aa",
+  "seconds": 22.941880702972412,
+  "inference_device": "cpu"
+}

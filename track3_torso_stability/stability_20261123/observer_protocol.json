@@ -1,0 +1,79 @@
+{
+  "models": {
+    "smooth_control": [
+      {
+        "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/from_scratch/results/smooth_control/seed_0/from-scratch-seed-0/models/final_model.zip",
+        "sha256": "6cf39911beab3c76d69d9da8440555049546645bb9feebaff3f733195576e93f"
+      },
+      {
+        "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/from_scratch/results/smooth_control/seed_1/from-scratch-seed-1/models/final_model.zip",
+        "sha256": "88b1e2031c99c32e5e8672df4a553ccccd8f4622738ac5e3fdd84c4876dc16ed"
+      },
+      {
+        "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/from_scratch/results/smooth_control/seed_2/from-scratch-seed-2/models/final_model.zip",
+        "sha256": "47a71bf90d50937ccfd918edb08f2588f3488378b40aacfe0ef7a34e3649d0c8"
+      },
+      {
+        "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/from_scratch/results/smooth_control/seed_3/from-scratch-seed-3/models/final_model.zip",
+        "sha256": "7ea0b96a6c7e55f87352888d2e4136e90f626f30d3580e8e0e56aaccad7ff3da"
+      },
+      {
+        "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/from_scratch/results/smooth_control/seed_4/from-scratch-seed-4/models/final_model.zip",
+        "sha256": "acef7a9ab094847055b3ddbc685af6b6e1bd908a9bd4fd4352097617c3822f8f"
+      }
+    ],
+    "smooth_pitch": [
+      {
+        "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/from_scratch/results/smooth_pitch/seed_0/from-scratch-seed-0/models/final_model.zip",
+        "sha256": "83a7f3130c60942bb1a06a73971f7c9075b37411565448f76081a71d3aecbc06"
+      },
+      {
+        "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/from_scratch/results/smooth_pitch/seed_1/from-scratch-seed-1/models/final_model.zip",
+        "sha256": "e281cba538338165b146cb02642a72ca69bd25d6762f6de24fcd113910574ea4"
+      },
+      {
+        "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/from_scratch/results/smooth_pitch/seed_2/from-scratch-seed-2/models/final_model.zip",
+        "sha256": "93781ee09f94106a29d1dd4f8de529d5eaa0bab01d3d7a8c6e6bc347ed0737b6"
+      },
+      {
+        "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/from_scratch/results/smooth_pitch/seed_3/from-scratch-seed-3/models/final_model.zip",
+        "sha256": "5e6120523700c265666f58b2a82bd38830ae2f72a94bb0931cf82b464f9356d6"
+      },
+      {
+        "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/from_scratch/results/smooth_pitch/seed_4/from-scratch-seed-4/models/final_model.zip",
+        "sha256": "f3ff177df1efd3561c8668290db703d99aba7443d4eaf4ae2ac423bb86ee852b"
+      }
+    ]
+  },
+  "groups": [
+    "smooth_control",
+    "smooth_pitch"
+  ],
+  "gains": {
+    "raw": null,
+    "gain020": 0.2,
+    "gain050": 0.5,
+    "gain080": 0.8
+  },
+  "episode_range": [
+    652000,
+    652029
+  ],
+  "conditions": {
+    "clean": [
+      0.1,
+      0.0
+    ],
+    "obs_005": [
+      0.1,
+      0.05
+    ],
+    "obs_010": [
+      0.1,
+      0.1
+    ]
+  },
+  "description": "causal height estimate from noisy observations and velocity; no privileged simulator state used for filtering",
+  "selection": "exploratory screen on five previously observed policies; preserve >=98% mean clean return, and improve mean return at both noise levels without more prolonged inversions at either; report all gains regardless",
+  "implementation_sha256": "c7131a3d4a11185228d25c8d2681a85f545704d3d18067863a2377fbc5911751"
+}

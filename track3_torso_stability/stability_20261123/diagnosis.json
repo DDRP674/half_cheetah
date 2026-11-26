@@ -1,0 +1,915 @@
+{
+  "cases": [
+    {
+      "group": "smooth_control",
+      "training_seed": 1,
+      "episode_seed": 640000,
+      "model_sha256": "88b1e2031c99c32e5e8672df4a553ccccd8f4622738ac5e3fdd84c4876dc16ed",
+      "archived_episode_sha256": "1f49d4ff103b1170710db730044baaa5a7516b38103e06bf5569d698ed724333",
+      "return": 2307.9419914009645,
+      "forward_reward": 2595.8884270126623,
+      "control_cost": 287.94643561169505,
+      "first_10_step_inversion_s": 0.4,
+      "inversion_fraction": 0.993,
+      "inverted_speed": 2.6063826302613373,
+      "inverted_task_reward": 2302.794771032887,
+      "original_task_reward_sum": 2307.9419914009663,
+      "smooth_penalty_sum": 204.26010888426433,
+      "hypothetical_upright_cost_sum": 977.2365342764758,
+      "upright_cost_caveat": "counterfactual score of frozen trajectory, not outcome of training with the penalty"
+    },
+    {
+      "group": "smooth_control",
+      "training_seed": 1,
+      "episode_seed": 640001,
+      "model_sha256": "88b1e2031c99c32e5e8672df4a553ccccd8f4622738ac5e3fdd84c4876dc16ed",
+      "archived_episode_sha256": "1f49d4ff103b1170710db730044baaa5a7516b38103e06bf5569d698ed724333",
+      "return": 2295.6840033030226,
+      "forward_reward": 2583.295370882573,
+      "control_cost": 287.61136757954955,
+      "first_10_step_inversion_s": 0.5,
+      "inversion_fraction": 0.991,
+      "inverted_speed": 2.5968222504122096,
+      "inverted_task_reward": 2288.928597230034,
+      "original_task_reward_sum": 2295.6840033030267,
+      "smooth_penalty_sum": 206.3809212061784,
+      "hypothetical_upright_cost_sum": 977.1475948897933,
+      "upright_cost_caveat": "counterfactual score of frozen trajectory, not outcome of training with the penalty"
+    },
+    {
+      "group": "smooth_control",
+      "training_seed": 1,
+      "episode_seed": 640002,
+      "model_sha256": "88b1e2031c99c32e5e8672df4a553ccccd8f4622738ac5e3fdd84c4876dc16ed",
+      "archived_episode_sha256": "1f49d4ff103b1170710db730044baaa5a7516b38103e06bf5569d698ed724333",
+      "return": 2352.763472807021,
+      "forward_reward": 2643.7978419851383,
+      "control_cost": 291.0343691781163,
+      "first_10_step_inversion_s": 0.5,
+      "inversion_fraction": 0.991,
+      "inverted_speed": 2.657811717495574,
+      "inverted_task_reward": 2345.90544586977,
+      "original_task_reward_sum": 2352.763472807022,
+      "smooth_penalty_sum": 208.06546278893222,
+      "hypothetical_upright_cost_sum": 976.5304460517274,
+      "upright_cost_caveat": "counterfactual score of frozen trajectory, not outcome of training with the penalty"
+    },
+    {
+      "group": "smooth_pitch",
+      "training_seed": 4,
+      "episode_seed": 640000,
+      "model_sha256": "f3ff177df1efd3561c8668290db703d99aba7443d4eaf4ae2ac423bb86ee852b",
+      "archived_episode_sha256": "417889570b6f4a504937de74d88e537f7130c1e3785be161ff0f0c719ac429fe",
+      "return": 2281.511150410419,
+      "forward_reward": 2534.202494679039,
+      "control_cost": 252.69134426862,
+      "first_10_step_inversion_s": 0.7,
+      "inversion_fraction": 0.987,
+      "inverted_speed": 2.5549698886574124,
+      "inverted_task_reward": 2271.7023674300217,
+      "original_task_reward_sum": 2281.5111504104193,
+      "smooth_penalty_sum": 197.99747689685935,
+      "hypothetical_upright_cost_sum": 975.0258535316623,
+      "upright_cost_caveat": "counterfactual score of frozen trajectory, not outcome of training with the penalty"
+    },
+    {
+      "group": "smooth_pitch",
+      "training_seed": 4,
+      "episode_seed": 640001,
+      "model_sha256": "f3ff177df1efd3561c8668290db703d99aba7443d4eaf4ae2ac423bb86ee852b",
+      "archived_episode_sha256": "417889570b6f4a504937de74d88e537f7130c1e3785be161ff0f0c719ac429fe",
+      "return": 2297.6440295142816,
+      "forward_reward": 2548.056101435213,
+      "control_cost": 250.41207192093134,
+      "first_10_step_inversion_s": 0.75,
+      "inversion_fraction": 0.986,
+      "inverted_speed": 2.5731531249478072,
+      "inverted_task_reward": 2289.38696234243,
+      "original_task_reward_sum": 2297.6440295142856,
+      "smooth_penalty_sum": 194.35859485689562,
+      "hypothetical_upright_cost_sum": 974.2220239989095,
+      "upright_cost_caveat": "counterfactual score of frozen trajectory, not outcome of training with the penalty"
+    },
+    {
+      "group": "smooth_pitch",
+      "training_seed": 4,
+      "episode_seed": 640002,
+      "model_sha256": "f3ff177df1efd3561c8668290db703d99aba7443d4eaf4ae2ac423bb86ee852b",
+      "archived_episode_sha256": "417889570b6f4a504937de74d88e537f7130c1e3785be161ff0f0c719ac429fe",
+      "return": 2272.554268013294,
+      "forward_reward": 2526.4263753440064,
+      "control_cost": 253.8721073307097,
+      "first_10_step_inversion_s": 0.75,
+      "inversion_fraction": 0.986,
+      "inverted_speed": 2.548201820312143,
+      "inverted_task_reward": 2261.3325004648523,
+      "original_task_reward_sum": 2272.554268013294,
+      "smooth_penalty_sum": 200.09706585412707,
+      "hypothetical_upright_cost_sum": 974.8206638764732,
+      "upright_cost_caveat": "counterfactual score of frozen trajectory, not outcome of training with the penalty"
+    }
+  ],
+  "checkpoint_curves": [
+    {
+      "group": "smooth_control",
+      "seed": 0,
+      "step": 50000,
+      "inverted_fraction": 0.9193000000000001,
+      "return": 508.0229165699556,
+      "speed": 0.8362967214945924
+    },
+    {
+      "group": "smooth_control",
+      "seed": 0,
+      "step": 100000,
+      "inverted_fraction": 0.9318333333333333,
+      "return": 1143.3827764004184,
+      "speed": 1.5026027885251703
+    },
+    {
+      "group": "smooth_control",
+      "seed": 0,
+      "step": 150000,
+      "inverted_fraction": 0.0,
+      "return": 3263.977092485541,
+      "speed": 3.6631298845421907
+    },
+    {
+      "group": "smooth_control",
+      "seed": 0,
+      "step": 200000,
+      "inverted_fraction": 0.0,
+      "return": 4495.291440801354,
+      "speed": 4.900494916347694
+    },
+    {
+      "group": "smooth_control",
+      "seed": 0,
+      "step": 250000,
+      "inverted_fraction": 0.0,
+      "return": 5015.633127032356,
+      "speed": 5.447387575122601
+    },
+    {
+      "group": "smooth_control",
+      "seed": 0,
+      "step": 300000,
+      "inverted_fraction": 0.0,
+      "return": 5495.290831682861,
+      "speed": 5.915351704478788
+    },
+    {
+      "group": "smooth_control",
+      "seed": 0,
+      "step": 350000,
+      "inverted_fraction": 0.0,
+      "return": 5638.008185511258,
+      "speed": 6.0602320870830875
+    },
+    {
+      "group": "smooth_control",
+      "seed": 0,
+      "step": 400000,
+      "inverted_fraction": 0.0,
+      "return": 6460.440638602728,
+      "speed": 6.889075427997686
+    },
+    {
+      "group": "smooth_control",
+      "seed": 0,
+      "step": 450000,
+      "inverted_fraction": 0.0,
+      "return": 6593.243429716085,
+      "speed": 7.017666380920788
+    },
+    {
+      "group": "smooth_control",
+      "seed": 0,
+      "step": 500000,
+      "inverted_fraction": 0.0,
+      "return": 6854.467649408089,
+      "speed": 7.251695704913792
+    },
+    {
+      "group": "smooth_control",
+      "seed": 1,
+      "step": 50000,
+      "inverted_fraction": 0.9356000000000001,
+      "return": 917.6124234277432,
+      "speed": 1.2462304139136327
+    },
+    {
+      "group": "smooth_control",
+      "seed": 1,
+      "step": 100000,
+      "inverted_fraction": 0.9816333333333335,
+      "return": 1572.439153955351,
+      "speed": 1.9233077082918046
+    },
+    {
+      "group": "smooth_control",
+      "seed": 1,
+      "step": 150000,
+      "inverted_fraction": 0.9885333333333332,
+      "return": 1706.2960582286119,
+      "speed": 2.042181744849558
+    },
+    {
+      "group": "smooth_control",
+      "seed": 1,
+      "step": 200000,
+      "inverted_fraction": 0.9899333333333331,
+      "return": 1848.086309242319,
+      "speed": 2.185774780736686
+    },
+    {
+      "group": "smooth_control",
+      "seed": 1,
+      "step": 250000,
+      "inverted_fraction": 0.99,
+      "return": 1987.5314236775591,
+      "speed": 2.3120343862951978
+    },
+    {
+      "group": "smooth_control",
+      "seed": 1,
+      "step": 300000,
+      "inverted_fraction": 0.9899999999999999,
+      "return": 2046.3510835579518,
+      "speed": 2.3632579116999093
+    },
+    {
+      "group": "smooth_control",
+      "seed": 1,
+      "step": 350000,
+      "inverted_fraction": 0.9905333333333332,
+      "return": 2122.9222528833857,
+      "speed": 2.441673993087245
+    },
+    {
+      "group": "smooth_control",
+      "seed": 1,
+      "step": 400000,
+      "inverted_fraction": 0.9904333333333333,
+      "return": 2232.9687253173042,
+      "speed": 2.5431899949334165
+    },
+    {
+      "group": "smooth_control",
+      "seed": 1,
+      "step": 450000,
+      "inverted_fraction": 0.9906999999999999,
+      "return": 2264.840363814139,
+      "speed": 2.5650711520739984
+    },
+    {
+      "group": "smooth_control",
+      "seed": 1,
+      "step": 500000,
+      "inverted_fraction": 0.9908333333333333,
+      "return": 2322.225663066347,
+      "speed": 2.611346647035021
+    },
+    {
+      "group": "smooth_control",
+      "seed": 2,
+      "step": 50000,
+      "inverted_fraction": 0.29123333333333334,
+      "return": 1330.5372589215672,
+      "speed": 1.652800628169474
+    },
+    {
+      "group": "smooth_control",
+      "seed": 2,
+      "step": 100000,
+      "inverted_fraction": 0.0,
+      "return": 3954.3830210890615,
+      "speed": 4.4059873265143485
+    },
+    {
+      "group": "smooth_control",
+      "seed": 2,
+      "step": 150000,
+      "inverted_fraction": 0.0,
+      "return": 4471.649046924215,
+      "speed": 4.891148542770993
+    },
+    {
+      "group": "smooth_control",
+      "seed": 2,
+      "step": 200000,
+      "inverted_fraction": 0.0,
+      "return": 4990.038239379654,
+      "speed": 5.400136300147754
+    },
+    {
+      "group": "smooth_control",
+      "seed": 2,
+      "step": 250000,
+      "inverted_fraction": 0.0,
+      "return": 5524.294966997669,
+      "speed": 5.930578466184404
+    },
+    {
+      "group": "smooth_control",
+      "seed": 2,
+      "step": 300000,
+      "inverted_fraction": 0.0,
+      "return": 5588.711757241054,
+      "speed": 5.992542287694032
+    },
+    {
+      "group": "smooth_control",
+      "seed": 2,
+      "step": 350000,
+      "inverted_fraction": 0.0,
+      "return": 5630.181586033959,
+      "speed": 6.032832392948477
+    },
+    {
+      "group": "smooth_control",
+      "seed": 2,
+      "step": 400000,
+      "inverted_fraction": 0.0,
+      "return": 5642.778555327425,
+      "speed": 6.048835168976726
+    },
+    {
+      "group": "smooth_control",
+      "seed": 2,
+      "step": 450000,
+      "inverted_fraction": 0.0,
+      "return": 5899.895324853688,
+      "speed": 6.288983273713417
+    },
+    {
+      "group": "smooth_control",
+      "seed": 2,
+      "step": 500000,
+      "inverted_fraction": 0.0,
+      "return": 6213.333729627076,
+      "speed": 6.605953509447942
+    },
+    {
+      "group": "smooth_control",
+      "seed": 3,
+      "step": 50000,
+      "inverted_fraction": 0.0018999999999999998,
+      "return": 2834.7759146578987,
+      "speed": 3.3071834811482947
+    },
+    {
+      "group": "smooth_control",
+      "seed": 3,
+      "step": 100000,
+      "inverted_fraction": 0.0,
+      "return": 4610.170769211188,
+      "speed": 5.088840972155863
+    },
+    {
+      "group": "smooth_control",
+      "seed": 3,
+      "step": 150000,
+      "inverted_fraction": 0.0,
+      "return": 4980.524366228991,
+      "speed": 5.444085440825138
+    },
+    {
+      "group": "smooth_control",
+      "seed": 3,
+      "step": 200000,
+      "inverted_fraction": 0.0,
+      "return": 5646.802861271373,
+      "speed": 6.092178456219602
+    },
+    {
+      "group": "smooth_control",
+      "seed": 3,
+      "step": 250000,
+      "inverted_fraction": 0.0,
+      "return": 6173.924511820823,
+      "speed": 6.593346774527926
+    },
+    {
+      "group": "smooth_control",
+      "seed": 3,
+      "step": 300000,
+      "inverted_fraction": 0.0,
+      "return": 6488.255352285997,
+      "speed": 6.907078385170545
+    },
+    {
+      "group": "smooth_control",
+      "seed": 3,
+      "step": 350000,
+      "inverted_fraction": 0.0,
+      "return": 6789.032534629797,
+      "speed": 7.189732446687244
+    },
+    {
+      "group": "smooth_control",
+      "seed": 3,
+      "step": 400000,
+      "inverted_fraction": 0.0,
+      "return": 7252.640002237268,
+      "speed": 7.651496987342967
+    },
+    {
+      "group": "smooth_control",
+      "seed": 3,
+      "step": 450000,
+      "inverted_fraction": 0.0,
+      "return": 7643.825651850113,
+      "speed": 8.039555328650085
+    },
+    {
+      "group": "smooth_control",
+      "seed": 3,
+      "step": 500000,
+      "inverted_fraction": 0.0,
+      "return": 7937.320790996737,
+      "speed": 8.327287191445217
+    },
+    {
+      "group": "smooth_control",
+      "seed": 4,
+      "step": 50000,
+      "inverted_fraction": 0.12643333333333331,
+      "return": 2065.0373017896723,
+      "speed": 2.4595822620185848
+    },
+    {
+      "group": "smooth_control",
+      "seed": 4,
+      "step": 100000,
+      "inverted_fraction": 0.050199999999999995,
+      "return": 4649.705126352142,
+      "speed": 5.058879019202944
+    },
+    {
+      "group": "smooth_control",
+      "seed": 4,
+      "step": 150000,
+      "inverted_fraction": 0.027299999999999998,
+      "return": 5522.2952284098665,
+      "speed": 5.923109904748797
+    },
+    {
+      "group": "smooth_control",
+      "seed": 4,
+      "step": 200000,
+      "inverted_fraction": 0.0,
+      "return": 6380.693575283092,
+      "speed": 6.780141739219503
+    },
+    {
+      "group": "smooth_control",
+      "seed": 4,
+      "step": 250000,
+      "inverted_fraction": 0.0,
+      "return": 6923.579287980372,
+      "speed": 7.3220534395312855
+    },
+    {
+      "group": "smooth_control",
+      "seed": 4,
+      "step": 300000,
+      "inverted_fraction": 0.0,
+      "return": 7549.882627487902,
+      "speed": 7.95456317362311
+    },
+    {
+      "group": "smooth_control",
+      "seed": 4,
+      "step": 350000,
+      "inverted_fraction": 0.0,
+      "return": 8096.936613612541,
+      "speed": 8.50348090263802
+    },
+    {
+      "group": "smooth_control",
+      "seed": 4,
+      "step": 400000,
+      "inverted_fraction": 0.0,
+      "return": 8685.441694713138,
+      "speed": 9.082176083037945
+    },
+    {
+      "group": "smooth_control",
+      "seed": 4,
+      "step": 450000,
+      "inverted_fraction": 0.0,
+      "return": 9098.963983675854,
+      "speed": 9.49442115874466
+    },
+    {
+      "group": "smooth_control",
+      "seed": 4,
+      "step": 500000,
+      "inverted_fraction": 0.0,
+      "return": 9375.862208335799,
+      "speed": 9.761588733922022
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 0,
+      "step": 50000,
+      "inverted_fraction": 0.5567666666666666,
+      "return": 468.4818959084874,
+      "speed": 0.6910068540206714
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 0,
+      "step": 100000,
+      "inverted_fraction": 0.0349,
+      "return": 3525.809619840849,
+      "speed": 3.9195707670951214
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 0,
+      "step": 150000,
+      "inverted_fraction": 0.0,
+      "return": 5079.224017884774,
+      "speed": 5.509422515766888
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 0,
+      "step": 200000,
+      "inverted_fraction": 0.0,
+      "return": 5589.508180396941,
+      "speed": 6.039124828957953
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 0,
+      "step": 250000,
+      "inverted_fraction": 0.0,
+      "return": 5669.677239661431,
+      "speed": 6.084412853547452
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 0,
+      "step": 300000,
+      "inverted_fraction": 0.0,
+      "return": 5947.71465546849,
+      "speed": 6.371508704817048
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 0,
+      "step": 350000,
+      "inverted_fraction": 0.0,
+      "return": 6185.332967274842,
+      "speed": 6.5814019109479664
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 0,
+      "step": 400000,
+      "inverted_fraction": 0.0,
+      "return": 6320.388861878715,
+      "speed": 6.711342626885326
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 0,
+      "step": 450000,
+      "inverted_fraction": 0.0,
+      "return": 6468.685180549776,
+      "speed": 6.841943486915981
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 0,
+      "step": 500000,
+      "inverted_fraction": 0.0,
+      "return": 6468.461829383724,
+      "speed": 6.8354048939878025
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 1,
+      "step": 50000,
+      "inverted_fraction": 0.0082,
+      "return": 2527.086261098446,
+      "speed": 2.900063440987578
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 1,
+      "step": 100000,
+      "inverted_fraction": 0.0,
+      "return": 4007.0066344584843,
+      "speed": 4.421212003478242
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 1,
+      "step": 150000,
+      "inverted_fraction": 0.0,
+      "return": 4618.259346863799,
+      "speed": 5.015134746816928
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 1,
+      "step": 200000,
+      "inverted_fraction": 0.0,
+      "return": 5115.398338056282,
+      "speed": 5.505089812140094
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 1,
+      "step": 250000,
+      "inverted_fraction": 0.0,
+      "return": 5670.944511033216,
+      "speed": 6.037580988490205
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 1,
+      "step": 300000,
+      "inverted_fraction": 0.0,
+      "return": 6041.876001765759,
+      "speed": 6.389776413234006
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 1,
+      "step": 350000,
+      "inverted_fraction": 0.0,
+      "return": 6601.736514018104,
+      "speed": 6.934057672632393
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 1,
+      "step": 400000,
+      "inverted_fraction": 0.0,
+      "return": 7034.622651397443,
+      "speed": 7.378222542362354
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 1,
+      "step": 450000,
+      "inverted_fraction": 0.0,
+      "return": 7819.124900093594,
+      "speed": 8.156095285129528
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 1,
+      "step": 500000,
+      "inverted_fraction": 0.0,
+      "return": 8475.76926881469,
+      "speed": 8.820662955149734
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 2,
+      "step": 50000,
+      "inverted_fraction": 0.012233333333333334,
+      "return": 1972.0370074099303,
+      "speed": 2.343041558819488
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 2,
+      "step": 100000,
+      "inverted_fraction": 0.0,
+      "return": 3718.124916684291,
+      "speed": 4.115184322477664
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 2,
+      "step": 150000,
+      "inverted_fraction": 0.0,
+      "return": 4630.713984846182,
+      "speed": 4.977196675690991
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 2,
+      "step": 200000,
+      "inverted_fraction": 0.0,
+      "return": 5521.131574792047,
+      "speed": 5.888830332170556
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 2,
+      "step": 250000,
+      "inverted_fraction": 0.0,
+      "return": 7162.154483159911,
+      "speed": 7.545017709140385
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 2,
+      "step": 300000,
+      "inverted_fraction": 0.0,
+      "return": 7854.183761884239,
+      "speed": 8.235914853815393
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 2,
+      "step": 350000,
+      "inverted_fraction": 0.0,
+      "return": 8376.039699447076,
+      "speed": 8.756664304710533
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 2,
+      "step": 400000,
+      "inverted_fraction": 0.0,
+      "return": 8548.41501958353,
+      "speed": 8.919328985687692
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 2,
+      "step": 450000,
+      "inverted_fraction": 0.0,
+      "return": 9060.629573321114,
+      "speed": 9.418026368557495
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 2,
+      "step": 500000,
+      "inverted_fraction": 0.0,
+      "return": 9406.792966020683,
+      "speed": 9.746055128219556
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 3,
+      "step": 50000,
+      "inverted_fraction": 0.00036666666666666667,
+      "return": 1692.5637636649783,
+      "speed": 2.0286089242584433
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 3,
+      "step": 100000,
+      "inverted_fraction": 0.0,
+      "return": 4299.17056033259,
+      "speed": 4.726447886843933
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 3,
+      "step": 150000,
+      "inverted_fraction": 0.0,
+      "return": 4714.576443094376,
+      "speed": 5.132300851093841
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 3,
+      "step": 200000,
+      "inverted_fraction": 0.0,
+      "return": 4954.991096122309,
+      "speed": 5.349981401089821
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 3,
+      "step": 250000,
+      "inverted_fraction": 0.0,
+      "return": 5344.378019192538,
+      "speed": 5.713687673157922
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 3,
+      "step": 300000,
+      "inverted_fraction": 0.0,
+      "return": 5492.3023902257955,
+      "speed": 5.85722441999931
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 3,
+      "step": 350000,
+      "inverted_fraction": 0.0,
+      "return": 5504.319737664469,
+      "speed": 5.872453098697322
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 3,
+      "step": 400000,
+      "inverted_fraction": 0.0,
+      "return": 5770.026355119168,
+      "speed": 6.116334837190306
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 3,
+      "step": 450000,
+      "inverted_fraction": 0.0,
+      "return": 5851.739143378952,
+      "speed": 6.187976585744736
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 3,
+      "step": 500000,
+      "inverted_fraction": 0.0,
+      "return": 6005.466816223378,
+      "speed": 6.337459418529735
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 4,
+      "step": 50000,
+      "inverted_fraction": 0.9819333333333332,
+      "return": 1122.9747317876654,
+      "speed": 1.4390356239776427
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 4,
+      "step": 100000,
+      "inverted_fraction": 0.981133333333333,
+      "return": 1541.847782206741,
+      "speed": 1.827404504469181
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 4,
+      "step": 150000,
+      "inverted_fraction": 0.9845666666666665,
+      "return": 1695.9831815543278,
+      "speed": 1.9840738612421476
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 4,
+      "step": 200000,
+      "inverted_fraction": 0.9855333333333334,
+      "return": 1889.4761974588148,
+      "speed": 2.161835830794223
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 4,
+      "step": 250000,
+      "inverted_fraction": 0.9856333333333333,
+      "return": 2014.818652006243,
+      "speed": 2.2740915290318475
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 4,
+      "step": 300000,
+      "inverted_fraction": 0.9856333333333331,
+      "return": 2092.9127256672846,
+      "speed": 2.3478880133581677
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 4,
+      "step": 350000,
+      "inverted_fraction": 0.9861666666666667,
+      "return": 2176.307231771974,
+      "speed": 2.421624576584899
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 4,
+      "step": 400000,
+      "inverted_fraction": 0.9850333333333334,
+      "return": 2198.37859512665,
+      "speed": 2.4452123327008572
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 4,
+      "step": 450000,
+      "inverted_fraction": 0.9850999999999999,
+      "return": 2222.7572376127423,
+      "speed": 2.478261469528583
+    },
+    {
+      "group": "smooth_pitch",
+      "seed": 4,
+      "step": 500000,
+      "inverted_fraction": 0.9859666666666667,
+      "return": 2265.929242913425,
+      "speed": 2.5164830331552768
+    }
+  ],
+  "note": "observational replay plus frozen-trajectory cost accounting; not causal proof of learning mechanism"
+}

@@ -1,0 +1,379 @@
+[
+  {
+    "slide": 2,
+    "file": "02_baseline_pitch.gif",
+    "sha256": "70df74f21c461387247bc74b6884abc266686a5b6a2936212e7d73c0794c948e",
+    "source": "sources/02_baseline_pitch.source.mp4",
+    "source_sha256": "0d053619f9634054b2e267baf8ecf9913c1522e34e7a7c3339f241796d607021",
+    "episode_start_seconds": 5,
+    "source_seek_seconds": 0,
+    "duration_seconds": 6.4,
+    "crops": [
+      [
+        690,
+        340,
+        84,
+        236
+      ]
+    ],
+    "scale": [
+      690,
+      340
+    ],
+    "replay_receipt": {
+      "seed": 0,
+      "episode": 500010,
+      "start_step": 100,
+      "duration": 8,
+      "group": "course",
+      "condition": "clean",
+      "panels": [
+        {
+          "arm": "baseline",
+          "label": "Unmodified SAC",
+          "speed_mean": 10.64985983822461,
+          "speed_p10": 9.481798883454331,
+          "speed_sd": 0.7904726762209562,
+          "pitch_p90": 9.187338219006623,
+          "pitch_swing": 17.58474415954656,
+          "action_delta": 2.001310757949658,
+          "model_sha256": "7c1643ff1b0ad1a04058a5b25bd447d4d84d057719801b99f7ca1f2e7a97117d",
+          "verified_samples": 1000
+        }
+      ]
+    }
+  },
+  {
+    "slide": 3,
+    "file": "03_action_smoothing.mp4",
+    "sha256": "0dcaa18d951f2639a11d437697f3e464ee3d51cf71d8f512a4167b13beff0dbd",
+    "source": "sources/03_action_smoothing.source.mp4",
+    "source_sha256": "cfe1ffb48518693a752b35d8b77e4a43f083ab82e62cd657424163a207d34690",
+    "episode_start_seconds": 12,
+    "source_seek_seconds": 0,
+    "duration_seconds": 9,
+    "crops": [
+      [
+        476,
+        256,
+        92,
+        244
+      ],
+      [
+        476,
+        256,
+        710,
+        244
+      ]
+    ],
+    "stack": "horizontal",
+    "replay_receipt": {
+      "seed": 2,
+      "episode": 500016,
+      "start_step": 240,
+      "duration": 9,
+      "group": "course",
+      "condition": "clean",
+      "panels": [
+        {
+          "arm": "baseline",
+          "label": "Unmodified SAC",
+          "speed_mean": 7.7333867181432145,
+          "speed_p10": 6.544305708122437,
+          "speed_sd": 0.8723130325544587,
+          "pitch_p90": 11.621573560956106,
+          "pitch_swing": 23.122686530907053,
+          "action_delta": 2.6052935657652823,
+          "model_sha256": "856d471c0155a29e959c3f044e9695962e0fc6fed8eac19934bc1b3a643ed6d9",
+          "verified_samples": 1000
+        },
+        {
+          "arm": "smooth_0p3",
+          "label": "Action-change penalty",
+          "speed_mean": 7.699843004813999,
+          "speed_p10": 6.195493691255848,
+          "speed_sd": 1.0341990809890746,
+          "pitch_p90": 9.751803766844011,
+          "pitch_swing": 18.576133577046793,
+          "action_delta": 2.7302798998106117,
+          "model_sha256": "8f06f1e63e35dd52d5004d4d6271232e01360ce2dc9916f9b2eb6b4446156029",
+          "verified_samples": 1000
+        }
+      ],
+      "speed_difference": 0.03354371332921513
+    }
+  },
+  {
+    "slide": 5,
+    "file": "05_torso_posture.gif",
+    "sha256": "cde25dfa86ed1a3e85300ea32986bb85731c97f377dba486872de05ba660f89d",
+    "source": "sources/05_torso_posture.source.mp4",
+    "source_sha256": "6b9e2319c0b5f4612807678fcbb252e8b2d6682c195c5d5d1ed83fca9e7a7cde",
+    "episode_start_seconds": 31,
+    "source_seek_seconds": 0,
+    "duration_seconds": 4.8,
+    "crops": [
+      [
+        476,
+        256,
+        92,
+        244
+      ],
+      [
+        476,
+        256,
+        710,
+        244
+      ]
+    ],
+    "stack": "horizontal",
+    "replay_receipt": {
+      "seed": 12,
+      "episode": 656050,
+      "start_step": 620,
+      "duration": 8,
+      "group": "core",
+      "condition": "clean",
+      "panels": [
+        {
+          "arm": "smooth_control",
+          "label": "Action smoothness",
+          "speed_mean": 10.752937545868932,
+          "speed_p10": 9.469887879037401,
+          "speed_sd": 0.9156884980573573,
+          "pitch_p90": 11.752098185946277,
+          "pitch_swing": 17.597181147105932,
+          "action_delta": 1.8046064071292893,
+          "model_sha256": "ca7050c18f5fcaae24b18c39a9950a123f250527d732bd48b531c25a4a965d69",
+          "verified_samples": 1000
+        },
+        {
+          "arm": "upright",
+          "label": "Smooth + upright",
+          "speed_mean": 10.724428073225923,
+          "speed_p10": 9.565359479383915,
+          "speed_sd": 0.7954995092821171,
+          "pitch_p90": 7.82355909291857,
+          "pitch_swing": 13.78288524892979,
+          "action_delta": 2.0598802664646167,
+          "model_sha256": "c790a599c8ab69dba6918ef6a97b471a29a140a459c87bcf2891872abad55eff",
+          "verified_samples": 1000
+        }
+      ],
+      "speed_difference": 0.02850947264300885
+    }
+  },
+  {
+    "slide": 6,
+    "file": "06_periodic_bonus.gif",
+    "sha256": "4e553f00311ab87cc753039ccc38e275fac21d9d6ac48784fe55b846c437fdca",
+    "source": "sources/06_periodic_bonus.source.mp4",
+    "source_sha256": "d00f99b23254ccbc36af16d8fca097d9f78429e3d5332801445c1dd1c2a65681",
+    "episode_start_seconds": 5,
+    "source_seek_seconds": 5,
+    "duration_seconds": 4,
+    "crops": [
+      [
+        400,
+        196,
+        210,
+        184
+      ],
+      [
+        400,
+        196,
+        978,
+        532
+      ]
+    ],
+    "stack": "vertical",
+    "replay_receipt": {
+      "training_seed": 0,
+      "episode": 500010,
+      "noise": 0,
+      "panels": [
+        {
+          "label": "SAC baseline",
+          "model_sha256": "7c1643ff1b0ad1a04058a5b25bd447d4d84d057719801b99f7ca1f2e7a97117d",
+          "return": 9716.405903735485,
+          "forward_reward": 10109.901561544564,
+          "control_cost": 393.4956578090787,
+          "inverted_fraction": 0.0
+        },
+        {
+          "label": "Action cost 0.3",
+          "model_sha256": "1000e6723054ea291ddb6cd18edfb1809b150036b011dc1077de9841db18b2cd",
+          "return": 7011.062176994246,
+          "forward_reward": 7411.1090761341275,
+          "control_cost": 400.04689913988113,
+          "inverted_fraction": 0.0
+        },
+        {
+          "label": "Upright 0.5",
+          "model_sha256": "eacd0e146a0bc7a510f1d32dcd932e0f022d8af5dfa56b5b087da582cee32cc1",
+          "return": 6136.985184321696,
+          "forward_reward": 6540.545774782592,
+          "control_cost": 403.5605904608965,
+          "inverted_fraction": 0.0
+        },
+        {
+          "label": "Periodic coordination 0.1",
+          "model_sha256": "0f7768a1dbbc6e6f3f1a277fb8846f354c52891699f09ccea4c2f256ade0a19a",
+          "return": 10199.843586235456,
+          "forward_reward": 10582.541671856456,
+          "control_cost": 382.69808562099934,
+          "inverted_fraction": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "slide": 7,
+    "file": "07_torso_and_periodic.mp4",
+    "sha256": "3b275d1f4fdf2dfb532fcad0269622d601b55a35445ed4d55e7b206af7976260",
+    "source": "sources/07_torso_and_periodic.source.mp4",
+    "source_sha256": "560412d78219bb9693da43b3a5349b4f792055fa27c6fcb9b6627e6199315371",
+    "episode_start_seconds": 39,
+    "source_seek_seconds": 0,
+    "duration_seconds": 8,
+    "crops": [
+      [
+        476,
+        256,
+        92,
+        244
+      ],
+      [
+        476,
+        256,
+        710,
+        244
+      ]
+    ],
+    "stack": "horizontal",
+    "replay_receipt": {
+      "seed": 1,
+      "episode": 500021,
+      "start_step": 780,
+      "duration": 8,
+      "group": "course",
+      "condition": "clean",
+      "panels": [
+        {
+          "arm": "upright_0p5_smooth_0",
+          "label": "Upright penalty",
+          "speed_mean": 7.568459439390473,
+          "speed_p10": 5.807892252676311,
+          "speed_sd": 1.3013019627288853,
+          "pitch_p90": 21.90882788122381,
+          "pitch_swing": 32.15089288010297,
+          "action_delta": 2.602067122241997,
+          "model_sha256": "6982bc2aa59a7f468d7e7c319d940abbac4e4f8239d189697df1f505e5eff759",
+          "verified_samples": 1000
+        },
+        {
+          "arm": "upright_periodic",
+          "label": "Upright + leg coordination",
+          "speed_mean": 7.627825082480484,
+          "speed_p10": 5.6951622411429526,
+          "speed_sd": 1.367869494656548,
+          "pitch_p90": 9.022294767276408,
+          "pitch_swing": 18.116382626045542,
+          "action_delta": 2.7216094288936326,
+          "model_sha256": "124db3b6ba1830f35130015542987e99f5f430c6dff8a3e3727e63119844e99d",
+          "verified_samples": 1000
+        }
+      ],
+      "speed_difference": 0.05936564309001113
+    }
+  },
+  {
+    "slide": 9,
+    "file": "09_observation_noise.mp4",
+    "sha256": "5d245724b0fc69311ec97a83b68065bd36534983b7ec5fb63acc4f7cd5e67bc1",
+    "source": "sources/09_observation_noise.source.mp4",
+    "source_sha256": "f60bd592a4735072cd1b5005a1fcc677dc01870ca62361ab3d2a18f78711294a",
+    "episode_start_seconds": 24.1,
+    "source_seek_seconds": 0,
+    "duration_seconds": 14,
+    "crops": [
+      [
+        512,
+        324,
+        74,
+        225
+      ],
+      [
+        512,
+        324,
+        692,
+        225
+      ]
+    ],
+    "stack": "horizontal",
+    "replay_receipt": {
+      "episode": 656001,
+      "training_seed": 5,
+      "condition": "obs_010",
+      "start_seconds": 24.1,
+      "duration_seconds": 14.0,
+      "verified": [
+        {
+          "arm": "smooth_control",
+          "model_sha256": "a19914759f771f81973ba4e44b72cc3b3ef08be2388b79217ee6d9bb7216ded8",
+          "return": 2011.1274318007513,
+          "inverted_fraction": 0.461,
+          "max_trace_error": 0.0
+        },
+        {
+          "arm": "upright",
+          "model_sha256": "17ee0f0e9d4e4ba9439b477a114778452d81794a90471d41f82239f075442a72",
+          "return": 3800.213920748831,
+          "inverted_fraction": 0.0,
+          "max_trace_error": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "slide": 10,
+    "file": "10_clean_inversion.gif",
+    "sha256": "f0036515d1e8960fcbddc951acc0c7b06dbf99e54f4d373d305e84c77f5faa83",
+    "source": "sources/10_clean_inversion.source.mp4",
+    "source_sha256": "8541ede843c6d7a529d70e8b9584215e3d3daf70a9f0c6c209549879868bfe22",
+    "episode_start_seconds": 0,
+    "source_seek_seconds": 0,
+    "duration_seconds": 4.8,
+    "crops": [
+      [
+        470,
+        291,
+        93,
+        253
+      ]
+    ],
+    "replay_receipt": {
+      "episode": 656023,
+      "training_seed": 7,
+      "condition": "clean",
+      "start_seconds": 0.0,
+      "duration_seconds": 12.0,
+      "verified": [
+        {
+          "arm": "smooth_control",
+          "model_sha256": "cbd17e67f7d3d90bc0f30ca9eb7b639e40d98a6807394cd5ba63c634a706b3da",
+          "return": 2327.4558900201846,
+          "inverted_fraction": 0.99,
+          "max_trace_error": 0.0
+        },
+        {
+          "arm": "upright",
+          "model_sha256": "942d43a47620de57355c4e0d434685a02fd6bee4f8e874716aacf44324db9921",
+          "return": 9455.498226481903,
+          "inverted_fraction": 0.0,
+          "max_trace_error": 0.0
+        }
+      ]
+    }
+  }
+]

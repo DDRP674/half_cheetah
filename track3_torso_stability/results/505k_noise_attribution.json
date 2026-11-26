@@ -1,0 +1,649 @@
+{
+  "summary": "/mnt/data/kaigeliang/half_cheetah_torso_curve_20261120_6Vn4GH/holdout/continuation_curve_summary.json",
+  "condition": "obs_005",
+  "noise_std": 0.05,
+  "startup_frames": 100,
+  "cases": [
+    {
+      "training_seed": 1,
+      "episode_seed": 505153,
+      "group": "pitch_rate_only_505k_periodic",
+      "outcomes": {
+        "full": {
+          "return": 4530.9578121333925,
+          "episode_mean_speed_m_s": 4.867879399090219,
+          "inverted_fraction": 0.104,
+          "ended_inverted": false,
+          "sustained_events": [
+            {
+              "onset_s": 22.55,
+              "duration_s": 5.2,
+              "mean_speed_before_m_s": 7.221565935140731,
+              "mean_speed_inverted_m_s": 0.8449678953642539,
+              "recovered_upright_s": 28.1,
+              "mean_speed_recovered_m_s": 0.993049019237418
+            }
+          ]
+        },
+        "clean": {
+          "return": 9607.254981420174,
+          "episode_mean_speed_m_s": 9.94904725815279,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "startup_only": {
+          "return": 9129.582125294985,
+          "episode_mean_speed_m_s": 9.470261434625863,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "after_startup": {
+          "return": 5748.223159984389,
+          "episode_mean_speed_m_s": 6.084256176464903,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "height_only": {
+          "return": 5694.340647418999,
+          "episode_mean_speed_m_s": 6.035172020283535,
+          "inverted_fraction": 0.024,
+          "ended_inverted": false,
+          "sustained_events": [
+            {
+              "onset_s": 38.05,
+              "duration_s": 1.2,
+              "mean_speed_before_m_s": 7.199182236706179,
+              "mean_speed_inverted_m_s": 3.710926865326082,
+              "recovered_upright_s": 39.4,
+              "mean_speed_recovered_m_s": 2.7628148534475656
+            }
+          ]
+        },
+        "except_height": {
+          "return": 6883.653834469395,
+          "episode_mean_speed_m_s": 7.224185352690294,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        }
+      }
+    },
+    {
+      "training_seed": 2,
+      "episode_seed": 505103,
+      "group": "pitch_rate_only_505k_periodic",
+      "outcomes": {
+        "full": {
+          "return": 3380.472627576557,
+          "episode_mean_speed_m_s": 3.708884006355074,
+          "inverted_fraction": 0.373,
+          "ended_inverted": true,
+          "sustained_events": [
+            {
+              "onset_s": 31.4,
+              "duration_s": 18.65,
+              "mean_speed_before_m_s": 6.110202478110267,
+              "mean_speed_inverted_m_s": 0.24132328019670365,
+              "recovered_upright_s": null,
+              "mean_speed_recovered_m_s": null
+            }
+          ]
+        },
+        "clean": {
+          "return": 9836.13054151877,
+          "episode_mean_speed_m_s": 10.177980175644592,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "startup_only": {
+          "return": 9443.556167720077,
+          "episode_mean_speed_m_s": 9.78656871646475,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "after_startup": {
+          "return": 6287.316752616373,
+          "episode_mean_speed_m_s": 6.6115698076114615,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "height_only": {
+          "return": 6438.620682745141,
+          "episode_mean_speed_m_s": 6.770397014493963,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "except_height": {
+          "return": 7252.477863516682,
+          "episode_mean_speed_m_s": 7.5849837078824915,
+          "inverted_fraction": 0.019,
+          "ended_inverted": true,
+          "sustained_events": [
+            {
+              "onset_s": 49.1,
+              "duration_s": 0.95,
+              "mean_speed_before_m_s": 7.377857480854232,
+              "mean_speed_inverted_m_s": 5.061979510932911,
+              "recovered_upright_s": null,
+              "mean_speed_recovered_m_s": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "training_seed": 2,
+      "episode_seed": 505121,
+      "group": "pitch_rate_only_505k_periodic",
+      "outcomes": {
+        "full": {
+          "return": 2728.366544440597,
+          "episode_mean_speed_m_s": 3.0612452442201064,
+          "inverted_fraction": 0.485,
+          "ended_inverted": true,
+          "sustained_events": [
+            {
+              "onset_s": 25.8,
+              "duration_s": 24.25,
+              "mean_speed_before_m_s": 6.543565082054698,
+              "mean_speed_inverted_m_s": 0.028838703736054995,
+              "recovered_upright_s": null,
+              "mean_speed_recovered_m_s": null
+            }
+          ]
+        },
+        "clean": {
+          "return": 9863.368646763758,
+          "episode_mean_speed_m_s": 10.20715691186536,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "startup_only": {
+          "return": 9680.825608512994,
+          "episode_mean_speed_m_s": 10.024302473461855,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "after_startup": {
+          "return": 6075.437025884796,
+          "episode_mean_speed_m_s": 6.400043677921097,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "height_only": {
+          "return": 2662.6361826946886,
+          "episode_mean_speed_m_s": 2.9649036391479866,
+          "inverted_fraction": 0.031,
+          "ended_inverted": false,
+          "sustained_events": [
+            {
+              "onset_s": 21.85,
+              "duration_s": 1.55,
+              "mean_speed_before_m_s": 7.31218429938761,
+              "mean_speed_inverted_m_s": 3.585108173041509,
+              "recovered_upright_s": 23.85,
+              "mean_speed_recovered_m_s": 0.980907670490069
+            }
+          ]
+        },
+        "except_height": {
+          "return": 6749.284651880206,
+          "episode_mean_speed_m_s": 7.080856692467878,
+          "inverted_fraction": 0.088,
+          "ended_inverted": false,
+          "sustained_events": [
+            {
+              "onset_s": 7.45,
+              "duration_s": 4.4,
+              "mean_speed_before_m_s": 7.81634993959193,
+              "mean_speed_inverted_m_s": 1.3614116393606777,
+              "recovered_upright_s": 12.25,
+              "mean_speed_recovered_m_s": 1.9045412400289408
+            }
+          ]
+        }
+      }
+    },
+    {
+      "training_seed": 2,
+      "episode_seed": 505123,
+      "group": "pitch_rate_only_505k_periodic",
+      "outcomes": {
+        "full": {
+          "return": 365.4436317307129,
+          "episode_mean_speed_m_s": 0.7070418822576474,
+          "inverted_fraction": 0.859,
+          "ended_inverted": true,
+          "sustained_events": [
+            {
+              "onset_s": 7.1,
+              "duration_s": 42.95,
+              "mean_speed_before_m_s": 5.9578306260828136,
+              "mean_speed_inverted_m_s": 0.09728698455979122,
+              "recovered_upright_s": null,
+              "mean_speed_recovered_m_s": null
+            }
+          ]
+        },
+        "clean": {
+          "return": 9921.867812733497,
+          "episode_mean_speed_m_s": 10.268149832847856,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "startup_only": {
+          "return": 9443.686730937105,
+          "episode_mean_speed_m_s": 9.789152845294224,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "after_startup": {
+          "return": 5796.935000859189,
+          "episode_mean_speed_m_s": 6.118501137934618,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "height_only": {
+          "return": 6125.197434256838,
+          "episode_mean_speed_m_s": 6.4518464204883745,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "except_height": {
+          "return": 7800.81604696253,
+          "episode_mean_speed_m_s": 8.133273569347363,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        }
+      }
+    },
+    {
+      "training_seed": 2,
+      "episode_seed": 505112,
+      "group": "control_505k_periodic",
+      "outcomes": {
+        "full": {
+          "return": 2545.745604732751,
+          "episode_mean_speed_m_s": 2.880142927853136,
+          "inverted_fraction": 0.538,
+          "ended_inverted": true,
+          "sustained_events": [
+            {
+              "onset_s": 23.2,
+              "duration_s": 26.85,
+              "mean_speed_before_m_s": 6.5901403160887355,
+              "mean_speed_inverted_m_s": 0.15844207138492378,
+              "recovered_upright_s": null,
+              "mean_speed_recovered_m_s": null
+            }
+          ]
+        },
+        "clean": {
+          "return": 9897.109860417648,
+          "episode_mean_speed_m_s": 10.24147437581907,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "startup_only": {
+          "return": 9467.916151516822,
+          "episode_mean_speed_m_s": 9.81582189690762,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "after_startup": {
+          "return": 2388.2209192151972,
+          "episode_mean_speed_m_s": 2.7197164085629213,
+          "inverted_fraction": 0.555,
+          "ended_inverted": true,
+          "sustained_events": [
+            {
+              "onset_s": 22.3,
+              "duration_s": 27.75,
+              "mean_speed_before_m_s": 5.533835398875141,
+              "mean_speed_inverted_m_s": 0.20543038138862255,
+              "recovered_upright_s": null,
+              "mean_speed_recovered_m_s": null
+            }
+          ]
+        },
+        "height_only": {
+          "return": 5936.20969061668,
+          "episode_mean_speed_m_s": 6.263242073306096,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "except_height": {
+          "return": 7554.050626757111,
+          "episode_mean_speed_m_s": 7.890573856788234,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        }
+      }
+    },
+    {
+      "training_seed": 2,
+      "episode_seed": 505115,
+      "group": "control_505k_periodic",
+      "outcomes": {
+        "full": {
+          "return": 2915.099809804593,
+          "episode_mean_speed_m_s": 3.25254704797233,
+          "inverted_fraction": 0.442,
+          "ended_inverted": true,
+          "sustained_events": [
+            {
+              "onset_s": 27.95,
+              "duration_s": 22.1,
+              "mean_speed_before_m_s": 6.140151599584868,
+              "mean_speed_inverted_m_s": 0.20177506488166716,
+              "recovered_upright_s": null,
+              "mean_speed_recovered_m_s": null
+            }
+          ]
+        },
+        "clean": {
+          "return": 9954.245184335896,
+          "episode_mean_speed_m_s": 10.302885866221082,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "startup_only": {
+          "return": 9513.61306435522,
+          "episode_mean_speed_m_s": 9.859047968215316,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "after_startup": {
+          "return": 5940.725603850895,
+          "episode_mean_speed_m_s": 6.272478896415177,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "height_only": {
+          "return": 6425.502098490353,
+          "episode_mean_speed_m_s": 6.75956006309843,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "except_height": {
+          "return": 7580.396303536221,
+          "episode_mean_speed_m_s": 7.914581201942477,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        }
+      }
+    },
+    {
+      "training_seed": 2,
+      "episode_seed": 505127,
+      "group": "control_505k_periodic",
+      "outcomes": {
+        "full": {
+          "return": 800.0391784963366,
+          "episode_mean_speed_m_s": 1.1326220180579611,
+          "inverted_fraction": 0.799,
+          "ended_inverted": true,
+          "sustained_events": [
+            {
+              "onset_s": 10.1,
+              "duration_s": 39.95,
+              "mean_speed_before_m_s": 7.341961325436969,
+              "mean_speed_inverted_m_s": 0.15096250512597445,
+              "recovered_upright_s": null,
+              "mean_speed_recovered_m_s": null
+            }
+          ]
+        },
+        "clean": {
+          "return": 9973.449009982558,
+          "episode_mean_speed_m_s": 10.320104978313356,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "startup_only": {
+          "return": 9500.085218043881,
+          "episode_mean_speed_m_s": 9.84660995606509,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "after_startup": {
+          "return": 6129.920457352299,
+          "episode_mean_speed_m_s": 6.461576391108678,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "height_only": {
+          "return": 6127.3500745924875,
+          "episode_mean_speed_m_s": 6.453435385938248,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "except_height": {
+          "return": 7262.070627053514,
+          "episode_mean_speed_m_s": 7.593939695277505,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        }
+      }
+    },
+    {
+      "training_seed": 2,
+      "episode_seed": 505137,
+      "group": "control_505k_periodic",
+      "outcomes": {
+        "full": {
+          "return": 3892.1694685795546,
+          "episode_mean_speed_m_s": 4.217775543605649,
+          "inverted_fraction": 0.282,
+          "ended_inverted": true,
+          "sustained_events": [
+            {
+              "onset_s": 36.05,
+              "duration_s": 14.0,
+              "mean_speed_before_m_s": 6.759539385567166,
+              "mean_speed_inverted_m_s": 0.34404789080133674,
+              "recovered_upright_s": null,
+              "mean_speed_recovered_m_s": null
+            }
+          ]
+        },
+        "clean": {
+          "return": 9915.881362211718,
+          "episode_mean_speed_m_s": 10.26270556486848,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "startup_only": {
+          "return": 9448.256971365005,
+          "episode_mean_speed_m_s": 9.79171862173656,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "after_startup": {
+          "return": 6300.56014789928,
+          "episode_mean_speed_m_s": 6.629615051730612,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "height_only": {
+          "return": 6275.44881049463,
+          "episode_mean_speed_m_s": 6.602786682910414,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "except_height": {
+          "return": 7622.146053345586,
+          "episode_mean_speed_m_s": 7.957521371746151,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        }
+      }
+    },
+    {
+      "training_seed": 2,
+      "episode_seed": 505148,
+      "group": "control_505k_periodic",
+      "outcomes": {
+        "full": {
+          "return": 856.3847829315855,
+          "episode_mean_speed_m_s": 1.1943659350786404,
+          "inverted_fraction": 0.789,
+          "ended_inverted": true,
+          "sustained_events": [
+            {
+              "onset_s": 10.65,
+              "duration_s": 39.4,
+              "mean_speed_before_m_s": 7.085438645742421,
+              "mean_speed_inverted_m_s": 0.15719823497039973,
+              "recovered_upright_s": null,
+              "mean_speed_recovered_m_s": null
+            }
+          ]
+        },
+        "clean": {
+          "return": 9871.054945474352,
+          "episode_mean_speed_m_s": 10.220255994764951,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "startup_only": {
+          "return": 9495.604425523205,
+          "episode_mean_speed_m_s": 9.842335886619749,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "after_startup": {
+          "return": 5679.8336933935025,
+          "episode_mean_speed_m_s": 6.007390204914848,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "height_only": {
+          "return": 5743.04935598944,
+          "episode_mean_speed_m_s": 6.077489194212599,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "except_height": {
+          "return": 7436.177872990886,
+          "episode_mean_speed_m_s": 7.769924446878651,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        }
+      }
+    },
+    {
+      "training_seed": 2,
+      "episode_seed": 505149,
+      "group": "control_505k_periodic",
+      "outcomes": {
+        "full": {
+          "return": 623.0965660514318,
+          "episode_mean_speed_m_s": 0.9521257567775446,
+          "inverted_fraction": 0.783,
+          "ended_inverted": true,
+          "sustained_events": [
+            {
+              "onset_s": 7.95,
+              "duration_s": 1.65,
+              "mean_speed_before_m_s": 6.290355892110149,
+              "mean_speed_inverted_m_s": 1.8050436671427879,
+              "recovered_upright_s": null,
+              "mean_speed_recovered_m_s": null
+            },
+            {
+              "onset_s": 12.55,
+              "duration_s": 37.5,
+              "mean_speed_before_m_s": 0.4419150071696123,
+              "mean_speed_inverted_m_s": 0.07015949013587185,
+              "recovered_upright_s": null,
+              "mean_speed_recovered_m_s": null
+            }
+          ]
+        },
+        "clean": {
+          "return": 10036.597192378675,
+          "episode_mean_speed_m_s": 10.383113187404323,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "startup_only": {
+          "return": 9561.322848430578,
+          "episode_mean_speed_m_s": 9.909093072584572,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "after_startup": {
+          "return": 5728.756651638536,
+          "episode_mean_speed_m_s": 6.054988935115279,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "height_only": {
+          "return": 6384.466363514423,
+          "episode_mean_speed_m_s": 6.717138407605352,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        },
+        "except_height": {
+          "return": 7417.106719700964,
+          "episode_mean_speed_m_s": 7.75186031428573,
+          "inverted_fraction": 0.0,
+          "ended_inverted": false,
+          "sustained_events": []
+        }
+      }
+    }
+  ],
+  "selected_case_inversion_counts": {
+    "full": 10,
+    "clean": 0,
+    "startup_only": 0,
+    "after_startup": 1,
+    "height_only": 0,
+    "except_height": 0
+  }
+}

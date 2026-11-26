@@ -1,0 +1,125 @@
+{
+  "purpose": "fresh episode follow-up after observing 25k stress-test disparity; not a new training-seed replication",
+  "episode_range": [
+    631000,
+    631119
+  ],
+  "conditions": {
+    "obs_005": [
+      0.1,
+      0.05
+    ],
+    "obs_010": [
+      0.1,
+      0.1
+    ]
+  },
+  "models": {
+    "confirm25": {
+      "control": [
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_primary_parent_20261120_bVsUv6/training/control/seed_0/final_model.zip",
+          "sha256": "f61c06e36d3fee35a388dccb89c499e955293f5fc7d9ecfe16f87620c1a289f3"
+        },
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_primary_parent_20261120_bVsUv6/training/control/seed_1/final_model.zip",
+          "sha256": "943540ae5b8afc1af136b955bdc8f47a8dbfbb38f508238fe32b721c09c8aa62"
+        },
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_primary_parent_20261120_bVsUv6/training/control/seed_2/final_model.zip",
+          "sha256": "3c0993d5069219008e306c8d5f03fb7dd188a4565368d245badeb8a48c7ece39"
+        },
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/confirm25/training/control/seed_3/final_model.zip",
+          "sha256": "743f38436a7ad57b0d75c21b4943e6f4b8ed5f0e7625016ac485f932c388bc0b"
+        },
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/confirm25/training/control/seed_4/final_model.zip",
+          "sha256": "5c21c0c7c5c401931f1432c860ad86dad448bce85634216918064653ae53d510"
+        }
+      ],
+      "pitch_rate_only": [
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_primary_parent_20261120_bVsUv6/training/pitch_rate_only/seed_0/final_model.zip",
+          "sha256": "57fab1006633377cc178884e122e4d46311193c2ffd3259d25d4fca32bcf668b"
+        },
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_primary_parent_20261120_bVsUv6/training/pitch_rate_only/seed_1/final_model.zip",
+          "sha256": "cb92d1a951c2969b48cf674db4ec95a309c844de6d6bbec5e57ff956c5185680"
+        },
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_primary_parent_20261120_bVsUv6/training/pitch_rate_only/seed_2/final_model.zip",
+          "sha256": "41f3bf2582a1f1f0e3353f74e43735ec37f238baf0814d64219f224ec1c2e11a"
+        },
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/confirm25/training/pitch_rate_only/seed_3/final_model.zip",
+          "sha256": "19ea0d46ccffe61a1b6230bffe06c88eb3cab45a441958fba8311d69bafc8877"
+        },
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/confirm25/training/pitch_rate_only/seed_4/final_model.zip",
+          "sha256": "e0a369e8ce4f030230128a60d76c42fe8a1d34030f69db89d7ae744cd50d3fa0"
+        }
+      ]
+    },
+    "long50": {
+      "control": [
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/long50/training/control/seed_0/final_model.zip",
+          "sha256": "bb6e7e0e2833b8ddcc648ade18465e26626e5f499e26431508e35375b76eee58"
+        },
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/long50/training/control/seed_1/final_model.zip",
+          "sha256": "0d9e0b545cff2a9b3fb27a3beac77bb8afea42bf6e4c586eefcaf0acdf47813c"
+        },
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/long50/training/control/seed_2/final_model.zip",
+          "sha256": "9fe9b7bfcdb99836bc58071b5f5bf25725dfb27f5ed1450828b207cae06933aa"
+        },
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/long50/training/control/seed_3/final_model.zip",
+          "sha256": "1ff16599a7e06283926d340c65add5c9e2efa2b38c6df26877a891e177af315d"
+        },
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/long50/training/control/seed_4/final_model.zip",
+          "sha256": "39abba488581b22991dbb4a46fb2302df8b5fc4fd3ed327620c936d993b3ceb7"
+        }
+      ],
+      "pitch_rate_only": [
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/long50/training/pitch_rate_only/seed_0/final_model.zip",
+          "sha256": "ce127f7f0a996a5e7f5dcfee770ce1b5dc0614c04799673f68426ea6aec793de"
+        },
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/long50/training/pitch_rate_only/seed_1/final_model.zip",
+          "sha256": "b7745733e6cb0c5db126184475a82238eb804fbb3f71a0ced812d07bce76ec37"
+        },
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/long50/training/pitch_rate_only/seed_2/final_model.zip",
+          "sha256": "d7134faf66a3e89b24516e5f0cacee62d2bb16ceb882190ed08ff71853101b14"
+        },
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/long50/training/pitch_rate_only/seed_3/final_model.zip",
+          "sha256": "606c2af08356fcb4696e41518acd081b19a506103ccd621d08b6066e4bd8feb0"
+        },
+        {
+          "path": "/mnt/data/kaigeliang/half_cheetah_pitch_independent_20261123/long50/training/pitch_rate_only/seed_4/final_model.zip",
+          "sha256": "0005d077d4c026e63f79ea0e563e3e16b70d5dbf4e7704088f19b80ac1ca1c05"
+        }
+      ]
+    }
+  },
+  "arms": [
+    "control",
+    "pitch_rate_only"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "selection": "all five seeds and all four treatment/budget cells retained regardless of outcome",
+  "primary_observation": "at sigma .10 compare seed-level inversion counts in 25k control vs pitch; report 50k and sigma .05 separately",
+  "noise_seed_pairing": "shared across policies within each seed"
+}

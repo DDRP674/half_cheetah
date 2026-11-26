@@ -1,0 +1,358 @@
+{
+  "episode_range": [
+    631000,
+    631119
+  ],
+  "studies": {
+    "confirm25": {
+      "seeds": [
+        {
+          "seed": 0,
+          "conditions": {
+            "obs_005": {
+              "control": {
+                "return": 4933.141436063717,
+                "inversions": 0
+              },
+              "pitch_rate_only": {
+                "return": 4908.602200812836,
+                "inversions": 0
+              },
+              "paired_control_only": 0,
+              "paired_pitch_only": 0
+            },
+            "obs_010": {
+              "control": {
+                "return": 3232.430168529437,
+                "inversions": 4
+              },
+              "pitch_rate_only": {
+                "return": 3312.7410679419,
+                "inversions": 0
+              },
+              "paired_control_only": 4,
+              "paired_pitch_only": 0
+            }
+          }
+        },
+        {
+          "seed": 1,
+          "conditions": {
+            "obs_005": {
+              "control": {
+                "return": 4833.3102656396,
+                "inversions": 0
+              },
+              "pitch_rate_only": {
+                "return": 4763.032432769568,
+                "inversions": 2
+              },
+              "paired_control_only": 0,
+              "paired_pitch_only": 2
+            },
+            "obs_010": {
+              "control": {
+                "return": 3383.30407756279,
+                "inversions": 3
+              },
+              "pitch_rate_only": {
+                "return": 3379.6322309572865,
+                "inversions": 2
+              },
+              "paired_control_only": 3,
+              "paired_pitch_only": 2
+            }
+          }
+        },
+        {
+          "seed": 2,
+          "conditions": {
+            "obs_005": {
+              "control": {
+                "return": 5403.254963668769,
+                "inversions": 0
+              },
+              "pitch_rate_only": {
+                "return": 5405.866657293598,
+                "inversions": 0
+              },
+              "paired_control_only": 0,
+              "paired_pitch_only": 0
+            },
+            "obs_010": {
+              "control": {
+                "return": 3966.0923941218484,
+                "inversions": 0
+              },
+              "pitch_rate_only": {
+                "return": 3993.6601485035276,
+                "inversions": 2
+              },
+              "paired_control_only": 0,
+              "paired_pitch_only": 2
+            }
+          }
+        },
+        {
+          "seed": 3,
+          "conditions": {
+            "obs_005": {
+              "control": {
+                "return": 5712.699850807283,
+                "inversions": 7
+              },
+              "pitch_rate_only": {
+                "return": 5792.781004225497,
+                "inversions": 3
+              },
+              "paired_control_only": 6,
+              "paired_pitch_only": 2
+            },
+            "obs_010": {
+              "control": {
+                "return": 3826.0242765901626,
+                "inversions": 13
+              },
+              "pitch_rate_only": {
+                "return": 3534.0590439415637,
+                "inversions": 22
+              },
+              "paired_control_only": 12,
+              "paired_pitch_only": 21
+            }
+          }
+        },
+        {
+          "seed": 4,
+          "conditions": {
+            "obs_005": {
+              "control": {
+                "return": 5784.311427676832,
+                "inversions": 6
+              },
+              "pitch_rate_only": {
+                "return": 5587.481289968171,
+                "inversions": 9
+              },
+              "paired_control_only": 6,
+              "paired_pitch_only": 9
+            },
+            "obs_010": {
+              "control": {
+                "return": 3824.9129502805613,
+                "inversions": 4
+              },
+              "pitch_rate_only": {
+                "return": 3739.748782388654,
+                "inversions": 3
+              },
+              "paired_control_only": 4,
+              "paired_pitch_only": 3
+            }
+          }
+        }
+      ],
+      "aggregate": {
+        "obs_005": {
+          "control": {
+            "inversions": 13,
+            "return_mean": 5333.34358877124,
+            "return_seed_sd": 436.56782201824257
+          },
+          "pitch_rate_only": {
+            "inversions": 14,
+            "return_mean": 5291.552717013934,
+            "return_seed_sd": 440.9807200577095
+          }
+        },
+        "obs_010": {
+          "control": {
+            "inversions": 24,
+            "return_mean": 3646.55277341696,
+            "return_seed_sd": 318.95350370000506
+          },
+          "pitch_rate_only": {
+            "inversions": 29,
+            "return_mean": 3591.9682547465864,
+            "return_seed_sd": 278.21005886100505
+          }
+        }
+      }
+    },
+    "long50": {
+      "seeds": [
+        {
+          "seed": 0,
+          "conditions": {
+            "obs_005": {
+              "control": {
+                "return": 4914.783991634312,
+                "inversions": 0
+              },
+              "pitch_rate_only": {
+                "return": 4947.633836375112,
+                "inversions": 0
+              },
+              "paired_control_only": 0,
+              "paired_pitch_only": 0
+            },
+            "obs_010": {
+              "control": {
+                "return": 3120.1059014045777,
+                "inversions": 2
+              },
+              "pitch_rate_only": {
+                "return": 3247.973586487605,
+                "inversions": 3
+              },
+              "paired_control_only": 2,
+              "paired_pitch_only": 3
+            }
+          }
+        },
+        {
+          "seed": 1,
+          "conditions": {
+            "obs_005": {
+              "control": {
+                "return": 4610.72468706832,
+                "inversions": 10
+              },
+              "pitch_rate_only": {
+                "return": 4795.736929916708,
+                "inversions": 0
+              },
+              "paired_control_only": 10,
+              "paired_pitch_only": 0
+            },
+            "obs_010": {
+              "control": {
+                "return": 3108.426643184814,
+                "inversions": 14
+              },
+              "pitch_rate_only": {
+                "return": 3311.2169301023505,
+                "inversions": 1
+              },
+              "paired_control_only": 14,
+              "paired_pitch_only": 1
+            }
+          }
+        },
+        {
+          "seed": 2,
+          "conditions": {
+            "obs_005": {
+              "control": {
+                "return": 5476.7113016184485,
+                "inversions": 0
+              },
+              "pitch_rate_only": {
+                "return": 5434.060867660234,
+                "inversions": 1
+              },
+              "paired_control_only": 0,
+              "paired_pitch_only": 1
+            },
+            "obs_010": {
+              "control": {
+                "return": 4006.1944020166366,
+                "inversions": 0
+              },
+              "pitch_rate_only": {
+                "return": 3964.2470811287144,
+                "inversions": 0
+              },
+              "paired_control_only": 0,
+              "paired_pitch_only": 0
+            }
+          }
+        },
+        {
+          "seed": 3,
+          "conditions": {
+            "obs_005": {
+              "control": {
+                "return": 5740.248514610821,
+                "inversions": 9
+              },
+              "pitch_rate_only": {
+                "return": 5622.59680160819,
+                "inversions": 10
+              },
+              "paired_control_only": 9,
+              "paired_pitch_only": 10
+            },
+            "obs_010": {
+              "control": {
+                "return": 3662.3456820294987,
+                "inversions": 23
+              },
+              "pitch_rate_only": {
+                "return": 3537.032594854591,
+                "inversions": 24
+              },
+              "paired_control_only": 19,
+              "paired_pitch_only": 20
+            }
+          }
+        },
+        {
+          "seed": 4,
+          "conditions": {
+            "obs_005": {
+              "control": {
+                "return": 5661.063493343918,
+                "inversions": 13
+              },
+              "pitch_rate_only": {
+                "return": 5566.2192684149695,
+                "inversions": 13
+              },
+              "paired_control_only": 13,
+              "paired_pitch_only": 13
+            },
+            "obs_010": {
+              "control": {
+                "return": 3832.724574575042,
+                "inversions": 10
+              },
+              "pitch_rate_only": {
+                "return": 3482.373124101791,
+                "inversions": 15
+              },
+              "paired_control_only": 9,
+              "paired_pitch_only": 14
+            }
+          }
+        }
+      ],
+      "aggregate": {
+        "obs_005": {
+          "control": {
+            "inversions": 32,
+            "return_mean": 5280.7063976551635,
+            "return_seed_sd": 494.22745260241504
+          },
+          "pitch_rate_only": {
+            "inversions": 24,
+            "return_mean": 5273.249540795043,
+            "return_seed_sd": 376.7555352281564
+          }
+        },
+        "obs_010": {
+          "control": {
+            "inversions": 49,
+            "return_mean": 3545.959440642114,
+            "return_seed_sd": 412.4264796988693
+          },
+          "pitch_rate_only": {
+            "inversions": 43,
+            "return_mean": 3508.5686633350106,
+            "return_seed_sd": 281.0679289794924
+          }
+        }
+      }
+    }
+  }
+}
