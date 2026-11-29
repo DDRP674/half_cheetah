@@ -4,18 +4,22 @@ The 91 final checkpoints are grouped below by what was added during training. Re
 
 The batch column distinguishes runs with the same training configuration. Seed IDs can recur across batches. Training device records the hardware backend used to train the checkpoint. Evaluation and video recording can use a different backend.
 
-## Main experiment
+## Main experiment — six configurations
 
-The main comparison uses **unmodified SAC versus SAC with action smoothness λ = 0.3** on Gymnasium HalfCheetah-v5. The runs were trained from scratch on CUDA for **500,000 environment steps per seed**, with training seeds **0–2**. The smoothness sweep also includes λ = 0.03 and λ = 0.1. In these runs, the action smoothness term subtracts `λ × mean((a_t - a_(t-1))²)` during training. Evaluation uses the original HalfCheetah task reward.
+The report's direct comparison uses six configurations trained from scratch on CUDA in HalfCheetah-v5 for **500,000 environment steps per seed**. All six share training seeds **5–7**. The five reward variants were also evaluated on seeds 8–12. Values in the table are training reward coefficients. Evaluation uses the original task reward.
 
-| Training configuration | Training seeds in the experiment | Checkpoints in this repository |
-| --- | --- | --- |
-| Original SAC reward (λ = 0) | 0–2 | [CUDA baseline seed 2](./presentation_seed2/sac_default_reward/) |
-| Action smoothness λ = 0.03 | 0–2 | [Smoothness sweep λ = 0.03](./smoothness_sweep/smooth_0p03/) |
-| Action smoothness λ = 0.1 | 0–2 | [Smoothness sweep λ = 0.1](./smoothness_sweep/smooth_0p1/) |
-| Action smoothness λ = 0.3 | 0–2 | [Smoothness sweep λ = 0.3](./smoothness_sweep/smooth_0p3/) |
+| Configuration | Action smoothness λ | Upright penalty λ | Pitch-rate penalty λ |
+| --- | ---: | ---: | ---: |
+| Original SAC | 0 | 0 | 0 |
+| Action smoothness | 0.3 | 0 | 0 |
+| Action smoothness + Upright | 0.3 | 0.5 | 0 |
+| Action smoothness + Pitch rate | 0.3 | 0 | 0.1 |
+| Action smoothness + Pitch rate + Upright | 0.3 | 0.5 | 0.1 |
+| Pitch rate + Upright | 0 | 0.5 | 0.1 |
 
-The presentation uses the **CUDA baseline and λ = 0.3, both at training seed 2**. See [which checkpoints were used in the presentation](#which-checkpoints-were-used-in-the-presentation) for the exact correspondence.
+See the [six-way results](../reports/halfcheetah_cuda_stability_results.md#direct-comparison-with-original-sac) and [evaluation manifest](../results/halfcheetah_cuda_20261126/manifest.json) for the CUDA runs. The CPU [stability study](../track3_torso_stability/stability_20261123/README.md) has its own six configurations and training batches, listed by configuration below.
+
+The [smoothness sweep](./smoothness_sweep/) uses CUDA seeds 0–2 and tests λ = 0.03, 0.1, and 0.3. The presentation pairs the CUDA baseline and λ = 0.3 at seed 2. See [which checkpoints were used in the presentation](#which-checkpoints-were-used-in-the-presentation).
 
 ## SAC with the original task reward
 
