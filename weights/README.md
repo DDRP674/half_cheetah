@@ -89,6 +89,15 @@ The batch column distinguishes runs with the same training configuration. Seed I
 | Stability development | [`stability/results/smooth_0p3_upright_0p5_obs_noise_0p05/`](./stability/results/smooth_0p3_upright_0p5_obs_noise_0p05/) | 0–4 | CPU | 5 |
 | Stability validation | [`stability/validation/results/smooth_0p3_upright_0p5_obs_noise_0p05/`](./stability/validation/results/smooth_0p3_upright_0p5_obs_noise_0p05/) | 5–7 | CPU | 3 |
 
+## Which checkpoints were used in the presentation?
+
+Both presentation checkpoints use training seed 2 from the same 500,000-step CUDA batch (`half_cheetah_main_rerun_20261117` on TAI).
+
+| Presentation checkpoint | Corresponding training checkpoint |
+| --- | --- |
+| [SAC with the original task reward](./presentation_seed2/sac_default_reward/) | CUDA baseline, seed 2. The original run is `results/baseline/seed_2/main-rerun-seed-2/` on TAI. Course baseline seed 2 is a separate CPU run. |
+| [Action smoothness λ = 0.3](./presentation_seed2/smooth_0p3/) | [Smoothness sweep λ = 0.3, seed 2](./smoothness_sweep/smooth_0p3/seed_2/). Both GitHub paths have the same SHA-256. Original controls seed 2 is a separate CPU run. |
+
 ## Download the weights
 
 The directory links are relative to `weights/`. Each checkpoint file is named `final_model.zip`. After cloning, run `git lfs pull --include="weights/**"` from the repository root to fetch the model files.
