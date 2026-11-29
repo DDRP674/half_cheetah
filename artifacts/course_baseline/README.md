@@ -21,7 +21,7 @@ From the repository root, after installing the pinned dependencies in a uv-manag
 
 ```bash
 uv run python train_mujoco.py --seed 0 --device auto
-uv run python evaluate_mujoco.py --model-path artifacts/course_baseline/results/baseline/seed_0/seed-0-gpu1/models/final_model.zip --output-dir /tmp/halfcheetah-evaluation --eval-episodes 30 --eval-seed 100000 --video-episodes 0
+uv run python evaluate_mujoco.py --model-path weights/course_baseline/baseline/seed_0/seed-0-gpu1/models/final_model.zip --output-dir /tmp/halfcheetah-evaluation --eval-episodes 30 --eval-seed 100000 --video-episodes 0
 ```
 
 The training command reproduces the protocol, not necessarily the same bitwise trajectory. To regenerate the supplied summary from copied artifacts, pass all three run directories to `visualization/generate_report.py` and choose a new output directory. Rendering on headless Linux may require `MUJOCO_GL=egl`.
