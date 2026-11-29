@@ -1,0 +1,10 @@
+"""Freeze independent training and deterministic development-selection criteria."""
+import hashlib,json,sys
+from pathlib import Path
+root=Path(sys.argv[1]);source=root/'source'
+def sha(p):
+ with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+p={'role':'sealed independent training seeds; do not inspect their outcomes before development selection is locked','validation_seeds':[5,6,7],'training_arms':['smooth_control','upright','noise','upright_noise','smooth_pitch','pitch_upright'],'training_steps':500000,'environment_and_device':'same fixed 500k CPU recipe as development','selection':'Use only the completed five-seed development summary on episode IDs 650000–650059. For each candidate compare with its corresponding control. Require fewer total clean prolonged inversions, >=98% mean clean return, >=control mean original return at each noise level, and no more total prolonged inversions at either noise level. For smooth-control candidates qualifying simultaneously choose the largest minimum of the two noisy return ratios; tie-break lexicographically. Pitch-upright is the sole pitch candidate. If none qualifies no intervention is claimed or validated for that block. These are selection rules, not significance tests.','blindness':'Train all arms for seeds 5–7 now; do not examine validation metrics until the development choice is frozen. If an arm qualifies, evaluate its selected validation models and their matched controls on new episodes 653000–653059.','gate':'The already-selected post-hoc gate is evaluated separately on newly trained smooth_control and smooth_pitch seeds 5–7. Calibrate on clean episodes 652500–652507 and evaluate raw versus gate on 653100–653159; this is new-policy validation, not development-policy episode replay.','source_sha256':{n:sha(source/n) for n in ['variant_train.py','validation_train.py','test_interventions.py','factorial.py']}}
+target=root/'validation_protocol.json'
+if target.exists():raise FileExistsError(target)
+target.write_text(json.dumps(p,indent=2)+'\n')

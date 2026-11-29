@@ -1,0 +1,11 @@
+{
+  "model_sha256": "ab9971cfea00257d2b39de0b2065cbcfb39a195190fa4b6bce4195acfbe13428",
+  "seed": 10,
+  "arm": "smooth_control",
+  "episodes": [
+    653500,
+    653507
+  ],
+  "threshold": 0.039263382785175105,
+  "count": 8000
+}
