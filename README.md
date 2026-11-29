@@ -4,7 +4,7 @@
 
 正式实验的[数据与报告](reports/halfcheetah_cuda_stability_results.md)、[早期实验结果表](reports/Track_3_All_Experiment_Results.md)和[视频与复现说明](track3_videos/presentation/README.md)已归档。`tmp/` 中的短跑材料只用于开发验证，不能放进报告。
 
-模型权重 · [浏览 weights 目录](weights/) · [按实验和 seed 查看 82 个权重的清单](weights/README.md)
+模型权重 · [浏览 weights 目录](weights/) · [按实验和 seed 查看 88 个权重的清单](weights/README.md)
 
 ## 1. 安装与环境确认
 

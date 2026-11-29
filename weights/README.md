@@ -1,6 +1,6 @@
 # HalfCheetah model weights
 
-This directory contains 82 final Stable-Baselines3 SAC checkpoints. Each file is named `final_model.zip`. Paths below are relative to `weights/`.
+This directory contains 88 final Stable-Baselines3 SAC checkpoints. Each file is named `final_model.zip`. Paths below are relative to `weights/`.
 
 The checkpoints are stored with Git LFS. After cloning, run `git lfs pull --include="weights/**"` from the repository root to download the model files.
 
@@ -61,8 +61,15 @@ The checkpoints are stored with Git LFS. After cloning, run `git lfs pull --incl
 | [`replication/results/smooth_pitch/`](./replication/results/smooth_pitch/) | 8, 9, 10, 11, 12 | 5 |
 | [`replication/results/upright/`](./replication/results/upright/) | 8, 9, 10, 11, 12 | 5 |
 
+## Action smoothness sweep (6)
+
+| Path | Action smoothness λ | Training seeds | Checkpoints |
+| --- | ---: | --- | ---: |
+| [`smoothness_sweep/smooth_0p03/`](./smoothness_sweep/smooth_0p03/) | 0.03 | 0, 1, 2 | 3 |
+| [`smoothness_sweep/smooth_0p1/`](./smoothness_sweep/smooth_0p1/) | 0.1 | 0, 1, 2 | 3 |
+
 ## File layout
 
-- Coordination rewards use `seed_<n>/final_model.zip` inside each experiment directory.
+- Coordination rewards and the action smoothness sweep use `seed_<n>/final_model.zip` inside each experiment directory.
 - Presentation checkpoints use `models/final_model.zip` inside each experiment directory.
 - The other experiments use `seed_<n>/<run>/models/final_model.zip` inside each experiment directory.
