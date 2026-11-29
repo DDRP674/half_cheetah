@@ -34,12 +34,14 @@ The checkpoints are stored with Git LFS. After cloning, run `git lfs pull --incl
 
 ## Stability development (20)
 
+All four configurations use action smoothness λ = 0.3. The directory names include the added upright cost, pitch-rate cost, or training observation noise (Gaussian σ).
+
 | Path | Training seeds | Checkpoints |
 | --- | --- | ---: |
-| [`stability/results/noise/`](./stability/results/noise/) | 0, 1, 2, 3, 4 | 5 |
-| [`stability/results/pitch_upright/`](./stability/results/pitch_upright/) | 0, 1, 2, 3, 4 | 5 |
-| [`stability/results/upright/`](./stability/results/upright/) | 0, 1, 2, 3, 4 | 5 |
-| [`stability/results/upright_noise/`](./stability/results/upright_noise/) | 0, 1, 2, 3, 4 | 5 |
+| [`stability/results/smooth_0p3_obs_noise_0p05/`](./stability/results/smooth_0p3_obs_noise_0p05/) | 0, 1, 2, 3, 4 | 5 |
+| [`stability/results/smooth_0p3_pitch_rate_0p1_upright_0p5/`](./stability/results/smooth_0p3_pitch_rate_0p1_upright_0p5/) | 0, 1, 2, 3, 4 | 5 |
+| [`stability/results/smooth_0p3_upright_0p5/`](./stability/results/smooth_0p3_upright_0p5/) | 0, 1, 2, 3, 4 | 5 |
+| [`stability/results/smooth_0p3_upright_0p5_obs_noise_0p05/`](./stability/results/smooth_0p3_upright_0p5_obs_noise_0p05/) | 0, 1, 2, 3, 4 | 5 |
 
 ## Stability validation (18)
 
