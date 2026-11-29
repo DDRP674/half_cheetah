@@ -1,0 +1,13 @@
+training_seed,candidate_type,rank,episode_seed,return,episode_length,checkpoint_step,run_dir
+0,failure_candidate,1,100009,9390.1687360251,1000,500000,/mnt/data/kaigeliang/half_cheetah_observation_noise_20261115/results/baseline/seed_0/seed-0-gpu1
+0,failure_candidate,2,100028,9447.664133313769,1000,500000,/mnt/data/kaigeliang/half_cheetah_observation_noise_20261115/results/baseline/seed_0/seed-0-gpu1
+0,success_candidate,1,100025,9829.721248787511,1000,500000,/mnt/data/kaigeliang/half_cheetah_observation_noise_20261115/results/baseline/seed_0/seed-0-gpu1
+0,success_candidate,2,100021,9774.77412190406,1000,500000,/mnt/data/kaigeliang/half_cheetah_observation_noise_20261115/results/baseline/seed_0/seed-0-gpu1
+1,failure_candidate,1,100001,7069.9580260716875,1000,500000,/mnt/data/kaigeliang/half_cheetah_observation_noise_20261115/results/baseline/seed_1/seed-1
+1,failure_candidate,2,100009,7100.23272362963,1000,500000,/mnt/data/kaigeliang/half_cheetah_observation_noise_20261115/results/baseline/seed_1/seed-1
+1,success_candidate,1,100024,7350.843642783593,1000,500000,/mnt/data/kaigeliang/half_cheetah_observation_noise_20261115/results/baseline/seed_1/seed-1
+1,success_candidate,2,100003,7341.314381748946,1000,500000,/mnt/data/kaigeliang/half_cheetah_observation_noise_20261115/results/baseline/seed_1/seed-1
+2,failure_candidate,1,100003,6574.8342494594135,1000,500000,/mnt/data/kaigeliang/half_cheetah_observation_noise_20261115/results/baseline/seed_2/seed-2
+2,failure_candidate,2,100012,6612.3339741276295,1000,500000,/mnt/data/kaigeliang/half_cheetah_observation_noise_20261115/results/baseline/seed_2/seed-2
+2,success_candidate,1,100006,7006.393009312002,1000,500000,/mnt/data/kaigeliang/half_cheetah_observation_noise_20261115/results/baseline/seed_2/seed-2
+2,success_candidate,2,100002,6942.802237982656,1000,500000,/mnt/data/kaigeliang/half_cheetah_observation_noise_20261115/results/baseline/seed_2/seed-2
