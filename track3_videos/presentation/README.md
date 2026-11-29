@@ -27,7 +27,7 @@ python3 track3_videos/presentation/rebuild.py ./rebuilt-replays
 The two 500,000-step seed-2 checkpoints used for slide 3 are under [presentation_seed2](../../weights/presentation_seed2/). Use the project environment documented in the [repository README](../../README.md). On a headless Linux machine with EGL installed, set `MUJOCO_GL=egl`. For a new recording of the matched clean episode, run the following from the repository root.
 
 ```sh
-python evaluate_mujoco.py --model-path weights/presentation_seed2/baseline/models/final_model.zip --output-dir new-sac-replay --eval-seed 500016 --eval-episodes 1 --video-episodes 1 --device cpu
+python evaluate_mujoco.py --model-path weights/presentation_seed2/sac_default_reward/models/final_model.zip --output-dir new-sac-replay --eval-seed 500016 --eval-episodes 1 --video-episodes 1 --device cpu
 ```
 
 Repeat with `presentation_seed2/smooth_0p3/models/final_model.zip` under the same `weights/` directory and a new output folder. Use the same evaluation seed for a paired reset, or change `--eval-seed` to see a different rollout. The evaluator writes MP4s under `videos/default/` and `videos/robust_noise_0.2/`. The latter changes reset noise. The slide 9 recording uses observation noise during the episode.
