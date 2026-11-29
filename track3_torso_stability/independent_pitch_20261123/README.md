@@ -1,5 +1,7 @@
 # Independent pitch-rate continuation study
 
+The [historical experiment data](https://github.com/DDRP674/half_cheetah/tree/archive/cpu-experiments/track3_torso_stability/independent_pitch_20261123) are archived.
+
 The 25k pitch-rate result was developed on parent seeds 0–2. We freeze its reward weight (0.10, squared rate capped at 4 rad/s), replay retention (75k), learning rate (1e-4), interaction seeds and evaluation protocol before examining the two additional independently trained λ = 0.3 parents (seeds 3–4). Each gets a 25k same-parent control and a pitch-rate continuation. The control and treatment share the budget and start from the same weights, optimizers, replay transitions and interaction seed. Seed 0–2 continuation checkpoints are the existing original checkpoints, not retrained.
 
 All five parent policies and their 25k controls and pitch-rate branches are evaluated on fresh episode IDs 630000–630059, under clean observations, reset noise 0.2 and observation noise σ = 0.05 and 0.10. Original task return, speed, prolonged inversions and matched-speed pitch metrics are reported by training seed. The primary independent test concerns seeds 3–4; old-seed reevaluation on new episodes measures evaluation-repeatability, not new independent training replication. The original retention criterion is 98% of control mean return and speed. Matched pitch and pitch-change results are not required to improve every seed to be reported; both favorable and unfavorable outcomes will be presented.

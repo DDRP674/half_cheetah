@@ -40,7 +40,7 @@
 | control | 7,264.9 / 0/300 | 7,243.5 / 0/300 | 5,381.4 / 7/300 | 3,687.9 / 7/300 |
 | pitch_rate_only | 7,249.5 / 0/300 | 7,242.9 / 0/300 | 5,329.6 / 6/300 | 3,543.7 / 19/300 |
 
-原始汇总：[confirm25_summary.json](../track3_torso_stability/independent_pitch_20261123/confirm25_summary.json)
+原始汇总：[confirm25_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/independent_pitch_20261123/confirm25_summary.json)
 
 ### 50k 续训
 
@@ -49,7 +49,7 @@
 | control | 7,396.1 / 0/300 | 7,390.5 / 0/300 | 5,290.8 / 14/300 | 3,473.7 / 30/300 |
 | pitch_rate_only | 7,349.4 / 1/300 | 7,346.2 / 0/300 | 5,251.7 / 13/300 | 3,498.6 / 21/300 |
 
-原始汇总：[long50_summary.json](../track3_torso_stability/independent_pitch_20261123/long50_summary.json)
+原始汇总：[long50_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/independent_pitch_20261123/long50_summary.json)
 
 ### 500k 从头训练
 
@@ -58,7 +58,7 @@
 | smooth_control | 6,551.0 / 60/300 | 6,528.7 / 60/300 | 4,475.0 / 67/300 | 3,048.5 / 71/300 |
 | smooth_pitch | 6,534.0 / 60/300 | 6,525.2 / 60/300 | 4,534.8 / 60/300 | 2,874.7 / 70/300 |
 
-原始汇总：[scratch_summary.json](../track3_torso_stability/independent_pitch_20261123/scratch_summary.json)
+原始汇总：[scratch_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/independent_pitch_20261123/scratch_summary.json)
 
 匹配速度的躯干 pitch P90：25k 对照 → pitch-rate 为 14.24° → 12.40°（5/5 种子下降）；50k 为 13.62° → 12.39°（4/5 种子下降）。匹配指标仅覆盖符合速度和姿态条件的样本。
 
@@ -178,51 +178,51 @@
 
 | 序号 | 原始结果文件 |
 | --- | --- |
-| 1 | [505k_inversion_audit.json](../track3_torso_stability/results/505k_inversion_audit.json) |
-| 2 | [505k_noise_attribution.json](../track3_torso_stability/results/505k_noise_attribution.json) |
-| 3 | [505k_recovery_probe.json](../track3_torso_stability/results/505k_recovery_probe.json) |
+| 1 | [505k_inversion_audit.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/505k_inversion_audit.json) |
+| 2 | [505k_noise_attribution.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/505k_noise_attribution.json) |
+| 3 | [505k_recovery_probe.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/505k_recovery_probe.json) |
 | 4 | [ablation_525k_summary.json](../track3_torso_stability/results/ablation_525k_summary.json) |
-| 5 | [actor_noise_505k_summary.json](../track3_torso_stability/results/actor_noise_505k_summary.json) |
+| 5 | [actor_noise_505k_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/actor_noise_505k_summary.json) |
 | 6 | [confirmation_525k_summary.json](../track3_torso_stability/results/confirmation_525k_summary.json) |
 | 7 | [continuation_curve_505k_holdout.json](../track3_torso_stability/results/continuation_curve_505k_holdout.json) |
 | 8 | [continuation_curve_summary.json](../track3_torso_stability/results/continuation_curve_summary.json) |
-| 9 | [height_consistency_505k_summary.json](../track3_torso_stability/results/height_consistency_505k_summary.json) |
-| 10 | [height_gate_505k_summary.json](../track3_torso_stability/results/height_gate_505k_summary.json) |
-| 11 | [height_gate_calibration.json](../track3_torso_stability/results/height_gate_calibration.json) |
-| 12 | [height_noise_oracle_summary.json](../track3_torso_stability/results/height_noise_oracle_summary.json) |
-| 13 | [height_observer_505k_summary.json](../track3_torso_stability/results/height_observer_505k_summary.json) |
-| 14 | [noise_cycle_512k_clean_inversion_audit.json](../track3_torso_stability/results/noise_cycle_512k_clean_inversion_audit.json) |
-| 15 | [noise_cycle_512k_summary.json](../track3_torso_stability/results/noise_cycle_512k_summary.json) |
-| 16 | [noise_exposure_512k_confirmation.json](../track3_torso_stability/results/noise_exposure_512k_confirmation.json) |
-| 17 | [noise_exposure_512k_inversion_audit.json](../track3_torso_stability/results/noise_exposure_512k_inversion_audit.json) |
-| 18 | [noise_exposure_512k_summary.json](../track3_torso_stability/results/noise_exposure_512k_summary.json) |
-| 19 | [noise_routing_505k_summary.json](../track3_torso_stability/results/noise_routing_505k_summary.json) |
-| 20 | [phase_reward_combined_summary.json](../track3_torso_stability/results/phase_reward_combined_summary.json) |
+| 9 | [height_consistency_505k_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/height_consistency_505k_summary.json) |
+| 10 | [height_gate_505k_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/height_gate_505k_summary.json) |
+| 11 | [height_gate_calibration.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/height_gate_calibration.json) |
+| 12 | [height_noise_oracle_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/height_noise_oracle_summary.json) |
+| 13 | [height_observer_505k_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/height_observer_505k_summary.json) |
+| 14 | [noise_cycle_512k_clean_inversion_audit.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/noise_cycle_512k_clean_inversion_audit.json) |
+| 15 | [noise_cycle_512k_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/noise_cycle_512k_summary.json) |
+| 16 | [noise_exposure_512k_confirmation.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/noise_exposure_512k_confirmation.json) |
+| 17 | [noise_exposure_512k_inversion_audit.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/noise_exposure_512k_inversion_audit.json) |
+| 18 | [noise_exposure_512k_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/noise_exposure_512k_summary.json) |
+| 19 | [noise_routing_505k_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/noise_routing_505k_summary.json) |
+| 20 | [phase_reward_combined_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/phase_reward_combined_summary.json) |
 | 21 | [pilot_525k_summary.json](../track3_torso_stability/results/pilot_525k_summary.json) |
-| 22 | [pitch_margin_512k_summary.json](../track3_torso_stability/results/pitch_margin_512k_summary.json) |
-| 23 | [pitch_precursor_summary.json](../track3_torso_stability/results/pitch_precursor_summary.json) |
-| 24 | [primary_parent_ablation_525k_summary.json](../track3_torso_stability/results/primary_parent_ablation_525k_summary.json) |
-| 25 | [primary_parent_inversion_equivalence.json](../track3_torso_stability/results/primary_parent_inversion_equivalence.json) |
-| 26 | [recovery_10k_screen_summary.json](../track3_torso_stability/results/recovery_10k_screen_summary.json) |
-| 27 | [recovery_action_search_summary.json](../track3_torso_stability/results/recovery_action_search_summary.json) |
-| 28 | [recovery_assist_505k_summary.json](../track3_torso_stability/results/recovery_assist_505k_summary.json) |
-| 29 | [recovery_assist_deferred_505k_summary.json](../track3_torso_stability/results/recovery_assist_deferred_505k_summary.json) |
-| 30 | [recovery_assist_timing_cross_summary.json](../track3_torso_stability/results/recovery_assist_timing_cross_summary.json) |
-| 31 | [recovery_handoff_audit.json](../track3_torso_stability/results/recovery_handoff_audit.json) |
-| 32 | [recovery_imitation_screen_summary.json](../track3_torso_stability/results/recovery_imitation_screen_summary.json) |
-| 33 | [recovery_observation_search_summary.json](../track3_torso_stability/results/recovery_observation_search_summary.json) |
-| 34 | [recovery_parallel_profile.json](../track3_torso_stability/results/recovery_parallel_profile.json) |
-| 35 | [recovery_prefix_profile.json](../track3_torso_stability/results/recovery_prefix_profile.json) |
-| 36 | [recovery_replanning_native_summary.json](../track3_torso_stability/results/recovery_replanning_native_summary.json) |
-| 37 | [recovery_replanning_summary.json](../track3_torso_stability/results/recovery_replanning_summary.json) |
-| 38 | [recovery_stability_probe_summary.json](../track3_torso_stability/results/recovery_stability_probe_summary.json) |
-| 39 | [recovery_sustained_505k_holdout.json](../track3_torso_stability/results/recovery_sustained_505k_holdout.json) |
-| 40 | [recovery_sustained_505k_summary.json](../track3_torso_stability/results/recovery_sustained_505k_summary.json) |
-| 41 | [recovery_sustained_paired_effects.json](../track3_torso_stability/results/recovery_sustained_paired_effects.json) |
-| 42 | [seed0_mechanism_holdout.json](../track3_torso_stability/results/seed0_mechanism_holdout.json) |
-| 43 | [seed0_mechanism_summary.json](../track3_torso_stability/results/seed0_mechanism_summary.json) |
-| 44 | [seed0_selected_pulse_summary.json](../track3_torso_stability/results/seed0_selected_pulse_summary.json) |
-| 45 | [seed0_torque_video_receipt.json](../track3_torso_stability/results/seed0_torque_video_receipt.json) |
+| 22 | [pitch_margin_512k_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/pitch_margin_512k_summary.json) |
+| 23 | [pitch_precursor_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/pitch_precursor_summary.json) |
+| 24 | [primary_parent_ablation_525k_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/primary_parent_ablation_525k_summary.json) |
+| 25 | [primary_parent_inversion_equivalence.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/primary_parent_inversion_equivalence.json) |
+| 26 | [recovery_10k_screen_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/recovery_10k_screen_summary.json) |
+| 27 | [recovery_action_search_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/recovery_action_search_summary.json) |
+| 28 | [recovery_assist_505k_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/recovery_assist_505k_summary.json) |
+| 29 | [recovery_assist_deferred_505k_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/recovery_assist_deferred_505k_summary.json) |
+| 30 | [recovery_assist_timing_cross_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/recovery_assist_timing_cross_summary.json) |
+| 31 | [recovery_handoff_audit.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/recovery_handoff_audit.json) |
+| 32 | [recovery_imitation_screen_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/recovery_imitation_screen_summary.json) |
+| 33 | [recovery_observation_search_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/recovery_observation_search_summary.json) |
+| 34 | [recovery_parallel_profile.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/recovery_parallel_profile.json) |
+| 35 | [recovery_prefix_profile.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/recovery_prefix_profile.json) |
+| 36 | [recovery_replanning_native_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/recovery_replanning_native_summary.json) |
+| 37 | [recovery_replanning_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/recovery_replanning_summary.json) |
+| 38 | [recovery_stability_probe_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/recovery_stability_probe_summary.json) |
+| 39 | [recovery_sustained_505k_holdout.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/recovery_sustained_505k_holdout.json) |
+| 40 | [recovery_sustained_505k_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/recovery_sustained_505k_summary.json) |
+| 41 | [recovery_sustained_paired_effects.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/recovery_sustained_paired_effects.json) |
+| 42 | [seed0_mechanism_holdout.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/seed0_mechanism_holdout.json) |
+| 43 | [seed0_mechanism_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/seed0_mechanism_summary.json) |
+| 44 | [seed0_selected_pulse_summary.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/seed0_selected_pulse_summary.json) |
+| 45 | [seed0_torque_video_receipt.json](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/seed0_torque_video_receipt.json) |
 
 其他结果： [五种子 25k / 50k 与从头训练](https://github.com/DDRP674/half_cheetah/blob/db634e166b64fa7e813ab5b4157ee350408c6487/track3_torso_stability/independent_pitch_20261123/README.md)；[完整稳定性与滤波研究](https://github.com/DDRP674/half_cheetah/blob/db634e166b64fa7e813ab5b4157ee350408c6487/track3_torso_stability/stability_20261123/README.md)；[数据矩阵](../track3_evidence/data/matrix.json)。
 

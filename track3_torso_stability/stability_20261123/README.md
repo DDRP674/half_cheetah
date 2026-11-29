@@ -1,5 +1,7 @@
 # From-scratch inversion diagnosis and stability interventions
 
+The [historical experiment data](https://github.com/DDRP674/half_cheetah/tree/archive/cpu-experiments/track3_torso_stability/stability_20261123) are archived.
+
 ## Fixed design
 
 The observed failures are the previously archived 500k CPU models: λ = 0.3 control seed 1 and λ = 0.3 plus pitch-rate seed 4. Six deterministic clean episodes (three per model) are replayed against the exact archived records and model hashes. The checkpoint tables give inversion fractions and task returns every 50k steps. The replay separates pre- and post-inversion behavior, and scores a hypothetical upright cost on the frozen trajectory; this accounting is not a counterfactual retraining result.

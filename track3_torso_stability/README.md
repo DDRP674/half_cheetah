@@ -1,6 +1,8 @@
 # HalfCheetah torso-motion fine-tuning
 
-The course report uses the [four-arm diagnostic from the primary 500k λ = 0.3 checkpoints](results/primary_parent_ablation_525k_summary.json). Its data and launcher are documented in the [Track 3 reproduction guide](../track3_reference/README.md). The experiments described below start from the earlier upright + λ = 0.3 checkpoint unless the section identifies a different parent.
+The [historical experiment data](https://github.com/DDRP674/half_cheetah/tree/archive/cpu-experiments/track3_torso_stability) are archived.
+
+The course report uses the [four-arm diagnostic from the primary 500k λ = 0.3 checkpoints](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/primary_parent_ablation_525k_summary.json). Its data and launcher are documented in the [Track 3 reproduction guide](../track3_reference/README.md). The experiments described below start from the earlier upright + λ = 0.3 checkpoint unless the section identifies a different parent.
 
 Starting from each existing 500k checkpoint trained with the upright reward term (0.5) and the action-change penalty (0.3), fine-tune two branches for 25k additional environment steps. The control branch continues the parent reward. The other branch adds a direct cost on torso motion.
 
@@ -284,11 +286,11 @@ done
 
 The screen uses episodes `517000–517059` at each of three observation noise levels. The candidate must retain 98% of the fixed-noise policy's mean return and speed in every condition, lower both matched-speed clean pitch metrics in every seed versus the same-budget parent-reward control, and reduce prolonged inversion counts at σ = 0.05 without increasing them at σ = 0.10. At σ = 0.05 the count must also stay at or below the 500k parent's. If it qualifies, run evaluation and summary with `--phase holdout` on `517100–517159`.
 
-The [512k screen](results/pitch_margin_512k_summary.json) retained at least 98% of mean return and speed in all three conditions. Prolonged inversions increased from 3 to 4 at σ = 0.05 and from 1 to 2 at σ = 0.10, with 180 episodes per group in each condition. The second training seed also missed the clean pitch-amplitude criterion. The candidate did not advance to the holdout.
+The [512k screen](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/pitch_margin_512k_summary.json) retained at least 98% of mean return and speed in all three conditions. Prolonged inversions increased from 3 to 4 at σ = 0.05 and from 1 to 2 at σ = 0.10, with 180 episodes per group in each condition. The second training seed also missed the clean pitch-amplitude criterion. The candidate did not advance to the holdout.
 
 ## Diagnose the high-speed 500k SAC checkpoint
 
-The [mechanism figures](../reports/Track_3_Mechanism_Diagnostics.pdf) and [report notes](../reports/track3_action_smoothness_report.md#mechanism-follow-up-on-high-speed-sac) use one frozen training seed. The primary course comparison and the three-seed 525k diagnostic use their original protocols. The CPU runs for this follow-up are archived at `/mnt/data/kaigeliang/half_cheetah_mechanisms_20261121_9T3qiH`. Raw tape hashes, model hashes, and per-episode torque outcomes are in [the summary](results/seed0_mechanism_summary.json).
+The [mechanism figures](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/reports/Track_3_Mechanism_Diagnostics.pdf) and [report notes](../reports/track3_action_smoothness_report.md#mechanism-follow-up-on-high-speed-sac) use one frozen training seed. The primary course comparison and the three-seed 525k diagnostic use their original protocols. The CPU runs for this follow-up are archived at `/mnt/data/kaigeliang/half_cheetah_mechanisms_20261121_9T3qiH`. Raw tape hashes, model hashes, and per-episode torque outcomes are in [the summary](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/track3_torso_stability/results/seed0_mechanism_summary.json).
 
 Run the commands from a writable data directory with the frozen main baseline modules on `PYTHONPATH`. Set `REFERENCE` to the pinned 500k rerun root, `STUDY` to the new output root and `PRIOR` to the existing three-seed course continuation root containing `primary_parent_ablation.json`. Set `CODE` to the directory containing these Python scripts.
 

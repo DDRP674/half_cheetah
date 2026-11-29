@@ -2,7 +2,7 @@
 
 The course comparison is SAC versus SAC with the fixed action-change cost λ = 0.3, trained for 500k steps on seeds 0–2. The secondary four-arm ablation starts from those exact three λ = 0.3 final checkpoints and adds 25k steps per arm. The earlier upright-parent study is indexed with the exploratory material.
 
-[Word report](../reports/Track_3_HalfCheetah_Final_Report.docx) · [Per-episode data and source archive](../reports/Track_3_Reproducibility_Data.zip) · [Figures](../reports/Track_3_Experiment_Figures.pdf) · [Replay and demo commands](../track3_evidence/README.md)
+[Word report](../reports/Track_3_HalfCheetah_Final_Report.docx) · [Per-episode data and source archive](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/reports/Track_3_Reproducibility_Data.zip) · [Figures](https://github.com/DDRP674/half_cheetah/blob/archive/cpu-experiments/reports/Track_3_Experiment_Figures.pdf) · [Replay and demo commands](../track3_evidence/README.md)
 
 ## Install and check the frozen environment
 
