@@ -1,6 +1,0 @@
-{
-  "completed": true,
-  "final_model": "/mnt/data/kaigeliang/half_cheetah_observation_noise_20261115/results/baseline/seed_1/seed-1/models/final_model.zip",
-  "total_steps": 500000,
-  "wall_time_seconds": 17466.489005649462
-}

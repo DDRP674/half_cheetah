@@ -66,9 +66,3 @@ python3 weights/download_weights.py --cohort cuda_seeds_5_12
 # Verify already-unpacked local weights without downloading
 python3 weights/download_weights.py --verify-only
 ```
-
----
-
-## Direct Git LFS Subfolders (22 Legacy Course/Presentation Checkpoints)
-
-The 4 existing LFS subdirectories (`course_baseline/`, `presentation_seed2/`, `smoothness_sweep/`, `coordination_weights/`) remain directly tracked in-tree for backward compatibility with existing scripts and slides.
