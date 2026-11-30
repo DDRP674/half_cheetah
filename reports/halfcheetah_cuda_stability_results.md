@@ -4,77 +4,95 @@
 [Editable report (DOCX)](Track_3_HalfCheetah_CUDA_Stability_Report_Draft.docx) ·
 [59-second demo](../track3_videos/Track_3_HalfCheetah_CUDA_Stability_Demo.mp4)
 
-[Presentation replays and GIFs](../track3_videos/presentation/README.md) · [SAC baseline workbook](../results/halfcheetah_cuda_20261126/sac_baseline/HalfCheetah_SAC_Baseline_Metrics.xlsx) · [Baseline evaluation blocks](../results/halfcheetah_cuda_20261126/sac_baseline/evaluation_blocks.json.gz)
+## The baseline replay and the primary modification (action smoothness)
 
-The baseline workbook covers 8 checkpoints, 55 evaluation blocks and 2,610 episodes across four evaluation protocols. Some blocks overlap the main episode archive.
+Watching a fast-running cheetah inspired the torso reward. The shoulder–hip line appeared comparatively level as the legs cycled. In a clean unmodified SAC replay (seed 0, episode 500010), the simulated torso pitches from about −12° to +13° while averaging 10.65 m/s. Following the AIAA 4220 Track 3 menu, our **designated primary modification** is **action smoothness regularization** ($\lambda_a = 0.3$); the torso uprightness, pitch-rate damping, and leg-coordination terms below are **controlled ablations** motivated by the clean-inversion failure mode observed under action smoothing.
 
-## The baseline replay and the action penalty
+On paired seeds 0–2, action-change L2 fell from **2.470 to 2.403** on speed-matched upright segments, with a decrease on each seed. Over full episodes it rose from **2.362 to 2.554**. Mean clean original return fell from **7,964 to 6,780** (85.1% retention), falsifying the initial 98% clean-return retention hypothesis for standalone action smoothing. At the course reset-noise setting of 0.20, the means were 7,979 and 6,775. The comparisons match checkpoint steps and episode IDs.
 
-Watching a fast-running cheetah inspired the torso reward. The shoulder–hip line appeared comparatively level as the legs cycled. In a clean unmodified SAC replay (seed 0, episode 500010), the simulated torso pitches from about −12° to +13° while averaging 10.65 m/s. We tested whether the shoulder–hip line could stay steadier during fast running.
+## Upright posture, smoothness sweep, and leg timing (seeds 0–2)
 
-On paired seeds 0–2, action-change L2 fell from **2.470 to 2.403** on speed-matched upright segments, with a decrease on each seed. Over full episodes it rose from **2.362 to 2.554**. Mean clean original return fell from **7,964 to 6,780**. At the course reset-noise setting of 0.20, the means were 7,979 and 6,775. The comparisons match checkpoint steps and episode IDs.
+The action cost is the mean squared change across six commands, weighted by $\lambda_a \in \{0.03, 0.1, 0.3\}$ (with $\lambda_a = 0.3$ selected for lowest variance and zero high-noise inversions on seeds 0–2). The upright cost is $0.5 \times (1 - \cos(\text{torso pitch}))$. The leg coordination bonus, weighted by 0.1, rewards shared joint frequency and consistent phase across front and rear legs while gating for forward speed and joint motion. The separate torso-rate cost is $0.1 \times \min(|\text{pitch rate}|, 4)^2$. All evaluations use the original environment reward.
 
-## Upright posture and leg timing
+The 500,000-step course cohorts below use CUDA-trained seeds 0–2, with 30 deterministic episodes per seed and condition. Returns are mean ± sample standard deviation over the seed means. Inversion counts are out of 90 episodes per arm and condition.
 
-The action cost is the mean squared change across six commands, weighted by 0.3. The upright cost is 0.5 × (1 − cos(torso pitch)). The leg coordination bonus, weighted by 0.1, rewards shared joint frequency and consistent phase across front and rear legs while gating for forward speed and joint motion. The separate torso-rate cost is 0.1 × min(abs(pitch rate), 4)². All evaluations use the original environment reward.
-
-The 500,000-step course cohorts below use seeds 0–2, with 30 deterministic episodes per seed and condition. Returns are mean ± sample standard deviation over the seed means. Inversion counts are out of 90 episodes per arm and condition.
-
-| Arm | Clean return | Clean mean absolute pitch | Clean coordination | Return σ=0.10 | Inversions σ=0.10 |
+| Arm (CUDA, seeds 0–2) | Clean return | Clean mean abs. pitch | Clean coordination | Return $\sigma=0.10$ | Inversions $\sigma=0.10$ |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Unmodified SAC | 7,964 ± 1,418 | 5.81° | 0.786 | 3,706 ± 53 | 2 |
-| Action smoothing | 6,780 ± 272 | 7.91° | 0.718 | 3,765 ± 377 | 0 |
+| Action smoothing ($\lambda_a=0.03$) | 5,698 ± 3,714 | 67.65° | 0.511 | 2,980 ± 1,353 | 31 |
+| Action smoothing ($\lambda_a=0.1$) | 6,361 ± 3,653 | 67.22° | 0.527 | 2,700 ± 1,354 | 31 |
+| Action smoothing ($\lambda_a=0.3$, primary) | 6,780 ± 272 | 7.91° | 0.718 | 3,765 ± 377 | 0 |
 | Upright | 6,563 ± 533 | 7.81° | 0.688 | 3,873 ± 118 | 1 |
 | Leg coordination | 7,910 ± 1,904 | 7.30° | 0.791 | 3,704 ± 139 | 3 |
 | Upright + leg coordination | 6,340 ± 205 | 6.79° | 0.684 | 3,957 ± 229 | 0 |
 | Smooth + upright | 9,081 ± 1,094 | 5.80° | 0.749 | 3,667 ± 285 | 1 |
 | Smooth + leg coordination | 6,922 ± 168 | 6.51° | 0.735 | 3,636 ± 227 | 0 |
 
-With the upright cost fixed and smoothing at zero, adding leg coordination lowers clean mean absolute pitch from 7.81° to 6.79° and lowers mean clean return by 223. The clean coordination scores are 0.688 and 0.684. At σ=0.10, mean return rises by 84 points and improves on two of three seeds. With action smoothing fixed, adding the bonus lowers clean mean pitch from 7.91° to 6.51°.
+Because leg coordination did not consistently improve its own target score or clean return in this 3-seed CUDA screen, we prune it ($\lambda_C = 0$) from the 8-seed CUDA ablation below and focus on the torso terms that directly govern inversion and pitch stability.
 
-## Five-arm CUDA ablation and the noise test
+## Unified seven-arm CUDA ablation and noise test (seeds 5–12)
 
-The five core arms use eight matched training seeds (5–12). The leg coordination bonus has weight zero in these arms. Inversions denote episodes with more than 10% of steps beyond 90° of absolute wrapped pitch. Each count below is out of 480 episodes. Pitch P90 summarizes each episode after its first five seconds.
+All seven arms below use the same eight matched CUDA training seeds (5–12), 500,000 training steps, and 60 deterministic episodes per seed and condition (480 episodes per arm and condition). The leg coordination bonus has weight zero. Inversions denote episodes with more than 10% of steps beyond 90° of absolute wrapped pitch. Pitch P90 summarizes each episode after its first five seconds.
 
-| Arm | Clean return | Clean action Δ L2 | Clean pitch P90 | Clean inversions | Reset 0.20 return | Return σ=0.05 | Return σ=0.10 | Inversions σ=0.10 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Smooth control | 5,921 ± 2,738 | 2.16 | 61.93° | 121 | 5,923 | 4,202 | 3,051 ± 1,092 | 147 |
-| Smooth + upright | 7,616 ± 1,302 | 2.38 | 16.50° | 0 | 7,603 | 5,293 | 3,731 ± 300 | 6 |
-| Smooth + pitch rate | 7,339 ± 2,332 | 2.13 | 36.28° | 60 | 7,338 | 4,641 | 3,026 ± 740 | 61 |
-| Smooth + pitch rate + upright | 7,760 ± 1,241 | 2.34 | 9.76° | 0 | 7,734 | 4,934 | 3,469 ± 347 | 16 |
-| Pitch rate + upright | 6,774 ± 753 | 2.60 | 10.97° | 2 | 6,777 | 5,067 | 3,635 ± 318 | 16 |
+| Arm (CUDA, seeds 5–12, n=8) | Clean return | Clean action $\Delta$ L2 | Clean pitch P90 | Clean inv. | Reset 0.20 | Return $\sigma=0.05$ | Return $\sigma=0.10$ | Pitch P90 $\sigma=0.10$ | Inv. $\sigma=0.10$ |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Unmodified SAC | 5,340 ± 1,680 | 2.62 | 40.75° | 60 | 5,328 | 4,429 | 3,404 ± 994 | 54.97° | 73 |
+| Smooth control | 5,921 ± 2,738 | 2.16 | 61.93° | 121 | 5,923 | 4,202 | 3,051 ± 1,092 | 77.96° | 147 |
+| Upright only | 7,344 ± 1,474 | 2.48 | 15.59° | **0** | 7,344 | 5,186 | **3,804 ± 375** | 28.72° | 10 |
+| Smooth + upright | 7,616 ± 1,302 | 2.38 | 16.50° | **0** | 7,603 | **5,293** | 3,731 ± 300 | 27.88° | **6** |
+| Smooth + pitch rate | 7,339 ± 2,332 | 2.13 | 36.28° | 60 | 7,338 | 4,641 | 3,026 ± 740 | 48.49° | 61 |
+| Smooth + pitch rate + upright | **7,760 ± 1,241** | 2.34 | **9.76°** | **0** | **7,734** | 4,934 | 3,469 ± 347 | **25.13°** | 16 |
+| Pitch rate + upright | 6,774 ± 753 | 2.60 | 10.97° | 2 | 6,777 | 5,067 | 3,635 ± 318 | 25.26° | 16 |
 
-With action smoothing fixed, adding upright shaping changes the clean inversion count from 121 to 0. Adding it with both smoothing and pitch-rate damping fixed changes the clean count from 60 to 0. With the upright cost fixed, pitch-rate damping lowers clean pitch P90 from 16.50° to 9.76° and reduces mean pitch-change rate from 79.0 to 58.3°/s.
+Key findings across the full 56-model (7-arm × 8-seed) CUDA matrix:
 
-In a visually reviewed replay pair at 8.54 and 8.55 m/s, adding pitch-rate damping lowers the displayed-window pitch P90 from 25.3° to 4.3°. The demo matches training seed, reset and episode time across each pair. Window selection uses sustained forward running and torso motion.
+- **Unmodified SAC also exhibits learned inversions at scale**: across eight seeds, unmodified SAC records 60/480 clean inversions (73/480 at $\sigma=0.10$), mean clean return 5,340, and $\sigma=0.10$ return 3,404 ± 994.
+- **Upright shaping works independently of smoothing**: `Upright only` eliminates clean inversions completely (60 → 0), lifts clean return by +2,004 (5,340 → 7,344), cuts clean pitch P90 from 40.75° to 15.59°, and achieves the highest $\sigma=0.10$ return (**3,804 ± 375**, cutting cross-seed SD by 62% and noisy inversions from 73 → 10).
+- **Synergy with action smoothing and pitch-rate damping**: adding action smoothing to upright (`Smooth + upright`) further raises clean return to 7,616, achieves the highest $\sigma=0.05$ return (**5,293**), and achieves the fewest $\sigma=0.10$ inversions (**6/480**). Adding pitch-rate damping (`Smooth + pitch rate + upright`) achieves the highest clean return (**7,760**) and tightest torso pitch (**9.76°** clean; **25.13°** at $\sigma=0.10$; and 25.3° → 4.3° in the speed-matched replay at 8.54 vs. 8.55 m/s), at the cost of slightly more high-noise inversions (16 vs. 6).
 
-We expected a steadier torso to help maintain forward running under noisy observations. The same checkpoints receive matched Gaussian observation noise at evaluation. At σ=0.10, adding upright shaping to action smoothing increases mean speed from **3.37 to 4.07 m/s**, reduces prolonged inversions from **147/480 to 6/480**, and raises mean original return from 3,051 to 3,731. Return rises on five of eight seeds. The mean gain comprises approximately 700 extra forward-reward points and 19 extra control-cost points.
+## Track 3 return-component and secondary metrics
 
-Adding pitch-rate damping to smooth plus upright lowers clean pitch P90 from 16.50° to 9.76°. Its high-noise inversion count is 16, compared with six for smooth plus upright.
+All Track 3 required secondary metrics — forward reward, control cost, mean $x$-velocity, training AUC (trapezoidal mean over 50k–500k checkpoints), `reset_noise_scale=0.2` return, and mean CUDA training wall-clock time on NVIDIA RTX A6000 — are archived in [`track3_secondary_metrics.json`](../results/halfcheetah_cuda_20261126/track3_secondary_metrics.json).
 
-## Direct comparison with original SAC
+### Course cohort (seeds 0–2, 30 deterministic episodes/seed)
 
-Three additional CUDA runs of unmodified SAC give a common comparison on seeds 5–7 with the same 500,000 training steps and 60 episodes per seed and condition. Inversion counts below are out of 180 per arm and condition.
+| Arm | Clean return | Forward reward | Control cost | Mean $x$-vel (m/s) | Reset 0.20 return | Training AUC | Wall-clock (min) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Unmodified SAC | 7,964 ± 1,418 | 8,361 | 397 | 8.36 | 7,979 | 6,121 | 181.7 |
+| Smooth ($\lambda_a=0.03$) | 5,698 ± 3,714 | 6,060 | 362 | 6.06 | 5,681 | 4,320 | 207.4 |
+| Smooth ($\lambda_a=0.1$) | 6,361 ± 3,653 | 6,714 | 354 | 6.71 | 6,357 | 4,902 | 175.1 |
+| Action smoothing ($\lambda_a=0.3$, primary) | 6,780 ± 272 | 7,174 | 394 | 7.17 | 6,775 | 5,480 | 173.2 |
+| Upright | 6,563 ± 533 | 6,956 | 393 | 6.96 | 6,616 | 5,308 | 168.4 |
+| Smooth + upright | 9,081 ± 1,094 | 9,454 | 373 | 9.45 | 9,060 | 6,669 | 160.0 |
+| Leg coordination | 7,910 ± 1,904 | 8,312 | 401 | 8.31 | 7,867 | 6,088 | 160.1 |
+| Smooth + leg coordination | 6,922 ± 168 | 7,304 | 382 | 7.30 | 6,913 | 5,408 | 161.8 |
+| Upright + leg coordination | 6,340 ± 205 | 6,743 | 404 | 6.74 | 6,340 | — | — |
 
-| Arm | Clean return | Clean pitch P90 | Clean inversions | Return σ=0.10 | Pitch P90 σ=0.10 | Inversions σ=0.10 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Unmodified SAC | 6,332 ± 297 | 24.00° | 0 | 3,895 ± 209 | 38.15° | 4 |
-| Smooth control | 5,846 ± 3,083 | 63.95° | 60 | 2,560 ± 1,070 | 87.66° | 76 |
-| Smooth + upright | 7,950 ± 1,338 | 12.45° | 0 | 3,684 ± 227 | 23.02° | 1 |
-| Smooth + pitch rate | 7,380 ± 1,305 | 26.01° | 0 | 3,191 ± 204 | 38.37° | 1 |
-| Smooth + pitch rate + upright | 8,236 ± 1,858 | 9.85° | 0 | 3,501 ± 299 | 23.59° | 3 |
-| Pitch rate + upright | 6,841 ± 1,140 | 11.48° | 1 | 3,458 ± 362 | 26.74° | 7 |
+### Unified 7-arm CUDA ablation cohort (seeds 5–12, 60 deterministic episodes/seed)
 
-Unmodified SAC has the highest mean return at σ=0.10 in this subset. The smooth plus upright policy has a lower pitch P90 and one prolonged inversion, compared with four for SAC.
+| Arm | Seeds | Clean return | Forward reward | Control cost | Mean $x$-vel (m/s) | Reset 0.20 return | Training AUC | Wall-clock (min) |
+| --- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Unmodified SAC | 5–12 | 5,340 ± 1,680 | 5,740 | 400 | 5.74 | 5,328 | 4,313 | 406.8* |
+| Smooth control | 5–12 | 5,921 ± 2,738 | 6,272 | 352 | 6.27 | 5,923 | 4,807 | 191.9 |
+| Upright only | 5–12 | 7,344 ± 1,474 | 7,734 | 390 | 7.73 | 7,344 | 5,920 | 544.6* |
+| Smooth + upright | 5–12 | 7,616 ± 1,302 | 8,000 | 384 | 8.00 | 7,603 | 5,931 | 207.4 |
+| Smooth + pitch rate | 5–12 | 7,339 ± 2,332 | 7,692 | 353 | 7.69 | 7,338 | 5,581 | 179.1 |
+| Smooth + pitch rate + upright | 5–12 | 7,760 ± 1,241 | 8,134 | 375 | 8.13 | 7,734 | 6,066 | 207.7 |
+| Pitch rate + upright | 5–12 | 6,774 ± 753 | 7,163 | 389 | 7.16 | 6,777 | 5,497 | 172.1 |
+
+*\*Note: `original_sac` seeds 8–12 and `upright_only` seeds 5–12 were co-located 3–4 runs per GPU on shared A6000s, increasing per-run wall-clock time without changing training steps or evaluation protocol.*
 
 ## Evaluation records
 
-- [Episode metrics](../results/halfcheetah_cuda_20261126/episodes.jsonl.gz) contain 12,840 original-reward records across 256 evaluation sets. These cover the core ablation, the three original SAC controls, and seven course-protocol arms including the new upright-plus-coordination evaluations.
+- [Episode metrics](../results/halfcheetah_cuda_20261126/episodes.jsonl.gz) contain **16,680** original-reward records across **332** evaluation sets (9 course arms × 3 seeds + 7 core arms × 8 seeds, across 4 conditions).
+- [Secondary metrics](../results/halfcheetah_cuda_20261126/track3_secondary_metrics.json) record forward reward, control cost, mean $x$-velocity, training AUC, and CUDA wall-clock time across both cohorts.
 - [Manifest](../results/halfcheetah_cuda_20261126/manifest.json) records the four conditions, checkpoint and source hashes, the speed-matched action audit and demo replay receipts.
 - [Summary](../results/halfcheetah_cuda_20261126/summary.json) contains per-seed and aggregate metrics for all four conditions.
+- [CUDA weights manifest](../weights/manifest.json) indexes all **87** CUDA-trained `final_model.zip` checkpoints hosted on GitHub Release `v1.0-cuda-weights`.
 
-From the repository root, validate and regenerate the summary with Python's standard library.
+From the repository root, validate and regenerate the summary and figures:
 
 ```sh
 python3 results/halfcheetah_cuda_20261126/summarize.py | diff - results/halfcheetah_cuda_20261126/summary.json
+python3 track3_cuda/plot_figures.py
 ```

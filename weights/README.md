@@ -1,79 +1,72 @@
-# HalfCheetah SAC checkpoints
+# CUDA Model Weights (`halfcheetah_cuda_20261126`)
 
-The 22 CUDA-trained final checkpoints are grouped below by what was added during training. Reward terms are shown with their coefficients (λ). Observation noise is Gaussian, with standard deviation σ in the original observation units.
+All **87** checkpoints in this registry are **CUDA-trained 500,000-step SAC (`MlpPolicy`) policies** on `HalfCheetah-v5` (NVIDIA RTX A6000). CPU-trained models are excluded.
 
-The batch column distinguishes runs with the same training configuration. Seed IDs can recur across batches. Training device refers to model training. Evaluation and video recording can use a different backend. [CPU checkpoints and experiment data](https://github.com/DDRP674/half_cheetah/tree/archive/cpu-experiments) are available in the archive.
+Training reward formula shared across all cohorts:
 
-## Main experiment — six configurations
+$$r_{\text{train}} = r_{\text{env}} - \lambda_a \cdot \operatorname{mean}\!\left[(a_t - a_{t-1})^2\right] - \lambda_\theta \cdot (1 - \cos \theta_t) - \lambda_\omega \cdot \min(|\omega_t|, 4)^2 + \lambda_C \cdot C_t$$
 
-The report's direct comparison uses six configurations trained from scratch on CUDA in HalfCheetah-v5 for **500,000 environment steps per seed**. All six share training seeds **5–7**. The five reward variants were also evaluated on seeds 8–12. Values in the table are training reward coefficients. Evaluation uses the original task reward.
+where $\theta_t$ is torso pitch (`qpos[2]`), $\omega_t$ is torso pitch rate (`qvel[2]`), and $C_t$ is the front/rear leg coordination bonus. All evaluations use the **unmodified environment reward** $r_{\text{env}}$.
 
-| Configuration | Action smoothness λ | Upright penalty λ | Pitch-rate penalty λ |
-| --- | ---: | ---: | ---: |
-| Original SAC | 0 | 0 | 0 |
-| Action smoothness | 0.3 | 0 | 0 |
-| Action smoothness + Upright | 0.3 | 0.5 | 0 |
-| Action smoothness + Pitch rate | 0.3 | 0 | 0.1 |
-| Action smoothness + Pitch rate + Upright | 0.3 | 0.5 | 0.1 |
-| Pitch rate + Upright | 0 | 0.5 | 0.1 |
+## Complete Weight-to-Experiment Mapping (87 Checkpoints)
 
-See the [six-way results](../reports/halfcheetah_cuda_stability_results.md#direct-comparison-with-original-sac) and [evaluation manifest](../results/halfcheetah_cuda_20261126/manifest.json) for the CUDA runs. The separate [CPU stability study](https://github.com/DDRP674/half_cheetah/tree/archive/cpu-experiments/track3_torso_stability/stability_20261123) is available in the archive.
+### 1. `cuda_seeds_5_12/` — Main 7-Arm × 8-Seed CUDA Ablation (56 checkpoints)
+Evaluated on 60 deterministic episodes/seed (IDs `656000–656059`, 480 episodes/arm) across `clean`, `reset_02`, `obs_005`, `obs_010`.
 
-The [smoothness sweep](./smoothness_sweep/) uses CUDA seeds 0–2 and tests λ = 0.03, 0.1, and 0.3. The presentation pairs the CUDA baseline and λ = 0.3 at seed 2. See [which checkpoints were used in the presentation](#which-checkpoints-were-used-in-the-presentation).
+| Weight Folder (`cuda_seeds_5_12/<arm>/`) | Report Name | $\lambda_a$ (smooth) | $\lambda_\theta$ (upright) | $\lambda_\omega$ (pitch rate) | $\lambda_C$ (coord) | Seeds (#) | Role |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| `original_sac/seed_{5..12}/` | Unmodified SAC | 0 | 0 | 0 | 0 | 5–12 (8) | Unmodified SAC baseline |
+| `smooth_control/seed_{5..12}/` | Smooth control | 0.3 | 0 | 0 | 0 | 5–12 (8) | Primary modification control |
+| `upright_only/seed_{5..12}/` | Upright only | 0 | 0.5 | 0 | 0 | 5–12 (8) | Pure upright ablation |
+| `upright/seed_{5..12}/` | Smooth + upright | 0.3 | 0.5 | 0 | 0 | 5–12 (8) | Smooth + upright ablation |
+| `smooth_pitch/seed_{5..12}/` | Smooth + pitch rate | 0.3 | 0 | 0.1 | 0 | 5–12 (8) | Smooth + pitch-rate ablation |
+| `pitch_upright/seed_{5..12}/` | Smooth + pitch rate + upright | 0.3 | 0.5 | 0.1 | 0 | 5–12 (8) | Full torso-shaping ablation |
+| `pitch_upright_no_smooth/seed_{5..12}/` | Pitch rate + upright | 0 | 0.5 | 0.1 | 0 | 5–12 (8) | No-smoothing torso ablation |
 
-## SAC with the original task reward
+### 2. `course_seeds_0_2/` — Course Protocol, Smoothness Sweep & Dev Screen (27 checkpoints)
+Evaluated on 30 deterministic episodes/seed (IDs `500000–500029`, 90 episodes/arm) across `clean`, `reset_02`, `obs_005`, `obs_010`.
 
-| Batch | Directory | Training seeds | Training device | Files |
-| --- | --- | --- | --- | ---: |
-| Course baseline | [`course_baseline/sac_default_reward/`](./course_baseline/sac_default_reward/) | 0–1 | CUDA | 2 |
-| Presentation | [`presentation_seed2/sac_default_reward/`](./presentation_seed2/sac_default_reward/) | 2 | CUDA | 1 |
+| Weight Folder (`course_seeds_0_2/<arm>/`) | Report Name | $\lambda_a$ (smooth) | $\lambda_\theta$ (upright) | $\lambda_\omega$ (pitch rate) | $\lambda_C$ (coord) | Seeds (#) | Role |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| `baseline/seed_{0..2}/` | Unmodified SAC | 0 | 0 | 0 | 0 | 0–2 (3) | Course baseline reproduction |
+| `smooth_0p03/seed_{0..2}/` | Smooth ($\lambda_a=0.03$) | 0.03 | 0 | 0 | 0 | 0–2 (3) | Smoothness coefficient sweep |
+| `smooth_0p1/seed_{0..2}/` | Smooth ($\lambda_a=0.1$) | 0.1 | 0 | 0 | 0 | 0–2 (3) | Smoothness coefficient sweep |
+| `smooth_0p3/seed_{0..2}/` | Action smoothing (primary) | 0.3 | 0 | 0 | 0 | 0–2 (3) | Selected primary modification |
+| `upright_0p5_smooth_0/seed_{0..2}/` | Upright | 0 | 0.5 | 0 | 0 | 0–2 (3) | Dev upright screen |
+| `upright_0p5_smooth_0p3/seed_{0..2}/` | Smooth + upright | 0.3 | 0.5 | 0 | 0 | 0–2 (3) | Dev smooth + upright screen |
+| `coord_0p1_smooth_0/seed_{0..2}/` | Leg coordination | 0 | 0 | 0 | 0.1 | 0–2 (3) | Dev coord screen (pruned) |
+| `coord_0p1_smooth_0p3/seed_{0..2}/` | Smooth + leg coordination | 0.3 | 0 | 0 | 0.1 | 0–2 (3) | Dev coord screen (pruned) |
+| `upright_periodic/seed_{0..2}/` | Upright + leg coordination | 0 | 0.5 | 0 | 0.1 | 0–2 (3) | Dev coord screen (pruned) |
 
-## Action smoothness λ = 0.03
+### 3. `extension_seeds_3_4/` — 5-Seed Course Extension Checkpoints (4 checkpoints)
+Additional CUDA seeds 3–4 extending `baseline` and `smooth_0p3` to 5 course seeds (`0–4`).
 
-| Batch | Directory | Training seeds | Training device | Files |
-| --- | --- | --- | --- | ---: |
-| Smoothness sweep | [`smoothness_sweep/smooth_0p03/`](./smoothness_sweep/smooth_0p03/) | 0–2 | CUDA | 3 |
+| Weight Folder (`extension_seeds_3_4/<arm>/`) | Report Name | $\lambda_a$ (smooth) | $\lambda_\theta$ (upright) | $\lambda_\omega$ (pitch rate) | $\lambda_C$ (coord) | Seeds (#) | Role |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| `baseline/seed_{3,4}/` | Unmodified SAC (ext.) | 0 | 0 | 0 | 0 | 3–4 (2) | 5-seed baseline extension |
+| `smooth_0p3/seed_{3,4}/` | Action smoothing (ext.) | 0.3 | 0 | 0 | 0 | 3–4 (2) | 5-seed primary-mod extension |
 
-## Action smoothness λ = 0.1
+---
 
-| Batch | Directory | Training seeds | Training device | Files |
-| --- | --- | --- | --- | ---: |
-| Smoothness sweep | [`smoothness_sweep/smooth_0p1/`](./smoothness_sweep/smooth_0p1/) | 0–2 | CUDA | 3 |
+## Hosting, Download & SHA-256 Verification
 
-## Action smoothness λ = 0.3
+To keep Git history lightweight, the `final_model.zip` binaries (~3.1 MB each, ~255 MB compressed total) are hosted on GitHub Release [`v1.0-cuda-weights`](https://github.com/DDRP674/half_cheetah/releases/tag/v1.0-cuda-weights) and indexed by SHA-256 in [`manifest.json`](manifest.json).
 
-| Batch | Directory | Training seeds | Training device | Files |
-| --- | --- | --- | --- | ---: |
-| Presentation | [`presentation_seed2/smooth_0p3/`](./presentation_seed2/smooth_0p3/) | 2 | CUDA | 1 |
-| Smoothness sweep | [`smoothness_sweep/smooth_0p3/`](./smoothness_sweep/smooth_0p3/) | 0–2 | CUDA | 3 |
+Requires GitHub CLI (`gh`):
 
-## Coordination reward λ = 0.1
+```sh
+# Download all 3 cohort bundles, unpack into weights/halfcheetah_cuda_20261126/, and verify all 87 SHA-256 hashes
+python3 weights/download_weights.py
 
-| Batch | Directory | Training seeds | Training device | Files |
-| --- | --- | --- | --- | ---: |
-| Coordination experiment | [`coordination_weights/coordination_0p1/`](./coordination_weights/coordination_0p1/) | 0–2 | CUDA | 3 |
+# Download a single cohort
+python3 weights/download_weights.py --cohort cuda_seeds_5_12
 
-## Action smoothness λ = 0.3 + Coordination reward λ = 0.1
+# Verify already-unpacked local weights without downloading
+python3 weights/download_weights.py --verify-only
+```
 
-| Batch | Directory | Training seeds | Training device | Files |
-| --- | --- | --- | --- | ---: |
-| Coordination experiment | [`coordination_weights/smooth_0p3_coordination_0p1/`](./coordination_weights/smooth_0p3_coordination_0p1/) | 0–2 | CUDA | 3 |
+---
 
-## Upright penalty λ = 0.5 + Coordination reward λ = 0.1
+## Direct Git LFS Subfolders (22 Legacy Course/Presentation Checkpoints)
 
-| Batch | Directory | Training seeds | Training device | Files |
-| --- | --- | --- | --- | ---: |
-| Coordination experiment | [`coordination_weights/upright_0p5_coordination_0p1/`](./coordination_weights/upright_0p5_coordination_0p1/) | 0–2 | CUDA | 3 |
-
-## Which checkpoints were used in the presentation?
-
-Both presentation checkpoints use training seed 2 from the same 500,000-step CUDA batch (`half_cheetah_main_rerun_20261117` on TAI).
-
-| Presentation checkpoint | Corresponding training checkpoint |
-| --- | --- |
-| [SAC with the original task reward](./presentation_seed2/sac_default_reward/) | CUDA baseline, seed 2. The original run is `results/baseline/seed_2/main-rerun-seed-2/` on TAI. [Course baseline seed 2](https://github.com/DDRP674/half_cheetah/tree/archive/cpu-experiments/weights/course_baseline/sac_default_reward/seed_2) is a separate CPU run. |
-| [Action smoothness λ = 0.3](./presentation_seed2/smooth_0p3/) | [Smoothness sweep λ = 0.3, seed 2](./smoothness_sweep/smooth_0p3/seed_2/). Both GitHub paths have the same SHA-256. [Original controls seed 2](https://github.com/DDRP674/half_cheetah/tree/archive/cpu-experiments/weights/original_controls/results/smooth_0p3/seed_2) is a separate CPU run. |
-
-## Download the weights
-
-The directory links are relative to `weights/`. Each checkpoint file is named `final_model.zip`. After cloning, run `git lfs pull --include="weights/**"` from the repository root to fetch the model files.
+The 4 existing LFS subdirectories (`course_baseline/`, `presentation_seed2/`, `smoothness_sweep/`, `coordination_weights/`) remain directly tracked in-tree for backward compatibility with existing scripts and slides.

@@ -4,7 +4,22 @@
 
 正式实验的[数据与报告](reports/halfcheetah_cuda_stability_results.md)、[早期实验结果表](reports/Track_3_All_Experiment_Results.md)和[视频与复现说明](track3_videos/presentation/README.md)已归档。`tmp/` 中的短跑材料只用于开发验证，不能放进报告。
 
-模型权重 · [浏览 weights 目录](weights/) · [按实验和 seed 查看 22 个 CUDA 权重的清单](weights/README.md) · [CPU 实验归档](https://github.com/DDRP674/half_cheetah/tree/archive/cpu-experiments)
+模型权重 · [浏览 weights 目录](weights/) · [按实验、系数和 seed 查看全部 87 个 CUDA 权重对照表与下载脚本](weights/README.md) · [CPU 实验归档](https://github.com/DDRP674/half_cheetah/tree/archive/cpu-experiments)
+
+
+## 0. CUDA 实验总表（7-arm × 8-seed，56 模型，480 ep/条件）
+
+完整双 cohort 总表与次要指标（Forward / Control Cost、Mean $x$-vel、Training AUC、Wall-clock）见 [`reports/halfcheetah_cuda_stability_results.md`](reports/halfcheetah_cuda_stability_results.md)；全部 **87 个纯 CUDA 权重**见 [`weights/README.md`](weights/README.md) 与 Release [`v1.0-cuda-weights`](https://github.com/DDRP674/half_cheetah/releases/tag/v1.0-cuda-weights)。
+
+| Arm (`cuda_seeds_5_12/<arm>`) | $(\lambda_a, \lambda_\theta, \lambda_\omega)$ | Clean Return | Clean Pitch P90 | Clean Inv. | Reset 0.20 | Obs $\sigma=0.05$ | Obs $\sigma=0.10$ | $\sigma=0.10$ Inv. |
+| :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Unmodified SAC (`original_sac`) | $(0, 0, 0)$ | 5,340 ± 1,680 | 40.75° | 60 | 5,328 | 4,429 | 3,404 ± 994 | 73 |
+| Smooth control (`smooth_control`) | $(0.3, 0, 0)$ | 5,921 ± 2,738 | 61.93° | 121 | 5,923 | 4,202 | 3,051 ± 1,092 | 147 |
+| Upright only (`upright_only`) | $(0, 0.5, 0)$ | 7,344 ± 1,474 | 15.59° | **0** | 7,344 | 5,186 | **3,804 ± 375** | 10 |
+| Smooth + upright (`upright`) | $(0.3, 0.5, 0)$ | 7,616 ± 1,302 | 16.50° | **0** | 7,603 | **5,293** | 3,731 ± 300 | **6** |
+| Smooth + pitch rate (`smooth_pitch`) | $(0.3, 0, 0.1)$ | 7,339 ± 2,332 | 36.28° | 60 | 7,338 | 4,641 | 3,026 ± 740 | 61 |
+| Smooth + rate + upright (`pitch_upright`) | $(0.3, 0.5, 0.1)$ | **7,760 ± 1,241** | **9.76°** | **0** | **7,734** | 4,934 | 3,469 ± 347 | 16 |
+| Pitch rate + upright (`pitch_upright_no_smooth`) | $(0, 0.5, 0.1)$ | 6,774 ± 753 | 10.97° | 2 | 6,777 | 5,067 | 3,635 ± 318 | 16 |
 
 ## 1. 安装与环境确认
 

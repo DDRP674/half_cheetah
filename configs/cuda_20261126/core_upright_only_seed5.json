@@ -1,0 +1,45 @@
+{
+  "action_smoothness_lambda": 0.0,
+  "algo": "sac",
+  "coordination_lambda": 0.0,
+  "deterministic_eval": true,
+  "device": "cuda",
+  "env_id": "HalfCheetah-v5",
+  "eval_episodes": 30,
+  "eval_freq": 50000,
+  "eval_seed": 100000,
+  "experiment": "upright_only",
+  "max_episode_steps": null,
+  "metric_freq": 1000,
+  "observation_noise_std": 0.0,
+  "observation_normalization": false,
+  "output_root": "/mnt/data/kaigeliang/half_cheetah_cuda_replay_20261123/upright_only_20261129/results",
+  "policy": "MlpPolicy",
+  "reset_noise_scale": 0.1,
+  "robust_reset_noise_scale": 0.2,
+  "run_name": "upright-only-seed-5",
+  "sac": {
+    "batch_size": 256,
+    "buffer_size": 1000000,
+    "ent_coef": "auto",
+    "gamma": 0.99,
+    "gradient_steps": 1,
+    "learning_rate": 0.0003,
+    "learning_starts": 100,
+    "policy_kwargs": {
+      "net_arch": [
+        256,
+        256
+      ]
+    },
+    "tau": 0.005,
+    "train_freq": 1
+  },
+  "save_replay_buffer": false,
+  "seed": 5,
+  "torso_upright_lambda": 0.5,
+  "total_steps": 500000,
+  "video_camera": "track",
+  "video_episodes": 0,
+  "video_fps": 20
+}

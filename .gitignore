@@ -1,3 +1,7 @@
 .pytest_cache
 __pycache__/
 results/
+
+# Downloaded GitHub Release CUDA weight bundles
+weights/halfcheetah_cuda_20261126/
+weights/*.tar.gz
