@@ -21,6 +21,33 @@
 | Smooth + rate + upright (`pitch_upright`) | $(0.3, 0.5, 0.1)$ | **7,760 ± 1,241** | **9.76°** | **0** | **7,734** | 4,934 | 3,469 ± 347 | 16 |
 | Pitch rate + upright (`pitch_upright_no_smooth`) | $(0, 0.5, 0.1)$ | 6,774 ± 753 | 10.97° | 2 | 6,777 | 5,067 | 3,635 ± 318 | 16 |
 
+
+### 噪声鲁棒性完整指标（7-arm × 8-seed，480 ep/arm）
+
+#### 中等观测噪声（$\sigma = 0.05$）
+
+| Arm (CUDA, n=8) | Return | Speed | Fwd / Ctrl | Action $\Delta$ L2 | Pitch P90 | Pitch Rate | Upright-Fwd % | Inversions |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Unmodified SAC (`original_sac`) | 4,429 ± 1,319 | 4.82 m/s | 4,816 / 387 | 2.56 | 46.94° | 70.7°/s | 84.0% | 65 / 480 |
+| Smooth control (`smooth_control`) | 4,202 ± 1,560 | 4.54 m/s | 4,538 / 336 | 2.13 | 70.18° | 67.9°/s | 67.9% | 135 / 480 |
+| Upright only (`upright_only`) | 5,186 ± 435 | 5.56 m/s | 5,556 / 370 | 2.43 | 26.00° | 77.3°/s | 96.3% | 12 / 480 |
+| Smooth + upright (`upright`) | **5,293 ± 286** | **5.65 m/s** | 5,652 / 359 | 2.32 | 25.90° | 73.7°/s | 96.4% | 15 / 480 |
+| Smooth + pitch rate (`smooth_pitch`) | 4,641 ± 1,183 | 4.97 m/s | 4,973 / 332 | **2.11** | 43.45° | **55.7°/s** | 73.6% | 64 / 480 |
+| Smooth + rate + upright (`pitch_upright`) | 4,934 ± 418 | 5.28 m/s | 5,284 / 350 | 2.25 | 25.60° | 59.4°/s | 94.8% | 33 / 480 |
+| Pitch rate + upright (`pitch_upright_no_smooth`) | 5,067 ± 315 | 5.44 m/s | 5,436 / 369 | 2.52 | **17.78°** | 59.1°/s | **98.0%** | **9 / 480** |
+
+#### 高观测噪声（$\sigma = 0.10$）
+
+| Arm (CUDA, n=8) | Return | Speed | Fwd / Ctrl | Action $\Delta$ L2 | Pitch P90 | Pitch Rate | Upright-Fwd % | Inversions |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Unmodified SAC (`original_sac`) | 3,404 ± 994 | 3.77 m/s | 3,772 / 368 | 2.49 | 54.97° | 72.9°/s | 80.2% | 73 / 480 |
+| Smooth control (`smooth_control`) | 3,051 ± 1,092 | 3.37 m/s | 3,373 / 321 | 2.11 | 77.96° | 68.3°/s | 65.1% | 147 / 480 |
+| Upright only (`upright_only`) | **3,804 ± 375** | **4.16 m/s** | 4,157 / 354 | 2.40 | 28.72° | 78.7°/s | 95.3% | 10 / 480 |
+| Smooth + upright (`upright`) | 3,731 ± 300 | 4.07 m/s | 4,072 / 341 | 2.28 | 27.88° | 73.3°/s | 95.2% | **6 / 480** |
+| Smooth + pitch rate (`smooth_pitch`) | 3,026 ± 740 | 3.34 m/s | 3,341 / 315 | **2.10** | 48.49° | **58.9°/s** | 72.9% | 61 / 480 |
+| Smooth + rate + upright (`pitch_upright`) | 3,469 ± 347 | 3.80 m/s | 3,803 / 335 | 2.22 | **25.13°** | 62.2°/s | 94.8% | 16 / 480 |
+| Pitch rate + upright (`pitch_upright_no_smooth`) | 3,635 ± 318 | 3.99 m/s | 3,985 / 351 | 2.43 | 25.26° | 62.3°/s | **95.9%** | 16 / 480 |
+
 ## 1. 安装与环境确认
 
 从项目根目录运行：
