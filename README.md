@@ -9,9 +9,9 @@
 
 ## 0. CUDA 实验总表（7-arm × 8-seed，56 模型，480 ep/条件）
 
-完整双 cohort 总表与次要指标（Forward / Control Cost、Mean $x$-vel、Training AUC、Wall-clock）见 [`reports/halfcheetah_cuda_stability_results.md`](reports/halfcheetah_cuda_stability_results.md)；全部 **87 个纯 CUDA 权重**见 [`weights/README.md`](weights/README.md) 与 Release [`v1.0-cuda-weights`](https://github.com/DDRP674/half_cheetah/releases/tag/v1.0-cuda-weights)。
+完整双 cohort 总表与次要指标（Forward / Control Cost、Mean x-vel、Training AUC、Wall-clock）见 [`reports/halfcheetah_cuda_stability_results.md`](reports/halfcheetah_cuda_stability_results.md)；全部 **87 个纯 CUDA 权重**见 [`weights/README.md`](weights/README.md) 与 Release [`v1.0-cuda-weights`](https://github.com/DDRP674/half_cheetah/releases/tag/v1.0-cuda-weights)。
 
-| Arm (`cuda_seeds_5_12/<arm>`) | $(\lambda_a, \lambda_\theta, \lambda_\omega)$ | Clean Return | Clean Pitch P90 | Clean Inv. | Reset 0.20 | Obs $\sigma=0.05$ | Obs $\sigma=0.10$ | $\sigma=0.10$ Inv. |
+| Arm (`cuda_seeds_5_12/<arm>`) | (λ_a, λ_θ, λ_ω) | Clean Return | Clean Pitch P90 | Clean Inv. | Reset 0.20 | Obs σ = 0.05 | Obs σ = 0.10 | σ = 0.10 Inv. |
 | :--- | :---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Unmodified SAC (`original_sac`) | $(0, 0, 0)$ | 5,340 ± 1,680 | 40.75° | 60 | 5,328 | 4,429 | 3,404 ± 994 | 73 |
 | Smooth control (`smooth_control`) | $(0.3, 0, 0)$ | 5,921 ± 2,738 | 61.93° | 121 | 5,923 | 4,202 | 3,051 ± 1,092 | 147 |
@@ -24,9 +24,9 @@
 
 ### 噪声鲁棒性完整指标（7-arm × 8-seed，480 ep/arm）
 
-#### 中等观测噪声（$\sigma = 0.05$）
+#### 中等观测噪声（σ = 0.05）
 
-| Arm (CUDA, n=8) | Return | Speed | Fwd / Ctrl | Action $\Delta$ L2 | Pitch P90 | Pitch Rate | Upright-Fwd % | Inversions |
+| Arm (CUDA, n=8) | Return | Speed | Fwd / Ctrl | Action Δ L2 | Pitch P90 | Pitch Rate | Upright-Fwd % | Inversions |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Unmodified SAC (`original_sac`) | 4,429 ± 1,319 | 4.82 m/s | 4,816 / 387 | 2.56 | 46.94° | 70.7°/s | 84.0% | 65 / 480 |
 | Smooth control (`smooth_control`) | 4,202 ± 1,560 | 4.54 m/s | 4,538 / 336 | 2.13 | 70.18° | 67.9°/s | 67.9% | 135 / 480 |
@@ -36,9 +36,9 @@
 | Smooth + rate + upright (`pitch_upright`) | 4,934 ± 418 | 5.28 m/s | 5,284 / 350 | 2.25 | 25.60° | 59.4°/s | 94.8% | 33 / 480 |
 | Pitch rate + upright (`pitch_upright_no_smooth`) | 5,067 ± 315 | 5.44 m/s | 5,436 / 369 | 2.52 | **17.78°** | 59.1°/s | **98.0%** | **9 / 480** |
 
-#### 高观测噪声（$\sigma = 0.10$）
+#### 高观测噪声（σ = 0.10）
 
-| Arm (CUDA, n=8) | Return | Speed | Fwd / Ctrl | Action $\Delta$ L2 | Pitch P90 | Pitch Rate | Upright-Fwd % | Inversions |
+| Arm (CUDA, n=8) | Return | Speed | Fwd / Ctrl | Action Δ L2 | Pitch P90 | Pitch Rate | Upright-Fwd % | Inversions |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Unmodified SAC (`original_sac`) | 3,404 ± 994 | 3.77 m/s | 3,772 / 368 | 2.49 | 54.97° | 72.9°/s | 80.2% | 73 / 480 |
 | Smooth control (`smooth_control`) | 3,051 ± 1,092 | 3.37 m/s | 3,373 / 321 | 2.11 | 77.96° | 68.3°/s | 65.1% | 147 / 480 |
