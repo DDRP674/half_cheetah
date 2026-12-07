@@ -13,7 +13,7 @@
   "metric_freq": 1000,
   "observation_noise_std": 0.0,
   "observation_normalization": false,
-  "output_root": "/mnt/data/kaigeliang/half_cheetah_cuda_replay_20261123/upright_only_20261129/results",
+  "output_root": "results",
   "policy": "MlpPolicy",
   "reset_noise_scale": 0.1,
   "robust_reset_noise_scale": 0.2,

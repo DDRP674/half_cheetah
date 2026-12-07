@@ -1,5 +1,8 @@
-.pytest_cache
+.venv/
 __pycache__/
+*.py[cod]
+.DS_Store
+tmp/
 
 # Downloaded GitHub Release CUDA weight bundles
 weights/halfcheetah_cuda_20261126/

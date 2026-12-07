@@ -1,8 +1,8 @@
 # CUDA Model Weights (`halfcheetah_cuda_20261126`)
 
-All **87** checkpoints in this registry are **CUDA-trained 500,000-step SAC (`MlpPolicy`) policies** on `HalfCheetah-v5` (NVIDIA RTX A6000). CPU-trained models are excluded.
+All **87** checkpoints in this registry are **CUDA-trained 500,000-step SAC (`MlpPolicy`) policies** on `HalfCheetah-v5` (NVIDIA RTX A6000).
 
-Training reward formula shared across all cohorts:
+Each policy uses the following training reward with the coefficients listed below.
 
 $$
 r_{\text{train}} = r_{\text{env}} - \lambda_a \cdot \text{mean}\left[(a_t - a_{t-1})^2\right] - \lambda_\theta (1 - \cos \theta_t) - \lambda_\omega \min(|\omega_t|, 4)^2 + \lambda_C C_t
@@ -25,7 +25,7 @@ Evaluated on 60 deterministic episodes/seed (IDs `656000–656059`, 480 episodes
 | `pitch_upright/seed_{5..12}/` | Smooth + pitch rate + upright | 0.3 | 0.5 | 0.1 | 0 | 5–12 (8) | Full torso-shaping ablation |
 | `pitch_upright_no_smooth/seed_{5..12}/` | Pitch rate + upright | 0 | 0.5 | 0.1 | 0 | 5–12 (8) | No-smoothing torso ablation |
 
-### 2. `course_seeds_0_2/` — Course Protocol, Smoothness Sweep & Dev Screen (27 checkpoints)
+### 2. `course_seeds_0_2/` — Course Protocol, Smoothness Sweep & Exploratory Ablations (27 checkpoints)
 Evaluated on 30 deterministic episodes/seed (IDs `500000–500029`, 90 episodes/arm) across `clean`, `reset_02`, `obs_005`, `obs_010`.
 
 | Weight Folder (`course_seeds_0_2/<arm>/`) | Report Name | λ_a (smooth) | λ_θ (upright) | λ_ω (pitch rate) | λ_C (coord) | Seeds (#) | Role |
@@ -34,11 +34,11 @@ Evaluated on 30 deterministic episodes/seed (IDs `500000–500029`, 90 episodes/
 | `smooth_0p03/seed_{0..2}/` | Smooth (λ_a = 0.03) | 0.03 | 0 | 0 | 0 | 0–2 (3) | Smoothness coefficient sweep |
 | `smooth_0p1/seed_{0..2}/` | Smooth (λ_a = 0.1) | 0.1 | 0 | 0 | 0 | 0–2 (3) | Smoothness coefficient sweep |
 | `smooth_0p3/seed_{0..2}/` | Action smoothing (primary) | 0.3 | 0 | 0 | 0 | 0–2 (3) | Selected primary modification |
-| `upright_0p5_smooth_0/seed_{0..2}/` | Upright | 0 | 0.5 | 0 | 0 | 0–2 (3) | Dev upright screen |
-| `upright_0p5_smooth_0p3/seed_{0..2}/` | Smooth + upright | 0.3 | 0.5 | 0 | 0 | 0–2 (3) | Dev smooth + upright screen |
-| `coord_0p1_smooth_0/seed_{0..2}/` | Leg coordination | 0 | 0 | 0 | 0.1 | 0–2 (3) | Dev coord screen (pruned) |
-| `coord_0p1_smooth_0p3/seed_{0..2}/` | Smooth + leg coordination | 0.3 | 0 | 0 | 0.1 | 0–2 (3) | Dev coord screen (pruned) |
-| `upright_periodic/seed_{0..2}/` | Upright + leg coordination | 0 | 0.5 | 0 | 0.1 | 0–2 (3) | Dev coord screen (pruned) |
+| `upright_0p5_smooth_0/seed_{0..2}/` | Upright | 0 | 0.5 | 0 | 0 | 0–2 (3) | Course upright ablation |
+| `upright_0p5_smooth_0p3/seed_{0..2}/` | Smooth + upright | 0.3 | 0.5 | 0 | 0 | 0–2 (3) | Course smooth + upright ablation |
+| `coord_0p1_smooth_0/seed_{0..2}/` | Leg coordination | 0 | 0 | 0 | 0.1 | 0–2 (3) | Course leg-coordination ablation |
+| `coord_0p1_smooth_0p3/seed_{0..2}/` | Smooth + leg coordination | 0.3 | 0 | 0 | 0.1 | 0–2 (3) | Course smooth + leg-coordination ablation |
+| `upright_periodic/seed_{0..2}/` | Upright + leg coordination | 0 | 0.5 | 0 | 0.1 | 0–2 (3) | Course upright + leg-coordination ablation |
 
 ### 3. `extension_seeds_3_4/` — 5-Seed Course Extension Checkpoints (4 checkpoints)
 Additional CUDA seeds 3–4 extending `baseline` and `smooth_0p3` to 5 course seeds (`0–4`).
@@ -50,19 +50,20 @@ Additional CUDA seeds 3–4 extending `baseline` and `smooth_0p3` to 5 course se
 
 ---
 
-## Hosting, Download & SHA-256 Verification
+## Download and verify policies
 
-To keep Git history lightweight, the `final_model.zip` binaries (~3.1 MB each, ~255 MB compressed total) are hosted on GitHub Release [`v1.0-cuda-weights`](https://github.com/DDRP674/half_cheetah/releases/tag/v1.0-cuda-weights) and indexed by SHA-256 in [`manifest.json`](manifest.json).
+The three archives contain 87 final policy files. The registry records the size and SHA-256 digest of each archive and policy. [GitHub release](https://github.com/DDRP674/half_cheetah/releases/tag/v1.0-cuda-weights) · [Weight registry](manifest.json)
 
-Requires GitHub CLI (`gh`):
+Run the following from the parent `code_and_results/` directory with the GitHub CLI (`gh`) installed.
 
-```sh
-# Download all 3 cohort bundles, unpack into weights/halfcheetah_cuda_20261126/, and verify all 87 SHA-256 hashes
+```bash
 python3 weights/download_weights.py
-
-# Download a single cohort
-python3 weights/download_weights.py --cohort cuda_seeds_5_12
-
-# Verify already-unpacked local weights without downloading
 python3 weights/download_weights.py --verify-only
+```
+
+For the eight-seed ablation alone, select the same cohort for both commands.
+
+```bash
+python3 weights/download_weights.py --cohort cuda_seeds_5_12
+python3 weights/download_weights.py --cohort cuda_seeds_5_12 --verify-only
 ```

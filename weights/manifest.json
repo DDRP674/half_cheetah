@@ -3,7 +3,6 @@
   "repo": "DDRP674/half_cheetah",
   "training_device": "cuda",
   "training_steps": 500000,
-  "pending_tai_runs": [],
   "bundles": {
     "course_seeds_0_2": {
       "filename": "course_seeds_0_2.tar.gz",

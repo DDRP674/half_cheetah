@@ -1,263 +1,149 @@
-# Steady Before Smooth
+# HalfCheetah experiments
 
-**Torso-Aware Reward Shaping for HalfCheetah Locomotion**  
+Run the commands below in this directory using Bash on Linux. To check the published results directly from the archived episodes, go to [Verify the results](#verify-the-results). That calculation only needs Python 3 and `diff`.
 
-This project provides SAC training and policy evaluation for `HalfCheetah-v5`, with optional action-smoothness, torso-upright, and leg-coordination reward shaping. It includes multi-seed experiment runners, checkpoint downloads, video recording, and tools for generating training summaries. Policies are evaluated using the original environment reward.
+| Files | Purpose |
+| --- | --- |
+| [train_mujoco.py](train_mujoco.py), [baseline_core.py](baseline_core.py), [callbacks.py](callbacks.py) | Train SAC policies, apply reward terms, record metrics and save checkpoints. |
+| [evaluate_mujoco.py](evaluate_mujoco.py) | Evaluate a saved policy using the original HalfCheetah reward and optionally record a replay. |
+| [requirements.txt](requirements.txt), [configs](configs/) | Python dependencies, baseline settings and recorded CUDA configurations. |
+| [weights](weights/README.md) | Match a policy to its experiment, download weights and verify checksums. |
+| [Archived results](results/halfcheetah_cuda_20261126/) | Episode records, experiment conditions, seed summaries, secondary metrics and the summary calculation. |
+| [generate_report.py](visualization/generate_report.py) | Generate tables and learning curves from completed training runs. |
+| [Narrated demonstration](track3_videos/Track_3_HalfCheetah_Steady_Before_Smooth_Demo.mp4) | Watch the submitted HalfCheetah policy comparison. |
 
-## Repository layout
+## Set up Python on Linux
 
-```text
-train_mujoco.py                   SAC training, checkpoints, evaluation, and videos
-baseline_core.py                  Environment construction, reward shaping, rollout metrics
-callbacks.py                      Periodic evaluation and training metric logging
-evaluate_mujoco.py                Frozen-checkpoint evaluation and video recording
-evaluate_observation_noise.py     Historical noise helper (see reproduction limitations)
-run_baseline.cmd / .ps1           Windows multi-seed pipeline
-run_smoothness_grid.cmd / .ps1    Action-smoothing coefficient sweep
-run_upright_ablation.cmd / .ps1   Upright and smoothing ablation
-run_coordination_ablation.*      Additional coordination experiments
-visualization/generate_report.py Cross-seed tables and training plots
-track3_cuda/                     Historical cluster dispatcher and summary plotting code
-configs/                         Reference settings and recorded CUDA configurations
-results/halfcheetah_cuda_20261126/ Raw records, provenance, summaries, and timing/AUC data
-weights/                         Release downloader, checkpoint registry, and SHA-256 hashes
-tests/                           Implementation and pipeline tests
-track3_videos/                    Final narrated demonstration and earlier archived replay
-```
-
-Run all commands from the directory containing this README and `train_mujoco.py`; do not prepend an additional `baseline/` directory. PowerShell examples use backticks for line continuation. In Bash, replace them with backslashes or put the command on one line.
-
-## 1. Install and check the environment
-
-The recorded environment uses Python **3.11.13**, Gymnasium **1.4.0**, MuJoCo **4.0.0**, Stable-Baselines3 **2.9.2**, and PyTorch **2.8.0**. Training supports CUDA and CPU execution; the evaluation examples below run policies on CPU.
-
-### Windows / Conda
-
-Open a Conda-enabled PowerShell terminal in the project root:
-
-```powershell
-conda create -n embodiedai python=3.11.13 -y
-conda activate embodiedai
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cu126
-```
-
-Skip environment creation if `embodiedai` already exists. `requirements.txt` pins Windows CUDA 12.6 PyTorch builds; the extra index resolves their `+cu126` versions.
-
-Check installed versions, CUDA access, and environment dimensions:
-
-```powershell
-python -c "import gymnasium, mujoco, stable_baselines3, torch; print('Gymnasium', gymnasium.__version__, 'MuJoCo', mujoco.__version__, 'SB3', stable_baselines3.__version__, 'Torch', torch.__version__); print('CUDA available:', torch.cuda.is_available())"
-python -c "import gymnasium as gym; e=gym.make('HalfCheetah-v5'); o,_=e.reset(seed=0); print('Observation:', o.shape, 'Action:', e.action_space); e.close()"
-```
-
-Expected dimensions are **17 observations** and **6 actions** bounded by `[-1, 1]`. Use `--device cpu` or `-Device cpu` for local CPU runs.
-
-### Linux / CUDA archive environment
-
-`requirements-cuda.txt` records the broader Linux CUDA environment, including platform-specific NVIDIA packages. Install it in a separate Python 3.11 environment:
+The CUDA experiments used Python 3.11.13, Gymnasium 1.4.0, MuJoCo 4.0.0, Stable-Baselines3 2.9.2 and PyTorch 2.8.0. Select Python 3.11.13 for `python3.11` below. An equivalent Python environment created with Conda or uv can also run these commands. EGL supports headless rendering on Linux. Use `--device cpu` to run training or evaluation on a CPU.
 
 ```bash
-conda create -n embodiedai python=3.11.13 -y
-conda activate embodiedai
-python -m pip install -r requirements-cuda.txt
+python3.11 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install --upgrade pip
+python3 -m pip install -r requirements.txt
 export MUJOCO_GL=egl
 ```
 
-The `MUJOCO_GL` setting supports headless rendering. Use `--video-episodes 0` to skip automatic videos. The `.cmd` / `.ps1` batch runners target Windows; use the Python entry points on Linux.
-
-## 2. Check the pipeline
-
-Preview the Windows commands without training:
-
-```powershell
-.\run_baseline.cmd -DryRun
-```
-
-Run a short pipeline check:
-
-```powershell
-.\run_baseline.cmd -SmokeTest -Seeds 0 -Device cpu
-```
-
-The equivalent direct Python check works on either operating system:
+Check the versions, GPU availability and environment dimensions. HalfCheetah-v5 has 17 observations and 6 actions.
 
 ```bash
-python train_mujoco.py --total-steps 20 --eval-freq 10 --eval-episodes 1 --metric-freq 2 --max-episode-steps 5 --video-episodes 0 --learning-starts 1 --batch-size 2 --buffer-size 100 --no-save-replay-buffer --device cpu --output-root tmp/baseline-smoke
+python3 - <<'PY'
+import sys
+import gymnasium as gym
+import mujoco, stable_baselines3, torch
+print(sys.version, gym.__version__, mujoco.__version__, stable_baselines3.__version__, torch.__version__)
+print('CUDA available', torch.cuda.is_available())
+env = gym.make('HalfCheetah-v5')
+print('Observation and action shapes', env.observation_space.shape, env.action_space.shape)
+env.close()
+PY
 ```
 
-This checks training, checkpoints, and evaluation using 20 steps. Its outputs are development checks and must not be included in research results.
+## Check training and evaluation
 
-## 3. Train the baseline and course experiments
+This 20-step CPU run exercises training, checkpointing and evaluation. It writes to a separate directory from the course runs.
 
-### Full Windows baseline pipeline
-
-```powershell
-.\run_baseline.cmd -Device cuda -BatchId baseline-reproduction
+```bash
+python3 train_mujoco.py --total-steps 20 --eval-freq 10 --eval-episodes 1 \
+  --metric-freq 2 --max-episode-steps 5 --video-episodes 0 --learning-starts 1 \
+  --batch-size 2 --buffer-size 100 --no-save-replay-buffer --device cpu --output-root tmp/baseline-smoke
 ```
 
-The runner uses `conda run -n embodiedai` and sequentially trains seeds `0,1,2` for **500,000 steps each**. Every 50,000 steps it saves a checkpoint and evaluates 30 deterministic episodes. It then evaluates the final policy at reset-noise scales 0.10 and 0.20, records videos, saves the final model and replay buffer, and generates a cross-seed report. A failed seed stops the pipeline.
+## Train the course policies
 
-Optional environment, seed, and output settings:
+Train one baseline seed with the course budget. The final two options reduce disk use by omitting the replay buffer and training videos.
 
-```powershell
-.\run_baseline.cmd -CondaEnvironment embodiedai -Seeds 0,1,2 `
-  -Device cuda -OutputRoot results -BatchId baseline-custom
+```bash
+python3 train_mujoco.py --seed 0 --total-steps 500000 --device cuda \
+  --experiment baseline --run-name reproduction-seed-0 --output-root results \
+  --no-save-replay-buffer --video-episodes 0
 ```
 
-Default outputs:
+To train all three baseline seeds in a fresh results directory, use this loop. Each seed writes its own model and evaluation records.
 
-```text
-results/baseline/seed_<seed>/<batch-id>-seed-<seed>/
-results/baseline/batches/<batch-id>/batch_manifest.json
-results/baseline/batches/<batch-id>/report/
+```bash
+for seed in 0 1 2; do
+  python3 train_mujoco.py --seed "$seed" --total-steps 500000 --device cuda \
+    --experiment baseline --run-name "reproduction-seed-$seed" --output-root results \
+    --no-save-replay-buffer --video-episodes 0 || break
+done
 ```
 
-### Direct Python training
+The following reward comparisons use seed 0. Repeat with seeds 1 and 2 for the three-seed comparison.
 
-Run one baseline seed explicitly, then repeat with seeds 1 and 2 and corresponding run names:
-
-```powershell
-python train_mujoco.py --env-id HalfCheetah-v5 --algo sac `
-  --total-steps 500000 --seed 0 --device cuda `
-  --eval-freq 50000 --eval-episodes 30 --eval-seed 100000 `
-  --reset-noise-scale 0.1 --robust-reset-noise-scale 0.2 `
-  --experiment baseline --run-name reproduction-seed-0 --output-root results
+```bash
+for weight in 0.03 0.1 0.3; do
+  python3 train_mujoco.py --seed 0 --device cuda --experiment "smooth-$weight" \
+    --action-smoothness-lambda "$weight" --no-save-replay-buffer --video-episodes 0 || break
+done
+python3 train_mujoco.py --seed 0 --device cuda --experiment upright-only \
+  --torso-upright-lambda 0.5 --no-save-replay-buffer --video-episodes 0
+python3 train_mujoco.py --seed 0 --device cuda --experiment smooth-upright \
+  --action-smoothness-lambda 0.3 --torso-upright-lambda 0.5 --no-save-replay-buffer --video-episodes 0
+python3 train_mujoco.py --seed 0 --device cuda --experiment coordination \
+  --coordination-lambda 0.1 --no-save-replay-buffer --video-episodes 0
 ```
 
-Existing run names receive a unique suffix. Final replay-buffer saving is enabled by default. The recorded CUDA configurations disabled replay-buffer saving and automatic videos; add `--no-save-replay-buffer --video-episodes 0` to match those storage settings.
-
-### Action smoothing and upright shaping
-
-```powershell
-# Nine runs: smoothing weights 0.03, 0.1, 0.3, each on seeds 0,1,2.
-.\run_smoothness_grid.cmd -Device cuda -BatchId smoothness-reproduction
-
-# Six runs: upright weight 0.5, smoothing weights 0 and 0.3, seeds 0,1,2.
-.\run_upright_ablation.cmd -Device cuda -BatchId upright-reproduction
-```
-
-Both runners accept `-DryRun` and `-SmokeTest`. A single S+U run can also be launched directly:
-
-```powershell
-python train_mujoco.py --seed 0 --device cuda --total-steps 500000 `
-  --action-smoothness-lambda 0.3 --torso-upright-lambda 0.5 `
-  --experiment smooth_upright --run-name reproduction-seed-0
-```
-
-Run additional coordination experiments with `run_coordination_ablation.cmd`. Use `--coordination-lambda` when launching a single training run directly.
-
-### Shared training settings
-
-| Parameter | Value |
-| :--- | :--- |
-| Algorithm / policy | SAC / `MlpPolicy`, hidden layers `[256, 256]` |
-| Environment steps per seed | 500,000 |
+| Shared training setting | Value |
+| --- | --- |
+| Algorithm and policy | SAC, `MlpPolicy`, hidden layers `[256, 256]` |
+| Steps per seed | 500,000 |
 | Learning rate | 0.0003 |
 | Batch size / replay capacity | 256 / 1,000,000 |
 | Learning starts | 100 steps |
 | Discount / target update coefficient | 0.99 / 0.005 |
 | Training frequency / gradient steps | 1 / 1 |
 | Entropy coefficient | Automatic |
-| Training reset noise / observation noise | 0.10 / none |
-| Observation normalization | Disabled |
-| Checkpoint interval | 50,000 steps |
-| Periodic evaluation | 30 deterministic episodes, IDs 100000-100029 |
+| Training reset-noise scale | 0.10 |
+| Periodic evaluation | Every 50,000 steps, 30 deterministic episodes with IDs 100000–100029 |
 
-## 4. Download and evaluate the archived policies
+## Evaluate a released policy
 
-The [weight registry](weights/README.md) maps **87 CUDA-trained 500k-step policies** to their experiments and seeds. The [release](https://github.com/DDRP674/half_cheetah/releases/tag/v1.0-cuda-weights) has three bundles: course seeds 0-2 (27 policies), main ablation seeds 5-12 (56 policies), and extension seeds 3-4 (4 policies).
+Install the GitHub CLI (`gh`). Download and check all 87 policies from the release, or select one cohort with `--cohort cuda_seeds_5_12`. The same cohort option applies to `--verify-only` when only one bundle has been downloaded.
 
-Install the GitHub CLI (`gh`) and make sure it is on `PATH`, then run:
-
-```powershell
-# Download and verify all bundles.
-python weights/download_weights.py
-
-# Alternatively, download only the main eight-seed ablation.
-python weights/download_weights.py --cohort cuda_seeds_5_12
-
-# Verify all previously downloaded checkpoints.
-python weights/download_weights.py --verify-only
+```bash
+python3 weights/download_weights.py
+python3 weights/download_weights.py --verify-only
 ```
 
-If only one cohort is downloaded, also pass `--cohort cuda_seeds_5_12` to `--verify-only`. The downloader, registry, and existing checkpoint-loading code are retained unchanged.
+Use a fresh output directory for each evaluation. Both examples evaluate reset-noise scales 0.10 (clean) and 0.20. The course protocol uses 30 episodes per training seed starting at ID 500000. The eight-seed ablation uses 60 starting at ID 656000.
 
-### Clean and reset-noise evaluation
-
-After downloading the course bundle, evaluate a baseline policy using the fixed course episode IDs:
-
-```powershell
-python evaluate_mujoco.py `
-  --model-path weights/halfcheetah_cuda_20261126/course_seeds_0_2/baseline/seed_0/final_model.zip `
-  --output-dir results/reevaluation/course-baseline-seed-0 `
-  --eval-episodes 30 --eval-seed 500000 --checkpoint-step 500000 `
-  --reset-noise-scale 0.1 --robust-reset-noise-scale 0.2 `
-  --device cpu --video-episodes 1
+```bash
+weights=weights/halfcheetah_cuda_20261126
+python3 evaluate_mujoco.py --model-path "$weights/course_seeds_0_2/baseline/seed_0/final_model.zip" \
+  --output-dir results/eval/course-baseline-0 --eval-seed 500000 --eval-episodes 30 \
+  --checkpoint-step 500000 --reset-noise-scale 0.1 --robust-reset-noise-scale 0.2 --video-episodes 0 --device cpu
+python3 evaluate_mujoco.py --model-path "$weights/cuda_seeds_5_12/upright/seed_11/final_model.zip" \
+  --output-dir results/eval/upright-11 --eval-seed 656000 --eval-episodes 60 \
+  --checkpoint-step 500000 --reset-noise-scale 0.1 --robust-reset-noise-scale 0.2 --video-episodes 0 --device cpu
 ```
 
-This evaluates both reset scales, writes per-episode/per-step CSVs and summaries, and records one video per condition. For the main ablation, select a policy under `cuda_seeds_5_12/<arm>/seed_<seed>/final_model.zip`, use **60 episodes** and **`--eval-seed 656000`**, and repeat for seeds 5-12. Use a separate empty output directory for each checkpoint. Match episode IDs and budgets across all variants in a cohort.
+Record a selected evaluation episode at both reset scales, or watch the [submitted demonstration](track3_videos/Track_3_HalfCheetah_Steady_Before_Smooth_Demo.mp4).
 
-Automatic final evaluation during training uses the periodic episode list starting at 100000. Re-run final evaluation with IDs **500000-500029** (course) or **656000-656059** (ablation) to match the archived final-evaluation protocol.
-
-### Record a selected rollout
-
-This example records a selected episode from a policy trained with smoothing and upright shaping:
-
-```powershell
-python evaluate_mujoco.py `
-  --model-path weights/halfcheetah_cuda_20261126/cuda_seeds_5_12/upright/seed_11/final_model.zip `
-  --output-dir results/replay/upright-seed-11-episode-656039 `
-  --eval-seed 656039 --eval-episodes 1 --video-episodes 1 --device cpu
+```bash
+python3 evaluate_mujoco.py --model-path weights/halfcheetah_cuda_20261126/cuda_seeds_5_12/upright/seed_11/final_model.zip \
+  --output-dir results/replay/upright-11-656039 --eval-seed 656039 --eval-episodes 1 --video-episodes 1 --device cpu
 ```
 
-Use arm `pitch_upright` with a separate output directory to inspect a downloaded policy trained with smoothing, pitch-rate damping, and upright shaping. The default `track` camera follows the torso; a 1,000-step episode at 20 FPS produces about 50 seconds of video.
+The training entry point implements the baseline, action smoothing, upright shaping and leg coordination. The evaluator implements clean and increased reset-noise conditions. For pitch-rate damping and observation-noise comparisons, use the [archived episodes](results/halfcheetah_cuda_20261126/episodes.jsonl.gz) to reproduce the reported metrics. Released policies, including those trained with pitch-rate damping, are listed in the [weight registry](weights/manifest.json).
 
-Watch the final narrated demonstration, [Steady Before Smooth (59 seconds)](track3_videos/Track_3_HalfCheetah_Steady_Before_Smooth_Demo.mp4). The [earlier archived replay](track3_videos/Track_3_HalfCheetah_CUDA_Stability_Demo.mp4) is also available. If the videos appear as Git LFS pointers in your checkout, run `git lfs pull` from a Git clone to retrieve them.
+## Verify the results
 
-### Reproduction limitations in this snapshot
+Recompute the seed summaries from all 16,680 evaluation episodes. An empty diff means the computed JSON matches the submitted summary.
 
-Baseline, smoothing, upright, coordination, and clean/reset checkpoint-evaluation entry points are present. Two historical experiment components require the original cluster source or further implementation:
-
-- `train_mujoco.py` exposes no pitch-rate penalty option, and `baseline_core.py` does not implement that term. R-containing policies can be downloaded and evaluated, but cannot be retrained with this training entry point as supplied. Archived configurations are records, not a supported `--config` input; the pitch-rate configuration also lacks a separate pitch-rate coefficient field.
-- `evaluate_observation_noise.py` passes `observation_noise_std` to `make_env`, whose current signature does not accept it. This helper cannot regenerate the noise evaluations as supplied. The historical `track3_cuda/supplement_cuda_dispatch.py` also requires Linux `fcntl`, missing cluster modules `dispatch` and `evaluate`, and the original server directory layout. Its code is retained.
-
-Existing downloaded policies can be loaded without reconstructing their training reward. Use `evaluate_mujoco.py` for the supported clean and reset-noise evaluations.
-
-## 5. Inspect outputs and generate summaries
-
-A completed training run contains:
-
-```text
-config.json                      Resolved training parameters
-manifest.json                    Software, hardware, command, and source provenance
-completion.json                  Written after successful completion
-train_monitor.csv                Training episode returns and lengths
-training_metrics.csv             Actor, critic, and entropy-related metrics
-checkpoints/                     Periodic SAC checkpoints
-models/final_model.zip           Final policy
-models/final_replay_buffer.pkl   Replay buffer, unless disabled
-tensorboard/                     SB3 logs and progress.csv
-evaluations/episodes.csv         Episode returns, components, and behavior metrics
-evaluations/steps.csv            Step-level evidence
-evaluations/checkpoints.csv      Evaluation summaries
-videos/                          Final clean and reset-noise videos
+```bash
+set -o pipefail
+python3 results/halfcheetah_cuda_20261126/summarize.py | diff - results/halfcheetah_cuda_20261126/summary.json
 ```
 
-Aggregate completed training runs, replacing the paths with actual run directories:
+To plot learning curves and build cross-seed tables from the three baseline runs above, pass each completed run directory. Repeated run names receive a numeric suffix. In that case, use the directory printed by the trainer for the run you want to plot.
 
-```powershell
-python visualization/generate_report.py `
-  --run-dir results/baseline/seed_0/baseline-reproduction-seed-0 `
-  --run-dir results/baseline/seed_1/baseline-reproduction-seed-1 `
-  --run-dir results/baseline/seed_2/baseline-reproduction-seed-2 `
+```bash
+python3 visualization/generate_report.py \
+  --run-dir results/baseline/seed_0/reproduction-seed-0 \
+  --run-dir results/baseline/seed_1/reproduction-seed-1 \
+  --run-dir results/baseline/seed_2/reproduction-seed-2 \
   --output-dir results/baseline_report
 ```
 
-Outputs include per-seed and cross-seed CSV tables, a LaTeX summary, high/low-return trajectory candidates, learning curves, loss plots, reward-component plots, and a report manifest. The summary includes sample SD, SEM, and a 95% Student-t confidence interval across seeds. Use completed training runs for training AUC and timing; standalone re-evaluation outputs contain evaluation timings and no training curve.
-
-View training logs with:
-
-```powershell
-tensorboard --logdir results
-```
+To inspect training logs interactively, run `tensorboard --logdir results`.
