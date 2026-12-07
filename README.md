@@ -22,7 +22,7 @@ configs/                         Reference settings and recorded CUDA configurat
 results/halfcheetah_cuda_20261126/ Raw records, provenance, summaries, and timing/AUC data
 weights/                         Release downloader, checkpoint registry, and SHA-256 hashes
 tests/                           Implementation and pipeline tests
-track3_videos/                    Demonstration video
+track3_videos/                    Final narrated demonstration and earlier archived replay
 ```
 
 Run all commands from the directory containing this README and `train_mujoco.py`; do not prepend an additional `baseline/` directory. PowerShell examples use backticks for line continuation. In Bash, replace them with backslashes or put the command on one line.
@@ -211,7 +211,9 @@ python evaluate_mujoco.py `
   --eval-seed 656039 --eval-episodes 1 --video-episodes 1 --device cpu
 ```
 
-Use arm `pitch_upright` with a separate output directory to inspect a downloaded policy trained with smoothing, pitch-rate damping, and upright shaping. The default `track` camera follows the torso; a 1,000-step episode at 20 FPS produces about 50 seconds of video. The narrated demonstration is [Track_3_HalfCheetah_CUDA_Stability_Demo.mp4](track3_videos/Track_3_HalfCheetah_CUDA_Stability_Demo.mp4). If it is a Git LFS pointer in your checkout, run `git lfs pull` from a Git clone to retrieve the video.
+Use arm `pitch_upright` with a separate output directory to inspect a downloaded policy trained with smoothing, pitch-rate damping, and upright shaping. The default `track` camera follows the torso; a 1,000-step episode at 20 FPS produces about 50 seconds of video.
+
+Watch the final narrated demonstration, [Steady Before Smooth (59 seconds)](track3_videos/Track_3_HalfCheetah_Steady_Before_Smooth_Demo.mp4). The [earlier archived replay](track3_videos/Track_3_HalfCheetah_CUDA_Stability_Demo.mp4) is also available. If the videos appear as Git LFS pointers in your checkout, run `git lfs pull` from a Git clone to retrieve them.
 
 ### Reproduction limitations in this snapshot
 
